@@ -1,86 +1,196 @@
 {
-  "generated_at": "2026-11-29T08:07:43.995301Z",
+  "generated_at": "2026-11-29T17:01:23.774519Z",
   "window_hours": 24,
-  "total_items": 10,
+  "total_items": 7,
   "items": [
     {
-      "story_id": "story_2df82173bb28",
-      "title": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-11-27",
-      "source_name": "WaytoAGI",
+      "story_id": "story_2ca315866506",
+      "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
       "sources": [
         {
-          "id": "0ebf8441e683a3d4c8ecbd07144468a0fe5e2e1c",
-          "title": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
-        },
-        {
-          "id": "3b26e05cd990a830f5e670854bce55788906c450",
-          "title": "只是想让 AI 转告一个建议，它却直接开始改代码——工具很强，用着别扭，未必是你不会用。元子在工程师搭建的 Agent 空间里待了一个月，发现运营与研发在沟通、看数据和做决策时，有着不同的习惯，最后摸索出三个办法，一起来看看！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
-        },
-        {
-          "id": "558fadfcf9fb8a8f475c93b51c853155ed4c3f0a",
-          "title": "如果 AI 能做完大多数工作，人还要靠什么证明自己的价值？冯骥从内容行业的变化谈起，提出一个值得警惕的判断：创作门槛降低，未必意味着普通人更容易谋生，流量、算力和收益仍可能向少数平台集中。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
-        },
-        {
-          "id": "9733bdba4aee633be1843fa07c6c5a2a33f6348a",
-          "title": "收藏了一堆 Agent 教程，还是不知道从哪篇开始？作者把 Anthropic 的免费官方资料排成了三层学习路线：先学会交代任务和检查结果，再学工具与 Skill 的搭建，最后理解 Harness——让模型调用工具、记住进度、持续干活的配套系统。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
-        },
-        {
-          "id": "dbb4809b828f886f0452e750c1bd020782095501",
-          "title": "照搬爆款视频提示词，眨眼、转头都对了，脸却变成另一个人？作者复盘了自己用 Muse 生成人像视频的翻车过程。做 AI 人像视频的朋友，可以参考他的改法，或许可以帮你分清爆款提示词里哪些值得学、哪些必须重写。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
-        },
-        {
-          "id": "35dfb20b9a6d0ce7f240b5c01871f46b9255658f",
-          "title": "看完这篇，希望可以帮你在 AI 视频制作过程中关于选工具、后期制作、画面配音、镜头语言这些方面产生一些新的思考。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
-        },
-        {
-          "id": "abe1dd63e9b3e5878f77624f610f74c37f0ec39e",
-          "title": "装好 DeepSeek Harness，面对一堆插件却不知道从哪开始？老金这篇图文教程从安装、连接模型和选择文件夹讲起，带你先跑通读资料、改稿、定时写周报，再按需求扩展 Excel 报价表、视频脚本与分镜、费用查看、长对话压缩，以及飞书派活和手机远程操作。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-28T19:00:44.850382Z"
+          "id": "7bb6ca96f961a213bf165c5fe3b8c19ed58cb6c4",
+          "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-11-29T10:18:37Z"
         }
       ],
-      "source_count": 7,
+      "source_count": 1,
       "source_names": [
-        "社区更新 · 2026-11-27"
+        "Daily Digest"
       ],
       "items": [
         {
+          "id": "7bb6ca96f961a213bf165c5fe3b8c19ed58cb6c4",
+          "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-11-29T10:18:37Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.751,
+      "importance": 0.751,
+      "importance_score": 0.751,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9076,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 42,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-29T10:18:37Z",
+      "latest_at": "2026-11-29T10:18:37Z",
+      "primary_item": {
+        "id": "7bb6ca96f961a213bf165c5fe3b8c19ed58cb6c4",
+        "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday",
+        "published_at": "2026-11-29T10:18:37Z",
+        "ai_score": 1.0,
+        "ai_label": "research_paper",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_2b05e05c548a",
+      "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
+      "sources": [
+        {
+          "id": "c4c1e9df123bc33d2055b87b974ac9ea1068e507",
+          "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-11-29T10:17:28Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "items": [
+        {
+          "id": "c4c1e9df123bc33d2055b87b974ac9ea1068e507",
+          "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-11-29T10:17:28Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7509,
+      "importance": 0.7509,
+      "importance_score": 0.7509,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9074,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 42,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-29T10:17:28Z",
+      "latest_at": "2026-11-29T10:17:28Z",
+      "primary_item": {
+        "id": "c4c1e9df123bc33d2055b87b974ac9ea1068e507",
+        "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday",
+        "published_at": "2026-11-29T10:17:28Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_tech",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-11-28",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "b30126beae6c023311322859dbe602e96b61bb91",
+          "title": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-28",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-29T17:01:23.774519Z"
+        },
+        {
+          "id": "e7ae1d92390f47909ebd632b29ae907a58e54a6d",
+          "title": "想用 Google 做 AI 视频，却被 Gemini、Flow、Neon 这些名字绕晕了？作者把五种使用方式按场景拆开：聊天生成短片、用工作台组织镜头、写代码做动画，再到让 Agent 自动执行和通过 API 批量生成，或许可以帮你理清各自适合做什么。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-28",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-29T17:01:23.774519Z"
+        },
+        {
+          "id": "8d2a47a9d18f037d5f56f8420e9334d75f43a42e",
+          "title": "进货价和海外售价差了好几倍，出单后却发现没赚到钱？作者从新手最容易忽略的成本讲起，梳理了选市场、找供应商、测款、物流和收款的入门路径，也分享了用 AI 辅助比价、制作商品页面和分析广告的方法。资金有限、想尝试跨境电商的朋友，可以重点看“能不能卖、能不能赚、卖不卖得动”这三个判断，先小批量验证，再考虑备货与扩张。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-28",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-29T17:01:23.774519Z"
+        },
+        {
           "id": "0ebf8441e683a3d4c8ecbd07144468a0fe5e2e1c",
           "title": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -144,21 +254,118 @@
           "published_at": "2026-11-28T19:00:44.850382Z"
         }
       ],
-      "item_count": 7,
-      "duplicate_count": 7,
-      "score": 0.6381,
-      "importance": 0.6381,
-      "importance_score": 0.6381,
+      "source_count": 10,
+      "source_names": [
+        "社区更新 · 2026-11-27",
+        "社区更新 · 2026-11-28"
+      ],
+      "items": [
+        {
+          "id": "b30126beae6c023311322859dbe602e96b61bb91",
+          "title": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-28",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-29T17:01:23.774519Z"
+        },
+        {
+          "id": "e7ae1d92390f47909ebd632b29ae907a58e54a6d",
+          "title": "想用 Google 做 AI 视频，却被 Gemini、Flow、Neon 这些名字绕晕了？作者把五种使用方式按场景拆开：聊天生成短片、用工作台组织镜头、写代码做动画，再到让 Agent 自动执行和通过 API 批量生成，或许可以帮你理清各自适合做什么。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-28",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-29T17:01:23.774519Z"
+        },
+        {
+          "id": "8d2a47a9d18f037d5f56f8420e9334d75f43a42e",
+          "title": "进货价和海外售价差了好几倍，出单后却发现没赚到钱？作者从新手最容易忽略的成本讲起，梳理了选市场、找供应商、测款、物流和收款的入门路径，也分享了用 AI 辅助比价、制作商品页面和分析广告的方法。资金有限、想尝试跨境电商的朋友，可以重点看“能不能卖、能不能赚、卖不卖得动”这三个判断，先小批量验证，再考虑备货与扩张。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-28",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-29T17:01:23.774519Z"
+        },
+        {
+          "id": "0ebf8441e683a3d4c8ecbd07144468a0fe5e2e1c",
+          "title": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        },
+        {
+          "id": "3b26e05cd990a830f5e670854bce55788906c450",
+          "title": "只是想让 AI 转告一个建议，它却直接开始改代码——工具很强，用着别扭，未必是你不会用。元子在工程师搭建的 Agent 空间里待了一个月，发现运营与研发在沟通、看数据和做决策时，有着不同的习惯，最后摸索出三个办法，一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        },
+        {
+          "id": "558fadfcf9fb8a8f475c93b51c853155ed4c3f0a",
+          "title": "如果 AI 能做完大多数工作，人还要靠什么证明自己的价值？冯骥从内容行业的变化谈起，提出一个值得警惕的判断：创作门槛降低，未必意味着普通人更容易谋生，流量、算力和收益仍可能向少数平台集中。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        },
+        {
+          "id": "9733bdba4aee633be1843fa07c6c5a2a33f6348a",
+          "title": "收藏了一堆 Agent 教程，还是不知道从哪篇开始？作者把 Anthropic 的免费官方资料排成了三层学习路线：先学会交代任务和检查结果，再学工具与 Skill 的搭建，最后理解 Harness——让模型调用工具、记住进度、持续干活的配套系统。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        },
+        {
+          "id": "dbb4809b828f886f0452e750c1bd020782095501",
+          "title": "照搬爆款视频提示词，眨眼、转头都对了，脸却变成另一个人？作者复盘了自己用 Muse 生成人像视频的翻车过程。做 AI 人像视频的朋友，可以参考他的改法，或许可以帮你分清爆款提示词里哪些值得学、哪些必须重写。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        },
+        {
+          "id": "35dfb20b9a6d0ce7f240b5c01871f46b9255658f",
+          "title": "看完这篇，希望可以帮你在 AI 视频制作过程中关于选工具、后期制作、画面配音、镜头语言这些方面产生一些新的思考。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        },
+        {
+          "id": "abe1dd63e9b3e5878f77624f610f74c37f0ec39e",
+          "title": "装好 DeepSeek Harness，面对一堆插件却不知道从哪开始？老金这篇图文教程从安装、连接模型和选择文件夹讲起，带你先跑通读资料、改稿、定时写周报，再按需求扩展 Excel 报价表、视频脚本与分镜、费用查看、长对话压缩，以及飞书派活和手机远程操作。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-28T19:00:44.850382Z"
+        }
+      ],
+      "item_count": 10,
+      "duplicate_count": 10,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8274,
+        "recency": 1.0,
         "story_heat": 1.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 40,
+      "enterprise_importance_score": 41,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -169,14 +376,14 @@
         "multi_source"
       ],
       "earliest_at": "2026-11-28T19:00:44.850382Z",
-      "latest_at": "2026-11-28T19:00:44.850382Z",
+      "latest_at": "2026-11-29T17:01:23.774519Z",
       "primary_item": {
-        "id": "0ebf8441e683a3d4c8ecbd07144468a0fe5e2e1c",
-        "title": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
+        "id": "b30126beae6c023311322859dbe602e96b61bb91",
+        "title": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
         "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-11-27",
+        "source": "社区更新 · 2026-11-28",
         "source_name": "WaytoAGI",
-        "published_at": "2026-11-28T19:00:44.850382Z",
+        "published_at": "2026-11-29T17:01:23.774519Z",
         "ai_score": 0.65,
         "ai_label": "ai_product_update",
         "enterprise_score": 0,
@@ -187,126 +394,90 @@
       }
     },
     {
-      "story_id": "story_00b58e4385b8",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "primary_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "story_id": "story_df7354f9899b",
+      "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "primary_url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "id": "46364463a09428fb388264c421864528268f524a",
+          "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
+          "published_at": "2026-11-29T14:01:07Z"
         },
         {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://news.ycombinator.com/item?id=50676390",
+          "id": "2851448bb649333c3351ed9a3cc1a052187af122",
+          "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
+          "url": "https://news.ycombinator.com/item?id=50687973",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
+          "published_at": "2026-11-29T14:01:07Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "id": "46364463a09428fb388264c421864528268f524a",
+          "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
+          "published_at": "2026-11-29T14:01:07Z"
         },
         {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://news.ycombinator.com/item?id=50676390",
+          "id": "2851448bb649333c3351ed9a3cc1a052187af122",
+          "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
+          "url": "https://news.ycombinator.com/item?id=50687973",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
+          "published_at": "2026-11-29T14:01:07Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5478,
-      "importance": 0.5478,
-      "importance_score": 0.5478,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5382,
+      "importance": 0.5382,
+      "importance_score": 0.5382,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7331,
-        "story_heat": 0.75
+        "recency": 0.9575,
+        "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 35,
+      "enterprise_importance_score": 36,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-28T10:37:40Z",
-      "latest_at": "2026-11-28T10:37:40Z",
+      "earliest_at": "2026-11-29T14:01:07Z",
+      "latest_at": "2026-11-29T14:01:07Z",
       "primary_item": {
-        "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-        "title": "Claude Code sabotage: preliminary benchmarking",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "id": "46364463a09428fb388264c421864528268f524a",
+        "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
-        "published_at": "2026-11-28T10:37:40Z",
+        "published_at": "2026-11-29T14:01:07Z",
         "ai_score": 0.65,
         "ai_label": "curated_hotlist",
         "enterprise_score": 0,
@@ -317,88 +488,69 @@
       }
     },
     {
-      "story_id": "story_a47ff2eccf68",
-      "title": "Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
+      "story_id": "story_e32c8892af81",
+      "title": "众包人工智能代理来解决 P 等于 NP / Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "primary_url": "https://pequalnp.com/pnp",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "e12ef28a281c1750f4bad86fefb93c90cbb74804",
-          "title": "Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "id": "79adc2fb4f76ec6ad7a5c376f808cea42ad30886",
+          "title": "众包人工智能代理来解决 P 等于 NP / Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://pequalnp.com/pnp",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-28T11:57:04Z"
+          "published_at": "2026-11-29T13:43:04Z"
         },
         {
-          "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://news.ycombinator.com/item?id=50676752",
+          "id": "101f7c06c71c5a126fbfadd7b393a67107467d96",
+          "title": "众包人工智能代理来解决 P 等于 NP / Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://news.ycombinator.com/item?id=50687817",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-28T11:57:04Z"
+          "published_at": "2026-11-29T13:43:04Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "Readhub · AI",
         "hackernews"
       ],
       "items": [
         {
-          "id": "e12ef28a281c1750f4bad86fefb93c90cbb74804",
-          "title": "Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "id": "79adc2fb4f76ec6ad7a5c376f808cea42ad30886",
+          "title": "众包人工智能代理来解决 P 等于 NP / Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://pequalnp.com/pnp",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-28T11:57:04Z"
+          "published_at": "2026-11-29T13:43:04Z"
         },
         {
-          "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://news.ycombinator.com/item?id=50676752",
+          "id": "101f7c06c71c5a126fbfadd7b393a67107467d96",
+          "title": "众包人工智能代理来解决 P 等于 NP / Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://news.ycombinator.com/item?id=50687817",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-28T11:57:04Z"
+          "published_at": "2026-11-29T13:43:04Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5397,
-      "importance": 0.5397,
-      "importance_score": 0.5397,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5374,
+      "importance": 0.5374,
+      "importance_score": 0.5374,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8274,
-        "story_heat": 0.5
+        "recency": 0.9534,
+        "story_heat": 0.25
       },
       "enterprise_score": 0,
       "enterprise_importance_score": 36,
@@ -407,134 +559,21 @@
       "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-28T11:57:04Z",
-      "latest_at": "2026-11-28T19:00:44.850382Z",
+      "earliest_at": "2026-11-29T13:43:04Z",
+      "latest_at": "2026-11-29T13:43:04Z",
       "primary_item": {
-        "id": "e12ef28a281c1750f4bad86fefb93c90cbb74804",
-        "title": "Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-        "source": "Readhub · AI",
-        "source_name": "TopHub",
-        "published_at": null,
+        "id": "79adc2fb4f76ec6ad7a5c376f808cea42ad30886",
+        "title": "众包人工智能代理来解决 P 等于 NP / Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
+        "published_at": "2026-11-29T13:43:04Z",
         "ai_score": 0.65,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_e006ed8d40ae",
-      "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-      "url": "https://fleetlayer.ai",
-      "primary_url": "https://fleetlayer.ai",
-      "source": "fleetlayer.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c1b40f5b4448866773ae8b5838e20078ad1c4ca3",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-          "url": "https://fleetlayer.ai",
-          "source": "fleetlayer.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T08:47:37.532000Z"
-        },
-        {
-          "id": "503a11e6ea2dc99e04c2c6b2ef4fd25533b8d099",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://fleetlayer.ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T08:37:09Z"
-        },
-        {
-          "id": "7c48770bfe4de1b81e1e2efaae846f14f0517079",
-          "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://news.ycombinator.com/item?id=50675831",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T08:37:09Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "fleetlayer.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "c1b40f5b4448866773ae8b5838e20078ad1c4ca3",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-          "url": "https://fleetlayer.ai",
-          "source": "fleetlayer.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T08:47:37.532000Z"
-        },
-        {
-          "id": "503a11e6ea2dc99e04c2c6b2ef4fd25533b8d099",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://fleetlayer.ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T08:37:09Z"
-        },
-        {
-          "id": "7c48770bfe4de1b81e1e2efaae846f14f0517079",
-          "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://news.ycombinator.com/item?id=50675831",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T08:37:09Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5193,
-      "importance": 0.5193,
-      "importance_score": 0.5193,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7139,
-        "story_heat": 0.5
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T08:37:09Z",
-      "latest_at": "2026-11-28T08:47:37.532000Z",
-      "primary_item": {
-        "id": "c1b40f5b4448866773ae8b5838e20078ad1c4ca3",
-        "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-        "url": "https://fleetlayer.ai",
-        "source": "fleetlayer.ai",
-        "source_name": "Buzzing",
-        "published_at": "2026-11-28T08:47:37.532000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_general",
+        "ai_label": "curated_hotlist",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -614,15 +653,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5373,
-      "importance": 0.5373,
-      "importance_score": 0.5373,
+      "score": 0.5197,
+      "importance": 0.5197,
+      "importance_score": 0.5197,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8141,
+        "recency": 0.7159,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -647,288 +686,6 @@
         "published_at": "2026-11-28T17:53:02Z",
         "ai_score": 0.65,
         "ai_label": "curated_hotlist",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_53997f7a93f0",
-      "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-      "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-      "primary_url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "002700c67c0d0987461f9b2d450b3ac6a60d180a",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:31:58.402000Z"
-        },
-        {
-          "id": "71395a65114b53d25da3e7a1acf246e428a4b882",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？ / So, are we all just supposed to walk around talking to AI now?",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T12:04:01Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "002700c67c0d0987461f9b2d450b3ac6a60d180a",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:31:58.402000Z"
-        },
-        {
-          "id": "71395a65114b53d25da3e7a1acf246e428a4b882",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？ / So, are we all just supposed to walk around talking to AI now?",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T12:04:01Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5014,
-      "importance": 0.5014,
-      "importance_score": 0.5014,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7535,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T12:04:01Z",
-      "latest_at": "2026-11-28T12:31:58.402000Z",
-      "primary_item": {
-        "id": "002700c67c0d0987461f9b2d450b3ac6a60d180a",
-        "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-        "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-11-28T12:31:58.402000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_general",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_c0ec0bccd2ac",
-      "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "source": "www.bbc.co.uk",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6932f9fa3f90df3b608d27482101d8b3fcb8d172",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:15:54.093000Z"
-        },
-        {
-          "id": "fa72133364fe36b2aa3504eb68be2043ecc75d36",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉 / OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T11:35:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BBC News",
-        "www.bbc.co.uk"
-      ],
-      "items": [
-        {
-          "id": "6932f9fa3f90df3b608d27482101d8b3fcb8d172",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:15:54.093000Z"
-        },
-        {
-          "id": "fa72133364fe36b2aa3504eb68be2043ecc75d36",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉 / OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T11:35:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5009,
-      "importance": 0.5009,
-      "importance_score": 0.5009,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7506,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T11:35:34Z",
-      "latest_at": "2026-11-28T12:15:54.093000Z",
-      "primary_item": {
-        "id": "6932f9fa3f90df3b608d27482101d8b3fcb8d172",
-        "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "source": "www.bbc.co.uk",
-        "source_name": "Buzzing",
-        "published_at": "2026-11-28T12:15:54.093000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_35b91976f440",
-      "title": "这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手",
-      "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-      "primary_url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "38062e186e2c8beeb5884f46714d2fb863659f3f",
-          "title": "这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手",
-          "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T10:23:42.039000Z"
-        },
-        {
-          "id": "4dca231b10bf0c1d9da575a680b53b50ff831afb",
-          "title": "这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手 / We asked 6 techies to show us their pinned iPhone contacts. AI agents dominated.",
-          "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T09:55:01Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "38062e186e2c8beeb5884f46714d2fb863659f3f",
-          "title": "这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手",
-          "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T10:23:42.039000Z"
-        },
-        {
-          "id": "4dca231b10bf0c1d9da575a680b53b50ff831afb",
-          "title": "这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手 / We asked 6 techies to show us their pinned iPhone contacts. AI agents dominated.",
-          "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T09:55:01Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4973,
-      "importance": 0.4973,
-      "importance_score": 0.4973,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7306,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T09:55:01Z",
-      "latest_at": "2026-11-28T10:23:42.039000Z",
-      "primary_item": {
-        "id": "38062e186e2c8beeb5884f46714d2fb863659f3f",
-        "title": "这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手",
-        "url": "https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-11-28T10:23:42.039000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_general",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -989,15 +746,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5109,
-      "importance": 0.5109,
-      "importance_score": 0.5109,
+      "score": 0.4934,
+      "importance": 0.4934,
+      "importance_score": 0.4934,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8062,
+        "recency": 0.709,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -1020,100 +777,6 @@
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
         "published_at": "2026-11-28T17:12:25Z",
-        "ai_score": 0.65,
-        "ai_label": "curated_hotlist",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_be5385e90aa3",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "primary_url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T14:09:39Z"
-        },
-        {
-          "id": "63ff4087173727bcff49782810012661b066e4d7",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://news.ycombinator.com/item?id=50677861",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T14:09:39Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T14:09:39Z"
-        },
-        {
-          "id": "63ff4087173727bcff49782810012661b066e4d7",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://news.ycombinator.com/item?id=50677861",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T14:09:39Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5047,
-      "importance": 0.5047,
-      "importance_score": 0.5047,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7715,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T14:09:39Z",
-      "latest_at": "2026-11-28T14:09:39Z",
-      "primary_item": {
-        "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "url": "https://github.com/RiccardoSottini/AffrescoUI",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli",
-        "published_at": "2026-11-28T14:09:39Z",
         "ai_score": 0.65,
         "ai_label": "curated_hotlist",
         "enterprise_score": 0,
