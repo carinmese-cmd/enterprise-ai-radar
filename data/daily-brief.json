@@ -1,85 +1,1910 @@
 {
-  "generated_at": "2026-12-02T03:13:09.281403Z",
+  "generated_at": "2026-12-03T02:47:37.216008Z",
   "window_hours": 24,
-  "total_items": 1,
+  "total_items": 20,
   "items": [
     {
-      "story_id": "story_f8eab44f349a",
-      "title": "使用 NVIDIA Groq 3 LPX 减少代理安全的决策模型延迟 / Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-      "primary_url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-      "source": "NVIDIA Generative AI Blog",
-      "source_name": "OPML RSS",
+      "story_id": "story_f2921a416040",
+      "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "91bc512020a027d7982e6e396bb25ce6e9cfa3ad",
-          "title": "使用 NVIDIA Groq 3 LPX 减少代理安全的决策模型延迟 / Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-          "source": "NVIDIA Generative AI Blog",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-01T19:58:05Z"
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T20:00:00Z"
+        },
+        {
+          "id": "67f3296b2d549a83d8c6dadc193bb359ca0014e1",
+          "title": "OpenAI 经济研究：企业对前沿推理模型的需求",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "OpenAI News",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T20:00:00Z"
+        },
+        {
+          "id": "67f3296b2d549a83d8c6dadc193bb359ca0014e1",
+          "title": "OpenAI 经济研究：企业对前沿推理模型的需求",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8602,
+      "importance": 0.8602,
+      "importance_score": 0.8602,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9066,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 35,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+        "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T20:00:00Z",
+        "ai_score": 0.91,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_622a06fa28d8",
+      "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "primary_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ea088f668acf13a9d69952371212c0cb216e607d",
+          "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T15:59:23Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "NVIDIA Generative AI Blog"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "91bc512020a027d7982e6e396bb25ce6e9cfa3ad",
-          "title": "使用 NVIDIA Groq 3 LPX 减少代理安全的决策模型延迟 / Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-          "source": "NVIDIA Generative AI Blog",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-01T19:58:05Z"
+          "id": "ea088f668acf13a9d69952371212c0cb216e607d",
+          "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T15:59:23Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.5633,
-      "importance": 0.5633,
-      "importance_score": 0.5633,
-      "importance_label": "值得关注",
+      "score": 0.834,
+      "importance": 0.834,
+      "importance_score": 0.834,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "editorial": 0.504,
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.9006,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8555,
         "story_heat": 0.0
       },
-      "enterprise_score": 69,
-      "enterprise_importance_score": 71,
-      "enterprise_primary_topic": "evaluation_governance",
-      "enterprise_topics": [
-        "evaluation_governance"
-      ],
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
       "enterprise_content_type": "general_news",
-      "enterprise_reason": "主题命中：AI应用评估与治理；包含实施、架构、指标或结果信号",
-      "enterprise_is_relevant": true,
-      "category": "watch",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
       "reasons": [
-        "recent_ai_signal"
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-01T19:58:05Z",
-      "latest_at": "2026-12-01T19:58:05Z",
+      "earliest_at": "2026-12-02T15:59:23Z",
+      "latest_at": "2026-12-02T15:59:23Z",
       "primary_item": {
-        "id": "91bc512020a027d7982e6e396bb25ce6e9cfa3ad",
-        "title": "使用 NVIDIA Groq 3 LPX 减少代理安全的决策模型延迟 / Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-        "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-        "source": "NVIDIA Generative AI Blog",
-        "source_name": "OPML RSS",
-        "published_at": "2026-12-01T19:58:05Z",
-        "ai_score": 0.7,
-        "ai_label": "model_release",
-        "enterprise_score": 69,
-        "enterprise_primary_topic": "evaluation_governance",
-        "enterprise_topics": [
-          "evaluation_governance"
-        ],
+        "id": "ea088f668acf13a9d69952371212c0cb216e607d",
+        "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T15:59:23Z",
+        "ai_score": 0.95,
+        "ai_label": "agent_workflow",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
         "enterprise_content_type": "general_news",
-        "enterprise_reason": "主题命中：AI应用评估与治理；包含实施、架构、指标或结果信号"
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_0bc637d93d75",
+      "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "primary_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+          "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T18:30:34Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+          "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T18:30:34Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8237,
+      "importance": 0.8237,
+      "importance_score": 0.8237,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8872,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T18:30:34Z",
+      "latest_at": "2026-12-02T18:30:34Z",
+      "primary_item": {
+        "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+        "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T18:30:34Z",
+        "ai_score": 0.87,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_761d7910b107",
+      "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9064130aef211fab88d4796c02be8328a757cf07",
+          "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T18:22:05Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "9064130aef211fab88d4796c02be8328a757cf07",
+          "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T18:22:05Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8234,
+      "importance": 0.8234,
+      "importance_score": 0.8234,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8854,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T18:22:05Z",
+      "latest_at": "2026-12-02T18:22:05Z",
+      "primary_item": {
+        "id": "9064130aef211fab88d4796c02be8328a757cf07",
+        "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
+        "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T18:22:05Z",
+        "ai_score": 0.87,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_94e1925493f4",
+      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "primary_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T20:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T20:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8352,
+      "importance": 0.8352,
+      "importance_score": 0.8352,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9066,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 35,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-02T20:00:00Z",
+      "primary_item": {
+        "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+        "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T20:00:00Z",
+        "ai_score": 0.91,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_1892b127ca8e",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "primary_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T15:06:47Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T15:06:47Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8321,
+      "importance": 0.8321,
+      "importance_score": 0.8321,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8448,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T15:06:47Z",
+      "latest_at": "2026-12-02T15:06:47Z",
+      "primary_item": {
+        "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T15:06:47Z",
+        "ai_score": 0.95,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_a1471a5aa0d1",
+      "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
+      "url": "https://www.aibase.com/news/32672",
+      "primary_url": "https://www.aibase.com/news/32672",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "5306124c344dda9f9c6d296ec94b0d1cc1df19d2",
+          "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
+          "url": "https://www.aibase.com/news/32672",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "aae4475f4138ba17128dcf9602c22a0c54e1acfd",
+          "title": "Instagram 收紧逼真 AI 内容标识规则，未披露内容将被限制推荐",
+          "url": "https://www.aibase.com/zh/news/32672",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "5306124c344dda9f9c6d296ec94b0d1cc1df19d2",
+          "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
+          "url": "https://www.aibase.com/news/32672",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "aae4475f4138ba17128dcf9602c22a0c54e1acfd",
+          "title": "Instagram 收紧逼真 AI 内容标识规则，未披露内容将被限制推荐",
+          "url": "https://www.aibase.com/zh/news/32672",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "5306124c344dda9f9c6d296ec94b0d1cc1df19d2",
+        "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
+        "url": "https://www.aibase.com/news/32672",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_56908c917165",
+      "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
+          "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
+          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T16:31:54Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
+          "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
+          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T16:31:54Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8192,
+      "importance": 0.8192,
+      "importance_score": 0.8192,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8623,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "research_report",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T16:31:54Z",
+      "latest_at": "2026-12-02T16:31:54Z",
+      "primary_item": {
+        "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
+        "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
+        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T16:31:54Z",
+        "ai_score": 0.87,
+        "ai_label": "developer_tool",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "research_report",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_f30679c2bd3c",
+      "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+      "url": "https://www.aibase.com/news/32677",
+      "primary_url": "https://www.aibase.com/news/32677",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
+          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "url": "https://www.aibase.com/news/32677",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "fbebecc72e1f3b22d5f70bbb8b4cbf25f79ccd75",
+          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "url": "https://www.aibase.com/zh/news/32677",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
+          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "url": "https://www.aibase.com/news/32677",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "fbebecc72e1f3b22d5f70bbb8b4cbf25f79ccd75",
+          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "url": "https://www.aibase.com/zh/news/32677",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
+        "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+        "url": "https://www.aibase.com/news/32677",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_24a476355ea5",
+      "title": "Usage reports now include a user ID column",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
+          "title": "Usage reports now include a user ID column",
+          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T16:07:21Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
+          "title": "Usage reports now include a user ID column",
+          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T16:07:21Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8183,
+      "importance": 0.8183,
+      "importance_score": 0.8183,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8572,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T16:07:21Z",
+      "latest_at": "2026-12-02T16:07:21Z",
+      "primary_item": {
+        "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
+        "title": "Usage reports now include a user ID column",
+        "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T16:07:21Z",
+        "ai_score": 0.87,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_f1f2f8a52ca9",
+      "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
+      "url": "https://www.aibase.com/news/32676",
+      "primary_url": "https://www.aibase.com/news/32676",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1a850f0ca79f6185c06a35ab45a1eb85acea0599",
+          "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
+          "url": "https://www.aibase.com/news/32676",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "c8831aad4cf0749de8d6d3684d6db21643525462",
+          "title": "腾讯混元 Hy4 系列单日 Tokens 调用量突破 100 万亿：Hy4flash 每百万 Tokens 输入 0.5 元，两款模型均已开源",
+          "url": "https://www.aibase.com/zh/news/32676",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "1a850f0ca79f6185c06a35ab45a1eb85acea0599",
+          "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
+          "url": "https://www.aibase.com/news/32676",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "c8831aad4cf0749de8d6d3684d6db21643525462",
+          "title": "腾讯混元 Hy4 系列单日 Tokens 调用量突破 100 万亿：Hy4flash 每百万 Tokens 输入 0.5 元，两款模型均已开源",
+          "url": "https://www.aibase.com/zh/news/32676",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "1a850f0ca79f6185c06a35ab45a1eb85acea0599",
+        "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
+        "url": "https://www.aibase.com/news/32676",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_692a4e7c5fde",
+      "title": "pull_request_target enforcement begins December 2",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "primary_url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
+          "title": "pull_request_target enforcement begins December 2",
+          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T13:44:10Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
+          "title": "pull_request_target enforcement begins December 2",
+          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T13:44:10Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8131,
+      "importance": 0.8131,
+      "importance_score": 0.8131,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8282,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T13:44:10Z",
+      "latest_at": "2026-12-02T13:44:10Z",
+      "primary_item": {
+        "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
+        "title": "pull_request_target enforcement begins December 2",
+        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-02T13:44:10Z",
+        "ai_score": 0.87,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_bf39424a0af4",
+      "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
+      "url": "https://www.aibase.com/news/32669",
+      "primary_url": "https://www.aibase.com/news/32669",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f20e6168f78fa3ba0968c74327d71c1f13e64fe6",
+          "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
+          "url": "https://www.aibase.com/news/32669",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "5c988a7209b83d5b6de41223106422779fb229cd",
+          "title": "谷歌内部路线图曝光：搜索拟升级「个人知识 AI 管家」，从帮你找转向替你办",
+          "url": "https://www.aibase.com/zh/news/32669",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "f20e6168f78fa3ba0968c74327d71c1f13e64fe6",
+          "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
+          "url": "https://www.aibase.com/news/32669",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "5c988a7209b83d5b6de41223106422779fb229cd",
+          "title": "谷歌内部路线图曝光：搜索拟升级「个人知识 AI 管家」，从帮你找转向替你办",
+          "url": "https://www.aibase.com/zh/news/32669",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "f20e6168f78fa3ba0968c74327d71c1f13e64fe6",
+        "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
+        "url": "https://www.aibase.com/news/32669",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_24c6f588196b",
+      "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
+      "url": "https://www.aibase.com/news/32673",
+      "primary_url": "https://www.aibase.com/news/32673",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "dc1c2185b2aedec2430d9a826dcd2a2aa3372484",
+          "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
+          "url": "https://www.aibase.com/news/32673",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "e13b1fa8db4fd8eae06dfe24a860b689a72c9359",
+          "title": "谷歌发布 Gemini4Live 与 Live Translate：首音延迟降至 0.39 秒，API 维持原价",
+          "url": "https://www.aibase.com/zh/news/32673",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "dc1c2185b2aedec2430d9a826dcd2a2aa3372484",
+          "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
+          "url": "https://www.aibase.com/news/32673",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "e13b1fa8db4fd8eae06dfe24a860b689a72c9359",
+          "title": "谷歌发布 Gemini4Live 与 Live Translate：首音延迟降至 0.39 秒，API 维持原价",
+          "url": "https://www.aibase.com/zh/news/32673",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "product_update",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "dc1c2185b2aedec2430d9a826dcd2a2aa3372484",
+        "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
+        "url": "https://www.aibase.com/news/32673",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "product_update",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-02",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "26987e0c33e3337323ac4e282b7704948b78af1f",
+          "title": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-02",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "f399c933657503a2c27f2369e8faa210a68180d0",
+          "title": "过去几十年，企业与客户之间最直接、最自然的沟通方式，一直是语言。但语言交互也是企业经营中最昂贵的环节之一。这次 AIE Shanghai 2026 上，来自新加坡国立大学、Daily.co 和 Cookiy Labs 的一线团队，分享了他们在语音识别、实时交互、自动化评测和商业应用中踩过的坑。这些经验值得每一个正在考虑引入语音 AI 的企业认真研究。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-02",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "3829b28901a553a9e25a6af4ce05a182fe5daba1",
+          "title": "都说贵有贵的道理，选大模型时最省事、也最昂贵的偷懒方式，就是拉出公开排行榜。模型选了榜单第一，为什么账单更贵、响应更慢，业务效果却没变好？大雨结合 AIE 大会案例，拆解了下企业选型的常见误区。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-02",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "d75b9490c65bbff667b2717ac5d2e0349380e8ac",
+          "title": "作者分享了一套长文创作流程：用NotebookLM 整理资料，再用Gemini把文章结构、封面和配图规范提炼成可复用的 Skill，可以减少反复交代和风格跑偏。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "504b6fc14dbaccc9d676533de69e8f9a4b762a64",
+          "title": "国产算力跑大模型，能否同时做到响应快、成本可控？DeepSeek 开源了 DeepInfer 在华为昇腾平台上的生产级推理代码，涵盖核心计算、通信、内存管理和任务调度优化，并披露了实际承接 V4.1 Flash 用户流量的数据：平均输入约 9.8 万 Token，首字延迟中位数为 277 毫秒，单路输出每秒 138 Token。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "63db148818cef41cb31f13fed44697a73771be90",
+          "title": "孩子脑海里的奇思妙想，也可以变成登上春晚的作品！WaytoAGI 第二届少儿 AI 春晚启动报名：零基础孩子可加入共学营，在老师陪伴下开始创作；已有 AI 作品的小创作者可直接投稿，今年也欢迎成人送上为孩子创作的作品。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "7e628bbad003d9208bd7d59c0006aae44cca7de7",
+          "title": "当 AI 影像走出手机屏幕，进入剧场和穹顶，创作会多出哪些可能？这篇文章回顾了瓦卡奖与新超创大会的三天现场：孟京辉的 AI 实验戏剧、百位创作者的穹顶声画共创、真人与数字艺人同台，以及从 5,635 件投稿中选出的 72 件获奖作品。工具让生成更容易之后，故事怎么讲、观众如何参与，仍有许多值得探索的空间。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "18bf60b530bdb61fcee29b583982bc2c3254a333",
+          "title": "把 Claude Code 和 Codex 放在一起，离真正的“AI 团队”还有多远？作者拆解了 T3 Code 与 Orca，从工具接入、消息通信、故障恢复到上下文交接，比较了不同设计的取舍。读完你能更清楚，什么时候简单派活就够了，什么时候需要消息队列和持久化状态，避免把“多开几个模型”误当成可靠协作。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "a8bad608b321c98793148824ebc2f2581b6cad38",
+          "title": "让 AI 做网页、PPT 和表格，成品质量和等待时间该怎么取舍？冷逸用相同提示词和 Agent，对比了 Step 5、GLM-5.4 与 DeepSeek V4.1 Flash，覆盖 3D 交互、信息卡片和办公文档等六项任务。你也可以拿自己的任务复测，看看谁更符合实际需求。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        }
+      ],
+      "source_count": 9,
+      "source_names": [
+        "社区更新 · 2026-12-01",
+        "社区更新 · 2026-12-02"
+      ],
+      "items": [
+        {
+          "id": "26987e0c33e3337323ac4e282b7704948b78af1f",
+          "title": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-02",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "f399c933657503a2c27f2369e8faa210a68180d0",
+          "title": "过去几十年，企业与客户之间最直接、最自然的沟通方式，一直是语言。但语言交互也是企业经营中最昂贵的环节之一。这次 AIE Shanghai 2026 上，来自新加坡国立大学、Daily.co 和 Cookiy Labs 的一线团队，分享了他们在语音识别、实时交互、自动化评测和商业应用中踩过的坑。这些经验值得每一个正在考虑引入语音 AI 的企业认真研究。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-02",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "3829b28901a553a9e25a6af4ce05a182fe5daba1",
+          "title": "都说贵有贵的道理，选大模型时最省事、也最昂贵的偷懒方式，就是拉出公开排行榜。模型选了榜单第一，为什么账单更贵、响应更慢，业务效果却没变好？大雨结合 AIE 大会案例，拆解了下企业选型的常见误区。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-02",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        },
+        {
+          "id": "d75b9490c65bbff667b2717ac5d2e0349380e8ac",
+          "title": "作者分享了一套长文创作流程：用NotebookLM 整理资料，再用Gemini把文章结构、封面和配图规范提炼成可复用的 Skill，可以减少反复交代和风格跑偏。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "504b6fc14dbaccc9d676533de69e8f9a4b762a64",
+          "title": "国产算力跑大模型，能否同时做到响应快、成本可控？DeepSeek 开源了 DeepInfer 在华为昇腾平台上的生产级推理代码，涵盖核心计算、通信、内存管理和任务调度优化，并披露了实际承接 V4.1 Flash 用户流量的数据：平均输入约 9.8 万 Token，首字延迟中位数为 277 毫秒，单路输出每秒 138 Token。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "63db148818cef41cb31f13fed44697a73771be90",
+          "title": "孩子脑海里的奇思妙想，也可以变成登上春晚的作品！WaytoAGI 第二届少儿 AI 春晚启动报名：零基础孩子可加入共学营，在老师陪伴下开始创作；已有 AI 作品的小创作者可直接投稿，今年也欢迎成人送上为孩子创作的作品。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "7e628bbad003d9208bd7d59c0006aae44cca7de7",
+          "title": "当 AI 影像走出手机屏幕，进入剧场和穹顶，创作会多出哪些可能？这篇文章回顾了瓦卡奖与新超创大会的三天现场：孟京辉的 AI 实验戏剧、百位创作者的穹顶声画共创、真人与数字艺人同台，以及从 5,635 件投稿中选出的 72 件获奖作品。工具让生成更容易之后，故事怎么讲、观众如何参与，仍有许多值得探索的空间。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "18bf60b530bdb61fcee29b583982bc2c3254a333",
+          "title": "把 Claude Code 和 Codex 放在一起，离真正的“AI 团队”还有多远？作者拆解了 T3 Code 与 Orca，从工具接入、消息通信、故障恢复到上下文交接，比较了不同设计的取舍。读完你能更清楚，什么时候简单派活就够了，什么时候需要消息队列和持久化状态，避免把“多开几个模型”误当成可靠协作。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        },
+        {
+          "id": "a8bad608b321c98793148824ebc2f2581b6cad38",
+          "title": "让 AI 做网页、PPT 和表格，成品质量和等待时间该怎么取舍？冷逸用相同提示词和 Agent，对比了 Step 5、GLM-5.4 与 DeepSeek V4.1 Flash，覆盖 3D 交互、信息卡片和办公文档等六项任务。你也可以拿自己的任务复测，看看谁更符合实际需求。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-01",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-02T03:13:09.281403Z"
+        }
+      ],
+      "item_count": 9,
+      "duplicate_count": 9,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 41,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T03:13:09.281403Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "26987e0c33e3337323ac4e282b7704948b78af1f",
+        "title": "模型越订越多，项目却未必做得更省心。老金从 Codex、Gemini 的额度动态聊起，分享了自己开发产品的分工。哪些检查该留、哪些复杂度没必要加，这份真实项目经验能帮你把时间花在真正影响交付的地方。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-02",
+        "source_name": "WaytoAGI",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_18552eccf638",
+      "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
+      "url": "https://www.aibase.com/news/32670",
+      "primary_url": "https://www.aibase.com/news/32670",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "5723666cfc6f8fa8a18321dccd627209a280a806",
+          "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
+          "url": "https://www.aibase.com/news/32670",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "5723666cfc6f8fa8a18321dccd627209a280a806",
+          "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
+          "url": "https://www.aibase.com/news/32670",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 46,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "technical_practice",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "5723666cfc6f8fa8a18321dccd627209a280a806",
+        "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
+        "url": "https://www.aibase.com/news/32670",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "technical_practice",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_dd06cdc2e835",
+      "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
+      "url": "https://www.aibase.com/news/32671",
+      "primary_url": "https://www.aibase.com/news/32671",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c726385f22e63573830429a5f79808472e8cc20c",
+          "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
+          "url": "https://www.aibase.com/news/32671",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c726385f22e63573830429a5f79808472e8cc20c",
+          "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
+          "url": "https://www.aibase.com/news/32671",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T02:47:37.216008Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T02:47:37.216008Z",
+      "latest_at": "2026-12-03T02:47:37.216008Z",
+      "primary_item": {
+        "id": "c726385f22e63573830429a5f79808472e8cc20c",
+        "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
+        "url": "https://www.aibase.com/news/32671",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-03T02:47:37.216008Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_8aac28745f51",
+      "title": "AI 采用是一个组织设计问题",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "primary_url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source": "cottageindustry.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e8b4b78c31fede802663307a9b76d55da675446a",
+          "title": "AI 采用是一个组织设计问题",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "cottageindustry.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T23:43:39.536000Z"
+        },
+        {
+          "id": "7c52434491c2a48db383ff55562cf2bda0daf84b",
+          "title": "AI 采用是一个组织设计问题 / AI adoption is an org design problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T18:22:32Z"
+        },
+        {
+          "id": "2a35bb2a2393de1847a670e1ea1121bb694c34cf",
+          "title": "人工智能的采用是一个组织设计问题 / AI adoption is an org design problem",
+          "url": "https://news.ycombinator.com/item?id=50733215",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T18:22:32Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cottageindustry.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e8b4b78c31fede802663307a9b76d55da675446a",
+          "title": "AI 采用是一个组织设计问题",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "cottageindustry.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T23:43:39.536000Z"
+        },
+        {
+          "id": "7c52434491c2a48db383ff55562cf2bda0daf84b",
+          "title": "AI 采用是一个组织设计问题 / AI adoption is an org design problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T18:22:32Z"
+        },
+        {
+          "id": "2a35bb2a2393de1847a670e1ea1121bb694c34cf",
+          "title": "人工智能的采用是一个组织设计问题 / AI adoption is an org design problem",
+          "url": "https://news.ycombinator.com/item?id=50733215",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T18:22:32Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.563,
+      "importance": 0.563,
+      "importance_score": 0.563,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9567,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T18:22:32Z",
+      "latest_at": "2026-12-02T23:43:39.536000Z",
+      "primary_item": {
+        "id": "e8b4b78c31fede802663307a9b76d55da675446a",
+        "title": "AI 采用是一个组织设计问题",
+        "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+        "source": "cottageindustry.ai",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-02T23:43:39.536000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_902bface9520",
+      "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "primary_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "lists.zx2c4.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "01e867cd997efe8c34fc8f55a1324465fb298b2f",
+          "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "lists.zx2c4.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T22:23:31.356000Z"
+        },
+        {
+          "id": "ee42073f68b6854e39e2653fdb6d7c0465e318f7",
+          "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等 / Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T21:26:00Z"
+        },
+        {
+          "id": "9c8bc3f47186e02ea1d0ecbd8ee53306fbb00581",
+          "title": "后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等 / Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://news.ycombinator.com/item?id=50736464",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T21:26:00Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "lists.zx2c4.com"
+      ],
+      "items": [
+        {
+          "id": "01e867cd997efe8c34fc8f55a1324465fb298b2f",
+          "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "lists.zx2c4.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T22:23:31.356000Z"
+        },
+        {
+          "id": "ee42073f68b6854e39e2653fdb6d7c0465e318f7",
+          "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等 / Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T21:26:00Z"
+        },
+        {
+          "id": "9c8bc3f47186e02ea1d0ecbd8ee53306fbb00581",
+          "title": "后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等 / Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://news.ycombinator.com/item?id=50736464",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T21:26:00Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5597,
+      "importance": 0.5597,
+      "importance_score": 0.5597,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9384,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T21:26:00Z",
+      "latest_at": "2026-12-02T22:23:31.356000Z",
+      "primary_item": {
+        "id": "01e867cd997efe8c34fc8f55a1324465fb298b2f",
+        "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "source": "lists.zx2c4.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-02T22:23:31.356000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_de23576704ff",
+      "title": "Anthropic 和 OpenAI 应该发布其秘密内部模型",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "primary_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "www.dwarkesh.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e26b0b469b5153cb9277583f9260638bbe1cb572",
+          "title": "Anthropic 和 OpenAI 应该发布其秘密内部模型",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "www.dwarkesh.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T21:35:37.388000Z"
+        },
+        {
+          "id": "e1a0324eab3cde14cc0831d3d62da7ca1c5b5c2d",
+          "title": "Anthropic 和 OpenAI 应该发布其秘密内部模型 / Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T20:28:54Z"
+        },
+        {
+          "id": "5db32ea9cfc567c93639ee8eb1e62c558dd723e1",
+          "title": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型 / Anthropic and OpenAI should release their secret internal models",
+          "url": "https://news.ycombinator.com/item?id=50735572",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T20:28:54Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.dwarkesh.com"
+      ],
+      "items": [
+        {
+          "id": "e26b0b469b5153cb9277583f9260638bbe1cb572",
+          "title": "Anthropic 和 OpenAI 应该发布其秘密内部模型",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "www.dwarkesh.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T21:35:37.388000Z"
+        },
+        {
+          "id": "e1a0324eab3cde14cc0831d3d62da7ca1c5b5c2d",
+          "title": "Anthropic 和 OpenAI 应该发布其秘密内部模型 / Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T20:28:54Z"
+        },
+        {
+          "id": "5db32ea9cfc567c93639ee8eb1e62c558dd723e1",
+          "title": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型 / Anthropic and OpenAI should release their secret internal models",
+          "url": "https://news.ycombinator.com/item?id=50735572",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T20:28:54Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5578,
+      "importance": 0.5578,
+      "importance_score": 0.5578,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9277,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "product_update",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T20:28:54Z",
+      "latest_at": "2026-12-02T21:35:37.388000Z",
+      "primary_item": {
+        "id": "e26b0b469b5153cb9277583f9260638bbe1cb572",
+        "title": "Anthropic 和 OpenAI 应该发布其秘密内部模型",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "source": "www.dwarkesh.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-02T21:35:37.388000Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "product_update",
+        "enterprise_reason": "未命中明确企业AI业务场景"
       }
     }
   ]
