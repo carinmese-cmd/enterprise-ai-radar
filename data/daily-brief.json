@@ -1,8 +1,85 @@
 {
-  "generated_at": "2026-12-05T12:20:42.425559Z",
+  "generated_at": "2026-12-05T20:44:46.149522Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_819f28e69b8a",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-05T09:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-05T09:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8319,
+      "importance": 0.8319,
+      "importance_score": 0.8319,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.844,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-05T09:00:00Z",
+      "latest_at": "2026-12-05T09:00:00Z",
+      "primary_item": {
+        "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+        "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-05T09:00:00Z",
+        "ai_score": 0.95,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
     {
       "story_id": "story_f0140765b546",
       "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
@@ -38,19 +115,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8197,
-      "importance": 0.8197,
-      "importance_score": 0.8197,
+      "score": 0.8028,
+      "importance": 0.8028,
+      "importance_score": 0.8028,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8205,
+        "recency": 0.7268,
         "story_heat": 0.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 34,
+      "enterprise_importance_score": 33,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -73,160 +150,6 @@
         "published_at": "2026-12-04T22:38:42Z",
         "ai_score": 0.91,
         "ai_label": "developer_tool",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_294380d1fa5d",
-      "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-          "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T15:30:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-          "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T15:30:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8132,
-      "importance": 0.8132,
-      "importance_score": 0.8132,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7401,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 33,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T15:30:06Z",
-      "latest_at": "2026-12-04T15:30:06Z",
-      "primary_item": {
-        "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-        "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "published_at": "2026-12-04T15:30:06Z",
-        "ai_score": 0.95,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_9d2088865661",
-      "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8062,
-      "importance": 0.8062,
-      "importance_score": 0.8062,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7454,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 33,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T16:00:00Z",
-      "latest_at": "2026-12-04T16:00:00Z",
-      "primary_item": {
-        "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-        "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "published_at": "2026-12-04T16:00:00Z",
-        "ai_score": 0.91,
-        "ai_label": "ai_product_update",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -269,19 +192,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.816,
-      "importance": 0.816,
-      "importance_score": 0.816,
+      "score": 0.7996,
+      "importance": 0.7996,
+      "importance_score": 0.7996,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8,
+        "recency": 0.7086,
         "story_heat": 0.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 34,
+      "enterprise_importance_score": 33,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -346,19 +269,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.813,
-      "importance": 0.813,
-      "importance_score": 0.813,
+      "score": 0.7959,
+      "importance": 0.7959,
+      "importance_score": 0.7959,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8275,
+        "recency": 0.733,
         "story_heat": 0.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 34,
+      "enterprise_importance_score": 33,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "product_update",
@@ -385,101 +308,6 @@
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
         "enterprise_content_type": "product_update",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_58767f83dbd6",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7426,
-      "importance": 0.7426,
-      "importance_score": 0.7426,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7224,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 41,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T13:49:36.124465Z",
-      "latest_at": "2026-12-04T13:49:36.124465Z",
-      "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-04T13:49:36.124465Z",
-        "ai_score": 1.0,
-        "ai_label": "industry_business",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
         "enterprise_reason": "未命中明确企业AI业务场景"
       }
     },
@@ -518,19 +346,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8124,
-      "importance": 0.8124,
-      "importance_score": 0.8124,
+      "score": 0.7955,
+      "importance": 0.7955,
+      "importance_score": 0.7955,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8247,
+        "recency": 0.7305,
         "story_heat": 0.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 34,
+      "enterprise_importance_score": 33,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -561,261 +389,110 @@
       }
     },
     {
-      "story_id": "story_eee0d63686ed",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_e60e38ec0b08",
+      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        },
-        {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.224000Z"
+        },
+        {
+          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T17:22:31Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 4,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hacker News",
+        "Readhub · AI",
+        "hackernews",
+        "www.anthropic.com"
       ],
       "items": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        },
-        {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7426,
-      "importance": 0.7426,
-      "importance_score": 0.7426,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7224,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 41,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "product_update",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T13:49:36.124465Z",
-      "latest_at": "2026-12-04T13:49:36.124465Z",
-      "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-04T13:49:36.124465Z",
-        "ai_score": 1.0,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "product_update",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_95820ed58f2a",
-      "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8023,
-      "importance": 0.8023,
-      "importance_score": 0.8023,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7685,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 34,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T18:06:45Z",
-      "latest_at": "2026-12-04T18:06:45Z",
-      "primary_item": {
-        "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-        "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "published_at": "2026-12-04T18:06:45Z",
-        "ai_score": 0.87,
-        "ai_label": "ai_general",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_2df82173bb28",
-      "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-03",
-      "source_name": "WaytoAGI",
-      "sources": [
-        {
-          "id": "f20b52229a368995b48d8f810b9017a809cc0fc6",
-          "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T13:49:36.124465Z"
         },
         {
-          "id": "a020f6c5b6cc80f0fcb7d7bb6c1cf360353362cf",
-          "title": "明明装好了 Claude Code，为什么终端还提示“找不到命令”？这篇从敲下 claude 的那一刻讲起，把终端窗口、命令解释器、PATH、软链接和执行权限串起来，带你看懂电脑如何找到程序并启动它。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T13:49:36.124465Z"
+          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.224000Z"
         },
         {
-          "id": "e3959dc6fa7cc45bf043b03876e1e8d86f003d16",
-          "title": "让 Agent 定时发简报、自动跟进任务，光加一个定时器还不够：它得记住进度、应对中断，也得知道什么时候该请示、什么时候别打扰。本文拆解了 Anthropic 的常驻 Agent 架构，讲清事件接收、定时唤醒、记忆保存、权限控制和结果通知如何配合。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T13:49:36.124465Z"
+          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T17:22:31Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
         }
       ],
-      "source_count": 3,
-      "source_names": [
-        "社区更新 · 2026-12-03"
-      ],
-      "items": [
-        {
-          "id": "f20b52229a368995b48d8f810b9017a809cc0fc6",
-          "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        },
-        {
-          "id": "a020f6c5b6cc80f0fcb7d7bb6c1cf360353362cf",
-          "title": "明明装好了 Claude Code，为什么终端还提示“找不到命令”？这篇从敲下 claude 的那一刻讲起，把终端窗口、命令解释器、PATH、软链接和执行权限串起来，带你看懂电脑如何找到程序并启动它。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        },
-        {
-          "id": "e3959dc6fa7cc45bf043b03876e1e8d86f003d16",
-          "title": "让 Agent 定时发简报、自动跟进任务，光加一个定时器还不够：它得记住进度、应对中断，也得知道什么时候该请示、什么时候别打扰。本文拆解了 Anthropic 的常驻 Agent 架构，讲清事件接收、定时唤醒、记忆保存、权限控制和结果通知如何配合。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T13:49:36.124465Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5692,
-      "importance": 0.5692,
-      "importance_score": 0.5692,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5958,
+      "importance": 0.5958,
+      "importance_score": 0.5958,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7224,
-        "story_heat": 0.5
+        "recency": 1.0,
+        "story_heat": 0.75
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 39,
+      "enterprise_importance_score": 37,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -825,17 +502,111 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:49:36.124465Z",
-      "latest_at": "2026-12-04T13:49:36.124465Z",
+      "earliest_at": "2026-12-05T17:22:31Z",
+      "latest_at": "2026-12-05T20:44:46.149522Z",
       "primary_item": {
-        "id": "f20b52229a368995b48d8f810b9017a809cc0fc6",
-        "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-03",
-        "source_name": "WaytoAGI",
-        "published_at": "2026-12-04T13:49:36.124465Z",
+        "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Readhub · AI",
+        "source_name": "TopHub",
+        "published_at": null,
         "ai_score": 0.65,
-        "ai_label": "model_release",
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_5e0b8e738453",
+      "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+      "url": "https://mistral.ai/products/vibe",
+      "primary_url": "https://mistral.ai/products/vibe",
+      "source": "mistral.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.220000Z"
+        },
+        {
+          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:38:36Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "mistral.ai"
+      ],
+      "items": [
+        {
+          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.220000Z"
+        },
+        {
+          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:38:36Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5397,
+      "importance": 0.5397,
+      "importance_score": 0.5397,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9662,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T15:38:36Z",
+      "latest_at": "2026-12-05T18:21:43.220000Z",
+      "primary_item": {
+        "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+        "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+        "url": "https://mistral.ai/products/vibe",
+        "source": "mistral.ai",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-05T18:21:43.220000Z",
+        "ai_score": 0.65,
+        "ai_label": "developer_tool",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -915,15 +686,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5585,
-      "importance": 0.5585,
-      "importance_score": 0.5585,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9314,
+        "recency": 0.825,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -956,128 +727,90 @@
       }
     },
     {
-      "story_id": "story_977b13d55e77",
-      "title": "Claude 仍会被旧的越狱漏洞骗过",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "primary_url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "spectrum.ieee.org",
+      "story_id": "story_b18daacf4627",
+      "title": "Claude拒绝透露Dario Amodei妻子的信息",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "primary_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "source": "www.reddit.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "spectrum.ieee.org",
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T19:43:42.357000Z"
+          "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
-          "title": "克劳德仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T18:03:19Z"
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 2,
       "source_names": [
         "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "spectrum.ieee.org"
+        "www.reddit.com"
       ],
       "items": [
         {
-          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "spectrum.ieee.org",
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T19:43:42.357000Z"
+          "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
-          "title": "克劳德仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T18:03:19Z"
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5574,
-      "importance": 0.5574,
-      "importance_score": 0.5574,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5357,
+      "importance": 0.5357,
+      "importance_score": 0.5357,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7867,
-        "story_heat": 0.75
+        "recency": 0.9441,
+        "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 35,
+      "enterprise_importance_score": 36,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T18:03:19Z",
-      "latest_at": "2026-12-04T19:43:42.357000Z",
+      "earliest_at": "2026-12-05T14:04:26Z",
+      "latest_at": "2026-12-05T16:45:57.438000Z",
       "primary_item": {
-        "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-        "title": "Claude 仍会被旧的越狱漏洞骗过",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "source": "spectrum.ieee.org",
+        "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+        "title": "Claude拒绝透露Dario Amodei妻子的信息",
+        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+        "source": "www.reddit.com",
         "source_name": "Buzzing",
-        "published_at": "2026-12-04T19:43:42.357000Z",
+        "published_at": "2026-12-05T16:45:57.438000Z",
         "ai_score": 0.65,
         "ai_label": "model_release",
         "enterprise_score": 0,
@@ -1160,19 +893,19 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5509,
-      "importance": 0.5509,
-      "importance_score": 0.5509,
+      "score": 0.5326,
+      "importance": 0.5326,
+      "importance_score": 0.5326,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8894,
+        "recency": 0.7878,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 36,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1218,12 +951,12 @@
           "published_at": "2026-12-05T03:41:34.468000Z"
         },
         {
-          "id": "82a9394c17a7824ed5a1dfd76a9f89db56e25899",
+          "id": "b09929d544200480bcf48b4531944d5408e8a70c",
           "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T22:01:24Z"
         },
         {
@@ -1238,7 +971,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.newscientist.com"
       ],
@@ -1253,12 +986,12 @@
           "published_at": "2026-12-05T03:41:34.468000Z"
         },
         {
-          "id": "82a9394c17a7824ed5a1dfd76a9f89db56e25899",
+          "id": "b09929d544200480bcf48b4531944d5408e8a70c",
           "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T22:01:24Z"
         },
         {
@@ -1273,19 +1006,19 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5497,
-      "importance": 0.5497,
-      "importance_score": 0.5497,
+      "score": 0.5315,
+      "importance": 0.5315,
+      "importance_score": 0.5315,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8825,
+        "recency": 0.7817,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 36,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1314,6 +1047,100 @@
       }
     },
     {
+      "story_id": "story_efc461748eb8",
+      "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "primary_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:23:49Z"
+        },
+        {
+          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://news.ycombinator.com/item?id=50773867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T14:23:49Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:23:49Z"
+        },
+        {
+          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://news.ycombinator.com/item?id=50773867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T14:23:49Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.53,
+      "importance": 0.53,
+      "importance_score": 0.53,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9124,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T14:23:49Z",
+      "latest_at": "2026-12-05T14:23:49Z",
+      "primary_item": {
+        "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+        "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "published_at": "2026-12-05T14:23:49Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
       "story_id": "story_2ced144ca303",
       "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
       "url": "https://echo.ls/dots-cwc",
@@ -1331,12 +1158,12 @@
           "published_at": "2026-12-05T02:05:36.752000Z"
         },
         {
-          "id": "d4ea1ebc351d3da06f47fba8e07bb8b758cbda29",
+          "id": "0254f9e5f8442253515f5a45622b9dd31012a1cd",
           "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
           "url": "https://echo.ls/dots-cwc",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T00:32:42Z"
         },
         {
@@ -1351,7 +1178,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "echo.ls",
         "hackernews"
       ],
@@ -1366,12 +1193,12 @@
           "published_at": "2026-12-05T02:05:36.752000Z"
         },
         {
-          "id": "d4ea1ebc351d3da06f47fba8e07bb8b758cbda29",
+          "id": "0254f9e5f8442253515f5a45622b9dd31012a1cd",
           "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
           "url": "https://echo.ls/dots-cwc",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T00:32:42Z"
         },
         {
@@ -1386,19 +1213,19 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.546,
-      "importance": 0.546,
-      "importance_score": 0.546,
+      "score": 0.5283,
+      "importance": 0.5283,
+      "importance_score": 0.5283,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8624,
+        "recency": 0.7639,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 36,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1419,6 +1246,100 @@
         "published_at": "2026-12-05T02:05:36.752000Z",
         "ai_score": 0.65,
         "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_7c08f69e9a61",
+      "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5282,
+      "importance": 0.5282,
+      "importance_score": 0.5282,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9022,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-05T13:36:57Z",
+      "primary_item": {
+        "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+        "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
+        "published_at": "2026-12-05T13:36:57Z",
+        "ai_score": 0.65,
+        "ai_label": "curated_hotlist",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -1480,19 +1401,19 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5254,
+      "importance": 0.5254,
+      "importance_score": 0.5254,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.8865,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 37,
+      "enterprise_importance_score": 36,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1591,19 +1512,19 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5419,
-      "importance": 0.5419,
-      "importance_score": 0.5419,
+      "score": 0.5246,
+      "importance": 0.5246,
+      "importance_score": 0.5246,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8395,
+        "recency": 0.7436,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 36,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1684,15 +1605,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5414,
-      "importance": 0.5414,
-      "importance_score": 0.5414,
+      "score": 0.5213,
+      "importance": 0.5213,
+      "importance_score": 0.5213,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9755,
+        "recency": 0.864,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -1777,15 +1698,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5394,
-      "importance": 0.5394,
-      "importance_score": 0.5394,
+      "score": 0.5195,
+      "importance": 0.5195,
+      "importance_score": 0.5195,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9643,
+        "recency": 0.8541,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -1871,15 +1792,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.538,
-      "importance": 0.538,
-      "importance_score": 0.538,
+      "score": 0.5184,
+      "importance": 0.5184,
+      "importance_score": 0.5184,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9569,
+        "recency": 0.8476,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -1904,6 +1825,100 @@
         "published_at": "2026-12-05T09:17:32.063000Z",
         "ai_score": 0.65,
         "ai_label": "industry_business",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_5be331ecdca1",
+      "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "primary_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "www.bbc.co.uk",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T06:53:27.828000Z"
+        },
+        {
+          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T06:46:26Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "BBC News",
+        "www.bbc.co.uk"
+      ],
+      "items": [
+        {
+          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T06:53:27.828000Z"
+        },
+        {
+          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T06:46:26Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5132,
+      "importance": 0.5132,
+      "importance_score": 0.5132,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8187,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T06:46:26Z",
+      "latest_at": "2026-12-05T06:53:27.828000Z",
+      "primary_item": {
+        "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+        "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "source": "www.bbc.co.uk",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-05T06:53:27.828000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_product_update",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
