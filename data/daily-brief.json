@@ -1,77 +1,94 @@
 {
-  "generated_at": "2026-12-06T01:58:01.515222Z",
+  "generated_at": "2026-12-06T09:53:25.942009Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_819f28e69b8a",
-      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
+      "story_id": "story_aa094c677227",
+      "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "source_name": "Curated Media",
       "sources": [
         {
-          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
-          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-05T09:00:00Z"
+          "id": "ccdb8a847e22efd51f5b7c757a3b8f7202f5e650",
+          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-05T19:49:32Z"
+        },
+        {
+          "id": "5ea2f7ff97c36752e7c11eb4e8bc6ffa73a1636c",
+          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "www.theverge.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T08:45:40.320000Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "OpenAI News"
+        "The Verge",
+        "www.theverge.com"
       ],
       "items": [
         {
-          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
-          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-05T09:00:00Z"
+          "id": "ccdb8a847e22efd51f5b7c757a3b8f7202f5e650",
+          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-05T19:49:32Z"
+        },
+        {
+          "id": "5ea2f7ff97c36752e7c11eb4e8bc6ffa73a1636c",
+          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "www.theverge.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T08:45:40.320000Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8209,
-      "importance": 0.8209,
-      "importance_score": 0.8209,
-      "importance_label": "官方更新",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6074,
+      "importance": 0.6074,
+      "importance_score": 0.6074,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7827,
-        "story_heat": 0.0
+        "editorial": 0.5328,
+        "source_tier": 0.58,
+        "ai_relevance": 0.74,
+        "recency": 0.8162,
+        "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 34,
+      "enterprise_importance_score": 40,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "official",
+      "category": "watch",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-05T09:00:00Z",
-      "latest_at": "2026-12-05T09:00:00Z",
+      "earliest_at": "2026-12-05T19:49:32Z",
+      "latest_at": "2026-12-06T08:45:40.320000Z",
       "primary_item": {
-        "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
-        "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "published_at": "2026-12-05T09:00:00Z",
-        "ai_score": 0.95,
+        "id": "ccdb8a847e22efd51f5b7c757a3b8f7202f5e650",
+        "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge",
+        "source_name": "Curated Media",
+        "published_at": "2026-12-05T19:49:32Z",
+        "ai_score": 0.74,
         "ai_label": "ai_product_update",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
@@ -134,19 +151,19 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6011,
-      "importance": 0.6011,
-      "importance_score": 0.6011,
+      "score": 0.5822,
+      "importance": 0.5822,
+      "importance_score": 0.5822,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.504,
         "source_tier": 0.5,
         "ai_relevance": 0.7,
-        "recency": 0.9714,
+        "recency": 0.8664,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 40,
+      "enterprise_importance_score": 39,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -201,12 +218,12 @@
           "published_at": "2026-12-05T18:21:43.224000Z"
         },
         {
-          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
           "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T17:22:31Z"
         },
         {
@@ -221,7 +238,7 @@
       ],
       "source_count": 4,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "Readhub · AI",
         "hackernews",
         "www.anthropic.com"
@@ -246,12 +263,12 @@
           "published_at": "2026-12-05T18:21:43.224000Z"
         },
         {
-          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
           "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T17:22:31Z"
         },
         {
@@ -266,15 +283,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5827,
-      "importance": 0.5827,
-      "importance_score": 0.5827,
+      "score": 0.5647,
+      "importance": 0.5647,
+      "importance_score": 0.5647,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9274,
+        "recency": 0.8271,
         "story_heat": 0.75
       },
       "enterprise_score": 0,
@@ -307,6 +324,232 @@
       }
     },
     {
+      "story_id": "story_4067f4c7924d",
+      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "primary_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "oleksgorpynich.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T05:01:57.049000Z"
+        },
+        {
+          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T23:13:03Z"
+        },
+        {
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T23:13:03Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "oleksgorpynich.com"
+      ],
+      "items": [
+        {
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T05:01:57.049000Z"
+        },
+        {
+          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T23:13:03Z"
+        },
+        {
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T23:13:03Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5586,
+      "importance": 0.5586,
+      "importance_score": 0.5586,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9323,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T23:13:03Z",
+      "latest_at": "2026-12-06T05:01:57.049000Z",
+      "primary_item": {
+        "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+        "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "source": "oleksgorpynich.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-06T05:01:57.049000Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_7c08f69e9a61",
+      "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "kidger.site",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "kidger.site",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.172000Z"
+        },
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "kidger.site"
+      ],
+      "items": [
+        {
+          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "kidger.site",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.172000Z"
+        },
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5523,
+      "importance": 0.5523,
+      "importance_score": 0.5523,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8969,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-06T02:21:33.172000Z",
+      "primary_item": {
+        "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+        "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "kidger.site",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-06T02:21:33.172000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
       "story_id": "story_efc461748eb8",
       "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
       "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
@@ -324,12 +567,12 @@
           "published_at": "2026-12-05T23:57:34.608000Z"
         },
         {
-          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
           "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:23:49Z"
         },
         {
@@ -344,7 +587,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "journals.sagepub.com"
       ],
@@ -359,12 +602,12 @@
           "published_at": "2026-12-05T23:57:34.608000Z"
         },
         {
-          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
           "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:23:49Z"
         },
         {
@@ -379,15 +622,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5657,
-      "importance": 0.5657,
-      "importance_score": 0.5657,
+      "score": 0.5468,
+      "importance": 0.5468,
+      "importance_score": 0.5468,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9714,
+        "recency": 0.8664,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -411,6 +654,100 @@
         "source_name": "Buzzing",
         "published_at": "2026-12-05T23:57:34.608000Z",
         "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_8bcc8d770c91",
+      "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "primary_url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "source": "Wired AI",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "31d1960cbc684beb187bcaa6c02370348bee2a92",
+          "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+          "source": "Wired AI",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T13:00:00Z"
+        },
+        {
+          "id": "544977c79c3a6ea6f2643253baf0ac24cc21c8c4",
+          "title": "模糊发布正在加剧加密恐慌 / Vagueposting Is Fueling Encryption Panic",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T18:11:54Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "Wired AI"
+      ],
+      "items": [
+        {
+          "id": "31d1960cbc684beb187bcaa6c02370348bee2a92",
+          "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+          "source": "Wired AI",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T13:00:00Z"
+        },
+        {
+          "id": "544977c79c3a6ea6f2643253baf0ac24cc21c8c4",
+          "title": "模糊发布正在加剧加密恐慌 / Vagueposting Is Fueling Encryption Panic",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T18:11:54Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5468,
+      "importance": 0.5468,
+      "importance_score": 0.5468,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.4824,
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.7396,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 38,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:00:00Z",
+      "latest_at": "2026-12-05T18:11:54Z",
+      "primary_item": {
+        "id": "31d1960cbc684beb187bcaa6c02370348bee2a92",
+        "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+        "source": "Wired AI",
+        "source_name": "OPML RSS",
+        "published_at": "2026-12-05T13:00:00Z",
+        "ai_score": 0.67,
         "ai_label": "ai_general",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
@@ -492,15 +829,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5643,
-      "importance": 0.5643,
-      "importance_score": 0.5643,
+      "score": 0.5456,
+      "importance": 0.5456,
+      "importance_score": 0.5456,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.964,
+        "recency": 0.8598,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -533,72 +870,71 @@
       }
     },
     {
-      "story_id": "story_8bcc8d770c91",
-      "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-      "primary_url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-      "source": "Wired AI",
-      "source_name": "OPML RSS",
+      "story_id": "story_9db653cb8d4b",
+      "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
+      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "primary_url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "source": "www.axios.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "31d1960cbc684beb187bcaa6c02370348bee2a92",
-          "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
-          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-          "source": "Wired AI",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T13:00:00Z"
+          "id": "58eb37fe5a75409ec1c7c267444dcea266efc740",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T09:33:44.516000Z"
         },
         {
-          "id": "544977c79c3a6ea6f2643253baf0ac24cc21c8c4",
-          "title": "模糊发布正在加剧加密恐慌 / Vagueposting Is Fueling Encryption Panic",
-          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T18:11:54Z"
+          "id": "97d5a828382ee8397d9af9ff2d97f8d4a2621998",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T17:33:49.187000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "Wired AI"
+        "www.axios.com"
       ],
       "items": [
         {
-          "id": "31d1960cbc684beb187bcaa6c02370348bee2a92",
-          "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
-          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-          "source": "Wired AI",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T13:00:00Z"
+          "id": "58eb37fe5a75409ec1c7c267444dcea266efc740",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T09:33:44.516000Z"
         },
         {
-          "id": "544977c79c3a6ea6f2643253baf0ac24cc21c8c4",
-          "title": "模糊发布正在加剧加密恐慌 / Vagueposting Is Fueling Encryption Panic",
-          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T18:11:54Z"
+          "id": "97d5a828382ee8397d9af9ff2d97f8d4a2621998",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T17:33:49.187000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.563,
-      "importance": 0.563,
-      "importance_score": 0.563,
+      "score": 0.5449,
+      "importance": 0.5449,
+      "importance_score": 0.5449,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.4824,
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.8292,
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9953,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 38,
+      "enterprise_importance_score": 37,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -608,17 +944,110 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T13:00:00Z",
-      "latest_at": "2026-12-05T18:11:54Z",
+      "earliest_at": "2026-12-05T17:33:49.187000Z",
+      "latest_at": "2026-12-06T09:33:44.516000Z",
       "primary_item": {
-        "id": "31d1960cbc684beb187bcaa6c02370348bee2a92",
-        "title": "模糊发布正在加剧人工智能相关的加密恐慌 / Vagueposting Is Fueling AI-Related Encryption Panic",
-        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-        "source": "Wired AI",
-        "source_name": "OPML RSS",
-        "published_at": "2026-12-05T13:00:00Z",
-        "ai_score": 0.67,
-        "ai_label": "ai_general",
+        "id": "58eb37fe5a75409ec1c7c267444dcea266efc740",
+        "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
+        "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+        "source": "www.axios.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-06T09:33:44.516000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_tech",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_53db8631f680",
+      "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "primary_url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ec7b5604923cba76d023f4440551da419cfff502",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T09:17:36.133000Z"
+        },
+        {
+          "id": "d15a379d0971b6c14a0e80609065362824440448",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T19:57:37.285000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "ec7b5604923cba76d023f4440551da419cfff502",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T09:17:36.133000Z"
+        },
+        {
+          "id": "d15a379d0971b6c14a0e80609065362824440448",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T19:57:37.285000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5443,
+      "importance": 0.5443,
+      "importance_score": 0.5443,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9914,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 37,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T19:57:37.285000Z",
+      "latest_at": "2026-12-06T09:17:36.133000Z",
+      "primary_item": {
+        "id": "ec7b5604923cba76d023f4440551da419cfff502",
+        "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
+        "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+        "source": "www.ft.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-06T09:17:36.133000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_product_update",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -699,15 +1128,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5604,
-      "importance": 0.5604,
-      "importance_score": 0.5604,
+      "score": 0.542,
+      "importance": 0.542,
+      "importance_score": 0.542,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9419,
+        "recency": 0.8401,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -812,15 +1241,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5597,
-      "importance": 0.5597,
-      "importance_score": 0.5597,
+      "score": 0.5414,
+      "importance": 0.5414,
+      "importance_score": 0.5414,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9383,
+        "recency": 0.8369,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -853,68 +1282,68 @@
       }
     },
     {
-      "story_id": "story_4067f4c7924d",
-      "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "primary_url": "https://oleksgorpynich.com/blog/claude-drone",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_6a7d365698bd",
+      "title": "MAI Transcribe 2.5：语音识别的新前沿",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "primary_url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "source": "microsoft.ai",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
-          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+          "source": "microsoft.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T06:21:43.764000Z"
+        },
+        {
+          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T23:13:03Z"
-        },
-        {
-          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
-          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "url": "https://news.ycombinator.com/item?id=50778976",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T23:13:03Z"
+          "published_at": "2026-12-06T04:03:56Z"
         }
       ],
       "source_count": 2,
       "source_names": [
         "Hacker News",
-        "hackernews"
+        "microsoft.ai"
       ],
       "items": [
         {
-          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
-          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+          "source": "microsoft.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T06:21:43.764000Z"
+        },
+        {
+          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T23:13:03Z"
-        },
-        {
-          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
-          "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "url": "https://news.ycombinator.com/item?id=50778976",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T23:13:03Z"
+          "published_at": "2026-12-06T04:03:56Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5388,
-      "importance": 0.5388,
-      "importance_score": 0.5388,
+      "score": 0.5369,
+      "importance": 0.5369,
+      "importance_score": 0.5369,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9611,
+        "recency": 0.9503,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -928,17 +1357,299 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T23:13:03Z",
-      "latest_at": "2026-12-05T23:13:03Z",
+      "earliest_at": "2026-12-06T04:03:56Z",
+      "latest_at": "2026-12-06T06:21:43.764000Z",
       "primary_item": {
-        "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
-        "title": "我给了克劳德一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
+        "title": "MAI Transcribe 2.5：语音识别的新前沿",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+        "source": "microsoft.ai",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-06T06:21:43.764000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_58b91e16b675",
+      "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "primary_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T02:30:00Z"
+        },
+        {
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T02:30:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T02:30:00Z"
+        },
+        {
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T02:30:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5276,
+      "importance": 0.5276,
+      "importance_score": 0.5276,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8988,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T02:30:00Z",
+      "latest_at": "2026-12-06T02:30:00Z",
+      "primary_item": {
+        "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+        "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
         "source": "Hacker News",
         "source_name": "TechURLs",
-        "published_at": "2026-12-05T23:13:03Z",
+        "published_at": "2026-12-06T02:30:00Z",
         "ai_score": 0.65,
         "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_25ccf90f4c6e",
+      "title": "智能体记忆的惨痛教训",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "primary_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hatchery.build",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "39c957a78afadcab6daa1530f05cdc2cdf3ab0d7",
+          "title": "智能体记忆的惨痛教训",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "hatchery.build",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:05:51.115000Z"
+        },
+        {
+          "id": "d2084f15102113946eaa7451f7a3518ac429ced8",
+          "title": "智能体记忆的惨痛教训 / The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:28Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hatchery.build"
+      ],
+      "items": [
+        {
+          "id": "39c957a78afadcab6daa1530f05cdc2cdf3ab0d7",
+          "title": "智能体记忆的惨痛教训",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "hatchery.build",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:05:51.115000Z"
+        },
+        {
+          "id": "d2084f15102113946eaa7451f7a3518ac429ced8",
+          "title": "智能体记忆的惨痛教训 / The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:28Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5266,
+      "importance": 0.5266,
+      "importance_score": 0.5266,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8936,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T00:06:28Z",
+      "latest_at": "2026-12-06T02:05:51.115000Z",
+      "primary_item": {
+        "id": "39c957a78afadcab6daa1530f05cdc2cdf3ab0d7",
+        "title": "智能体记忆的惨痛教训",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "source": "hatchery.build",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-06T02:05:51.115000Z",
+        "ai_score": 0.65,
+        "ai_label": "agent_workflow",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_9c5bc6e00716",
+      "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:27Z"
+        },
+        {
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:27Z"
+        },
+        {
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5221,
+      "importance": 0.5221,
+      "importance_score": 0.5221,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8683,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T00:06:27Z",
+      "latest_at": "2026-12-06T00:06:27Z",
+      "primary_item": {
+        "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+        "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "url": "https://ghollbeck.github.io/claude-coke-blog",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
+        "published_at": "2026-12-06T00:06:27Z",
+        "ai_score": 0.65,
+        "ai_label": "curated_hotlist",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -1000,15 +1711,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5354,
-      "importance": 0.5354,
-      "importance_score": 0.5354,
+      "score": 0.517,
+      "importance": 0.517,
+      "importance_score": 0.517,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9419,
+        "recency": 0.8401,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -1094,15 +1805,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5328,
-      "importance": 0.5328,
-      "importance_score": 0.5328,
+      "score": 0.5147,
+      "importance": 0.5147,
+      "importance_score": 0.5147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9276,
+        "recency": 0.8273,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
@@ -1152,18 +1863,18 @@
           "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
           "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
           "url": "https://mistral.ai/products/vibe",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "mistral.ai"
       ],
       "items": [
@@ -1177,30 +1888,30 @@
           "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
           "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
           "url": "https://mistral.ai/products/vibe",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5271,
-      "importance": 0.5271,
-      "importance_score": 0.5271,
+      "score": 0.5096,
+      "importance": 0.5096,
+      "importance_score": 0.5096,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.896,
+        "recency": 0.7991,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 36,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1246,18 +1957,18 @@
           "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "id": "7619dc539de34eae70f591e68e54d09b11e02f32",
           "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
           "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "www.reddit.com"
       ],
       "items": [
@@ -1271,30 +1982,30 @@
           "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "id": "7619dc539de34eae70f591e68e54d09b11e02f32",
           "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
           "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5234,
-      "importance": 0.5234,
-      "importance_score": 0.5234,
+      "score": 0.5064,
+      "importance": 0.5064,
+      "importance_score": 0.5064,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8756,
+        "recency": 0.7809,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 36,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -1315,662 +2026,6 @@
         "published_at": "2026-12-05T16:45:57.438000Z",
         "ai_score": 0.65,
         "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_7c08f69e9a61",
-      "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff",
-      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://kidger.site/thoughts/just-know-stuff",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T13:36:57Z"
-        },
-        {
-          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://news.ycombinator.com/item?id=50773386",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T13:36:57Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://kidger.site/thoughts/just-know-stuff",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T13:36:57Z"
-        },
-        {
-          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://news.ycombinator.com/item?id=50773386",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T13:36:57Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5164,
-      "importance": 0.5164,
-      "importance_score": 0.5164,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8366,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T13:36:57Z",
-      "latest_at": "2026-12-05T13:36:57Z",
-      "primary_item": {
-        "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-        "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-        "url": "https://kidger.site/thoughts/just-know-stuff",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli",
-        "published_at": "2026-12-05T13:36:57Z",
-        "ai_score": 0.65,
-        "ai_label": "curated_hotlist",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_d1aa340a6435",
-      "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T12:24:21.053000Z"
-        },
-        {
-          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T12:24:21.053000Z"
-        },
-        {
-          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5138,
-      "importance": 0.5138,
-      "importance_score": 0.5138,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8222,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T12:20:42.425559Z",
-      "latest_at": "2026-12-05T12:24:21.053000Z",
-      "primary_item": {
-        "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-        "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
-        "url": "https://github.com/Alishahryar1/free-claude-code",
-        "source": "github",
-        "source_name": "NewsNow",
-        "published_at": "2026-12-05T12:24:21.053000Z",
-        "ai_score": 0.65,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_a186bea55221",
-      "title": "Binance推出1000万美元计划，帮助加密行业应对AI驱动的加密威胁",
-      "url": "https://reut.rs/4kPvj0C",
-      "primary_url": "https://reut.rs/4kPvj0C",
-      "source": "reut.rs",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "4c740ab0b5a3ecb2fc7921fb64c1dbb2a29a49e3",
-          "title": "Binance推出1000万美元计划，帮助加密行业应对AI驱动的加密威胁",
-          "url": "https://reut.rs/4kPvj0C",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T10:37:33.480000Z"
-        },
-        {
-          "id": "befa03e80231ac367750707b2c0e9b007d235c94",
-          "title": "Binance 启动 1000 万美元计划，帮助加密行业应对 AI 驱动的加密威胁",
-          "url": "https://reut.rs/4kPvj0C",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T09:49:40.481000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "reut.rs"
-      ],
-      "items": [
-        {
-          "id": "4c740ab0b5a3ecb2fc7921fb64c1dbb2a29a49e3",
-          "title": "Binance推出1000万美元计划，帮助加密行业应对AI驱动的加密威胁",
-          "url": "https://reut.rs/4kPvj0C",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T10:37:33.480000Z"
-        },
-        {
-          "id": "befa03e80231ac367750707b2c0e9b007d235c94",
-          "title": "Binance 启动 1000 万美元计划，帮助加密行业应对 AI 驱动的加密威胁",
-          "url": "https://reut.rs/4kPvj0C",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T09:49:40.481000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.51,
-      "importance": 0.51,
-      "importance_score": 0.51,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8013,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T09:49:40.481000Z",
-      "latest_at": "2026-12-05T10:37:33.480000Z",
-      "primary_item": {
-        "id": "4c740ab0b5a3ecb2fc7921fb64c1dbb2a29a49e3",
-        "title": "Binance推出1000万美元计划，帮助加密行业应对AI驱动的加密威胁",
-        "url": "https://reut.rs/4kPvj0C",
-        "source": "reut.rs",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-05T10:37:33.480000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_general",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_9ea48d078ab8",
-      "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-      "primary_url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-      "source": "finance.yahoo.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d9d2c183e88e6339993da498480cf112fd7b6c67",
-          "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T09:49:40.431000Z"
-        },
-        {
-          "id": "b67808856c156d7d87d075febc85c91155a231d6",
-          "title": "比特币暴跌至42,000美元以下，量子计算股强势一周遭遇OpenAI传闻 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T02:53:31.365000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "finance.yahoo.com"
-      ],
-      "items": [
-        {
-          "id": "d9d2c183e88e6339993da498480cf112fd7b6c67",
-          "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T09:49:40.431000Z"
-        },
-        {
-          "id": "b67808856c156d7d87d075febc85c91155a231d6",
-          "title": "比特币暴跌至42,000美元以下，量子计算股强势一周遭遇OpenAI传闻 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T02:53:31.365000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5084,
-      "importance": 0.5084,
-      "importance_score": 0.5084,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7921,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T02:53:31.365000Z",
-      "latest_at": "2026-12-05T09:49:40.431000Z",
-      "primary_item": {
-        "id": "d9d2c183e88e6339993da498480cf112fd7b6c67",
-        "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-        "source": "finance.yahoo.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-05T09:49:40.431000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_5be331ecdca1",
-      "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "www.bbc.co.uk",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
-          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T06:53:27.828000Z"
-        },
-        {
-          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
-          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T06:46:26Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BBC News",
-        "www.bbc.co.uk"
-      ],
-      "items": [
-        {
-          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
-          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T06:53:27.828000Z"
-        },
-        {
-          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
-          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T06:46:26Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5025,
-      "importance": 0.5025,
-      "importance_score": 0.5025,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7592,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T06:46:26Z",
-      "latest_at": "2026-12-05T06:53:27.828000Z",
-      "primary_item": {
-        "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
-        "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "source": "www.bbc.co.uk",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-05T06:53:27.828000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_d2be09f8e73d",
-      "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "primary_url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "source": "New York Times",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "546e9e518c2954a8e971cd2e41955a23246739eb",
-          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-          "source": "New York Times",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T05:01:08Z"
-        },
-        {
-          "id": "65c93c0b094a2bab10a32cb9bb214082750df82b",
-          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T05:01:08Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "New York Times",
-        "www.nytimes.com"
-      ],
-      "items": [
-        {
-          "id": "546e9e518c2954a8e971cd2e41955a23246739eb",
-          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-          "source": "New York Times",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T05:01:08Z"
-        },
-        {
-          "id": "65c93c0b094a2bab10a32cb9bb214082750df82b",
-          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T05:01:08Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4988,
-      "importance": 0.4988,
-      "importance_score": 0.4988,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.739,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T05:01:08Z",
-      "latest_at": "2026-12-05T05:01:08Z",
-      "primary_item": {
-        "id": "546e9e518c2954a8e971cd2e41955a23246739eb",
-        "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-        "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-        "source": "New York Times",
-        "source_name": "TechURLs",
-        "published_at": "2026-12-05T05:01:08Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_general",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_1e624d75eeaf",
-      "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
-      "primary_url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
-      "source": "www.nytimes.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6269e499f7030e6bf21c5cfac1c6e5d01b8e3fae",
-          "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T03:09:41.234000Z"
-        },
-        {
-          "id": "ebe71fd580a60991e8a8eee6dcebe519658a2854",
-          "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构",
-          "url": "https://nyti.ms/4949yTC",
-          "source": "nyti.ms",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T02:53:31.358000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "nyti.ms",
-        "www.nytimes.com"
-      ],
-      "items": [
-        {
-          "id": "6269e499f7030e6bf21c5cfac1c6e5d01b8e3fae",
-          "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T03:09:41.234000Z"
-        },
-        {
-          "id": "ebe71fd580a60991e8a8eee6dcebe519658a2854",
-          "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构",
-          "url": "https://nyti.ms/4949yTC",
-          "source": "nyti.ms",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T02:53:31.358000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4953,
-      "importance": 0.4953,
-      "importance_score": 0.4953,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7194,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T02:53:31.358000Z",
-      "latest_at": "2026-12-05T03:09:41.234000Z",
-      "primary_item": {
-        "id": "6269e499f7030e6bf21c5cfac1c6e5d01b8e3fae",
-        "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
-        "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
-        "source": "www.nytimes.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-05T03:09:41.234000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_general",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
