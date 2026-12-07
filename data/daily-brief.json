@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T08:43:57.348896Z",
+  "generated_at": "2026-12-07T22:17:25.920571Z",
   "window_hours": 24,
-  "total_items": 1,
+  "total_items": 2,
   "items": [
     {
       "story_id": "story_1788ddd74924",
@@ -38,19 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.5127,
-      "importance": 0.5127,
-      "importance_score": 0.5127,
+      "score": 0.4822,
+      "importance": 0.4822,
+      "importance_score": 0.4822,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9552,
+        "recency": 0.7854,
         "story_heat": 0.0
       },
       "enterprise_score": 83,
-      "enterprise_importance_score": 78,
+      "enterprise_importance_score": 77,
       "enterprise_primary_topic": "implementation_path",
       "enterprise_topics": [
         "implementation_path"
@@ -80,6 +80,85 @@
         ],
         "enterprise_content_type": "technical_practice",
         "enterprise_reason": "主题命中：企业AI落地路径；内容类型：技术实践；包含实施、架构、指标或结果信号"
+      }
+    },
+    {
+      "story_id": "story_40afd0078511",
+      "title": "来认识一下 Hunter，每个卖家都想要的人工智能销售代理 / Meet Hunter, the AI Sales Agent that Every Seller Wants in Their Corner",
+      "url": "https://www.salesforce.com/blog/hunter-sales-agent",
+      "primary_url": "https://www.salesforce.com/blog/hunter-sales-agent",
+      "source": "Salesforce Blog / Agentforce",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "3e3b78c9878b37498bd3a373ebcaef409903b61a",
+          "title": "来认识一下 Hunter，每个卖家都想要的人工智能销售代理 / Meet Hunter, the AI Sales Agent that Every Seller Wants in Their Corner",
+          "url": "https://www.salesforce.com/blog/hunter-sales-agent",
+          "source": "Salesforce Blog / Agentforce",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-07T14:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Salesforce Blog / Agentforce"
+      ],
+      "items": [
+        {
+          "id": "3e3b78c9878b37498bd3a373ebcaef409903b61a",
+          "title": "来认识一下 Hunter，每个卖家都想要的人工智能销售代理 / Meet Hunter, the AI Sales Agent that Every Seller Wants in Their Corner",
+          "url": "https://www.salesforce.com/blog/hunter-sales-agent",
+          "source": "Salesforce Blog / Agentforce",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-07T14:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.5484,
+      "importance": 0.5484,
+      "importance_score": 0.5484,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.4824,
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.8872,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 69,
+      "enterprise_importance_score": 71,
+      "enterprise_primary_topic": "sales_marketing_ai",
+      "enterprise_topics": [
+        "sales_marketing_ai"
+      ],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "主题命中：市场拓展与销售AI",
+      "enterprise_is_relevant": true,
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-07T14:00:00Z",
+      "latest_at": "2026-12-07T14:00:00Z",
+      "primary_item": {
+        "id": "3e3b78c9878b37498bd3a373ebcaef409903b61a",
+        "title": "来认识一下 Hunter，每个卖家都想要的人工智能销售代理 / Meet Hunter, the AI Sales Agent that Every Seller Wants in Their Corner",
+        "url": "https://www.salesforce.com/blog/hunter-sales-agent",
+        "source": "Salesforce Blog / Agentforce",
+        "source_name": "OPML RSS",
+        "published_at": "2026-12-07T14:00:00Z",
+        "ai_score": 0.67,
+        "ai_label": "agent_workflow",
+        "enterprise_score": 69,
+        "enterprise_primary_topic": "sales_marketing_ai",
+        "enterprise_topics": [
+          "sales_marketing_ai"
+        ],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "主题命中：市场拓展与销售AI"
       }
     }
   ]
