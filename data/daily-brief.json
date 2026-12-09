@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T19:53:31.737920Z",
+  "generated_at": "2026-12-09T04:26:16.533991Z",
   "window_hours": 24,
-  "total_items": 2,
+  "total_items": 1,
   "items": [
     {
       "story_id": "story_9ef860c0e459",
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.5202,
-      "importance": 0.5202,
-      "importance_score": 0.5202,
+      "score": 0.4994,
+      "importance": 0.4994,
+      "importance_score": 0.4994,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9969,
+        "recency": 0.8811,
         "story_heat": 0.0
       },
       "enterprise_score": 83,
@@ -80,85 +80,6 @@
         ],
         "enterprise_content_type": "technical_practice",
         "enterprise_reason": "主题命中：企业AI落地路径；内容类型：技术实践；包含实施、架构、指标或结果信号"
-      }
-    },
-    {
-      "story_id": "story_28a5d0d7a110",
-      "title": "30 分钟铸造：从零到第一个使用工具的代理 / Foundry in 30 Minutes: From Zero to Your First Tool-Using Agent",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
-      "primary_url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
-      "source": "Azure AI Foundry Blog",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "e83b40475396bad149d9ebaaada358e54239da3b",
-          "title": "30 分钟铸造：从零到第一个使用工具的代理 / Foundry in 30 Minutes: From Zero to Your First Tool-Using Agent",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
-          "source": "Azure AI Foundry Blog",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-07T20:36:49Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Azure AI Foundry Blog"
-      ],
-      "items": [
-        {
-          "id": "e83b40475396bad149d9ebaaada358e54239da3b",
-          "title": "30 分钟铸造：从零到第一个使用工具的代理 / Foundry in 30 Minutes: From Zero to Your First Tool-Using Agent",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
-          "source": "Azure AI Foundry Blog",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-07T20:36:49Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.5173,
-      "importance": 0.5173,
-      "importance_score": 0.5173,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.4824,
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.7145,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 63,
-      "enterprise_importance_score": 67,
-      "enterprise_primary_topic": "model_platform_selection",
-      "enterprise_topics": [
-        "model_platform_selection"
-      ],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "主题命中：模型与平台选型",
-      "enterprise_is_relevant": true,
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-07T20:36:49Z",
-      "latest_at": "2026-12-07T20:36:49Z",
-      "primary_item": {
-        "id": "e83b40475396bad149d9ebaaada358e54239da3b",
-        "title": "30 分钟铸造：从零到第一个使用工具的代理 / Foundry in 30 Minutes: From Zero to Your First Tool-Using Agent",
-        "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
-        "source": "Azure AI Foundry Blog",
-        "source_name": "OPML RSS",
-        "published_at": "2026-12-07T20:36:49Z",
-        "ai_score": 0.67,
-        "ai_label": "agent_workflow",
-        "enterprise_score": 63,
-        "enterprise_primary_topic": "model_platform_selection",
-        "enterprise_topics": [
-          "model_platform_selection"
-        ],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "主题命中：模型与平台选型"
       }
     }
   ]
