@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:33:56.152709Z",
+  "generated_at": "2026-12-16T06:50:53.292468Z",
   "window_hours": 24,
   "total_items": 10,
   "items": [
@@ -38,19 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6844,
-      "importance": 0.6844,
-      "importance_score": 0.6844,
+      "score": 0.6446,
+      "importance": 0.6446,
+      "importance_score": 0.6446,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.576,
         "source_tier": 0.78,
         "ai_relevance": 0.8,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
-      "enterprise_importance_score": 96,
+      "enterprise_importance_score": 95,
       "enterprise_primary_topic": "intelligent_customer_service",
       "enterprise_topics": [
         "intelligent_customer_service",
@@ -123,19 +123,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6844,
-      "importance": 0.6844,
-      "importance_score": 0.6844,
+      "score": 0.6446,
+      "importance": 0.6446,
+      "importance_score": 0.6446,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.576,
         "source_tier": 0.78,
         "ai_relevance": 0.8,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
-      "enterprise_importance_score": 96,
+      "enterprise_importance_score": 95,
       "enterprise_primary_topic": "sales_marketing_ai",
       "enterprise_topics": [
         "sales_marketing_ai",
@@ -174,6 +174,85 @@
       }
     },
     {
+      "story_id": "story_bc9ea95ed2aa",
+      "title": "使用 Microsoft Foundry 在几分钟内将您的语音代理安装到电话上 / Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857",
+      "primary_url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857",
+      "source": "Azure AI Foundry Blog",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "343bc646fddd609dd609fb2a6b7d99fcf6048279",
+          "title": "使用 Microsoft Foundry 在几分钟内将您的语音代理安装到电话上 / Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857",
+          "source": "Azure AI Foundry Blog",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-15T19:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Azure AI Foundry Blog"
+      ],
+      "items": [
+        {
+          "id": "343bc646fddd609dd609fb2a6b7d99fcf6048279",
+          "title": "使用 Microsoft Foundry 在几分钟内将您的语音代理安装到电话上 / Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857",
+          "source": "Azure AI Foundry Blog",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-15T19:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.4824,
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.8427,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 63,
+      "enterprise_importance_score": 68,
+      "enterprise_primary_topic": "model_platform_selection",
+      "enterprise_topics": [
+        "model_platform_selection"
+      ],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "主题命中：模型与平台选型",
+      "enterprise_is_relevant": true,
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-15T19:00:00Z",
+      "latest_at": "2026-12-15T19:00:00Z",
+      "primary_item": {
+        "id": "343bc646fddd609dd609fb2a6b7d99fcf6048279",
+        "title": "使用 Microsoft Foundry 在几分钟内将您的语音代理安装到电话上 / Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857",
+        "source": "Azure AI Foundry Blog",
+        "source_name": "OPML RSS",
+        "published_at": "2026-12-15T19:00:00Z",
+        "ai_score": 0.67,
+        "ai_label": "agent_workflow",
+        "enterprise_score": 63,
+        "enterprise_primary_topic": "model_platform_selection",
+        "enterprise_topics": [
+          "model_platform_selection"
+        ],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "主题命中：模型与平台选型"
+      }
+    },
+    {
       "story_id": "story_b3eb0be9f03f",
       "title": "Website Conversion Audit - 找出你的网站在哪些环节流失转化（5分钟AI审计）。",
       "url": "https://www.producthunt.com/r/BCDKV6X2GBDMHC",
@@ -208,19 +287,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.5071,
-      "importance": 0.5071,
-      "importance_score": 0.5071,
+      "score": 0.4704,
+      "importance": 0.4704,
+      "importance_score": 0.4704,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.924,
+        "recency": 0.7199,
         "story_heat": 0.0
       },
       "enterprise_score": 66,
-      "enterprise_importance_score": 67,
+      "enterprise_importance_score": 65,
       "enterprise_primary_topic": "evaluation_governance",
       "enterprise_topics": [
         "evaluation_governance"
@@ -287,19 +366,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.653,
+      "importance": 0.653,
+      "importance_score": 0.653,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
-      "enterprise_importance_score": 92,
+      "enterprise_importance_score": 91,
       "enterprise_primary_topic": "implementation_path",
       "enterprise_topics": [
         "implementation_path",
@@ -368,19 +447,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.653,
+      "importance": 0.653,
+      "importance_score": 0.653,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
-      "enterprise_importance_score": 92,
+      "enterprise_importance_score": 91,
       "enterprise_primary_topic": "implementation_path",
       "enterprise_topics": [
         "implementation_path"
@@ -447,19 +526,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6678,
-      "importance": 0.6678,
-      "importance_score": 0.6678,
+      "score": 0.628,
+      "importance": 0.628,
+      "importance_score": 0.628,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.78,
         "ai_relevance": 0.76,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
-      "enterprise_importance_score": 92,
+      "enterprise_importance_score": 91,
       "enterprise_primary_topic": "enterprise_knowledge_rag",
       "enterprise_topics": [
         "enterprise_knowledge_rag"
@@ -526,19 +605,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6678,
-      "importance": 0.6678,
-      "importance_score": 0.6678,
+      "score": 0.628,
+      "importance": 0.628,
+      "importance_score": 0.628,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.78,
         "ai_relevance": 0.76,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 98,
-      "enterprise_importance_score": 91,
+      "enterprise_importance_score": 90,
       "enterprise_primary_topic": "enterprise_knowledge_rag",
       "enterprise_topics": [
         "enterprise_knowledge_rag",
@@ -607,19 +686,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6553,
-      "importance": 0.6553,
-      "importance_score": 0.6553,
+      "score": 0.6155,
+      "importance": 0.6155,
+      "importance_score": 0.6155,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.78,
         "ai_relevance": 0.73,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 93,
-      "enterprise_importance_score": 89,
+      "enterprise_importance_score": 87,
       "enterprise_primary_topic": "implementation_path",
       "enterprise_topics": [
         "implementation_path",
@@ -688,19 +767,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.653,
+      "importance": 0.653,
+      "importance_score": 0.653,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "enterprise_score": 88,
-      "enterprise_importance_score": 87,
+      "enterprise_importance_score": 85,
       "enterprise_primary_topic": "sales_marketing_ai",
       "enterprise_topics": [
         "sales_marketing_ai"
@@ -724,85 +803,6 @@
         "ai_score": 0.82,
         "ai_label": "model_release",
         "enterprise_score": 88,
-        "enterprise_primary_topic": "sales_marketing_ai",
-        "enterprise_topics": [
-          "sales_marketing_ai"
-        ],
-        "enterprise_content_type": "technical_practice",
-        "enterprise_reason": "主题命中：市场拓展与销售AI；内容类型：技术实践；包含实施、架构、指标或结果信号"
-      }
-    },
-    {
-      "story_id": "story_c70e5711f4c8",
-      "title": "问题 124 12-04 BestBlogs.dev 问题 #124：推回 BestBlogs .dev · 时事通讯 12-04 您好，欢迎来到 BestBlogs.dev 问题 #124。 Sean Goedecke 描述了一个 AI 会给你一个大补丁，并坚持认为每次编辑都是必不可少的。我想指出一项更改并询问为什么需要它。现在比以往任何时候都更容易写出一篇看起来很有能力的文章或十个看似合理的建议。花几分钟找出那些不成立的并说出原因，这就是我所说的“推回”。本周，度剑将开始推出微信登录和微信支付。快来dujian.net 尝试一下，并利用其专栏来了解您真正关心的事情。选择一个您想要关注几个月的问题，例如团队如何决定在 AI 撰写初稿后保留哪些更改。以下是本周的十大亮点。 📝 列出十个建议可以产生一些好的建议。 Sean Goedecke 使用模型来发现草稿中的错误，并自行决定该作品的去向。为了发现家里有间歇性的蜂鸣声，西蒙·威利森让特工在几台设备上连接了麦克风。看到这可能有效并知道如何检查结果都需要工程判断。 📋 在交付之前决定要检查的内容。腾讯研究院和WorkBuddy在一次练习中植入了五个冲突，看看助手是否会标记它们。 Kent C. Dodds 记录了他的编码代理遇到困难的地方，并使用这些记录来改进他们的指令和工具。在委派一项您已经熟悉的任务之前，尝试制定一份清单。 🧮 为已完成的任务定价。 MiniMax M4 在生成过程中将大部分缓存移至 SSD，从而为长上下文释放高带宽内存。腾讯科技报告称，StepFun 的 Step 5 将每个任务的加权平均 API 成本比报告评估中的预览版降低了 36%。比较您的一项常规任务的模型，并一起跟踪质量、所用时间和成本。 🎙️ 中途改变主意。 Qwen-Audio-3.1-Live 使用酒店示例来展示语音模型如何在更改一项后台任务并取消另一项后台任务时继续收听。小米Lens-0可以标记其答案所指的图像部分。两者都为用户提供了纠正系统的具体方法，无论他们是更改请求还是指出错误的对象。 🎚️ 留出空间来修复一条轨道。即使旁白听起来正确，门声也会提前半秒播放。 Seed Audio 1.5 可以从参考视频生成声音，将声音、效果和氛围作为单独的轨道传送，并使用时间戳来放置它们。向编辑提供输出并询问他们如何仅移动门的声音。 🔍 找出时间和金钱都去哪儿了。 Qoder 将会话历史记录与执行沙箱分开，以便空闲作业占用更少的资源。百度提取对查询重要的句子，并在离线测试中返回整页长度的大约五分之一。一是减少空闲沙箱时间，二是减少模型的可读性。检查剩余材料是否仍包含您的任务所需的证据。 🎥 将结果放在审阅者可以看到的地方。 Ramp 将之前和之后的录音附加到一些界面修复中。在与 16 家公司交谈后，Kimi 团队描述了如何评估真实的支持工作，例如票据重复数据删除。在Kimi Code的支持评估中，满分1分的平均分从K2.6的0.52到K3的0.73。通过界面修复，您可以查看录音。通过支持任务，打开票证并查看发生了什么。 🚦 能够解释每个块。快手将柯南提供有用线索的情况与工程师可以直接按照其建议采取行动的情况区分开来。 Dewu 发现了一个看似 100% 覆盖率的设置，但只覆盖了一小部分用户，尽管通常的测试都通过了。将这样的案例放在您的发布证据清单中，以便下一个审阅者知道该去哪里查看。 🧾 强势推出后会发生什么？ Juicebox 将注意力与客户保留区分开来。 Manus 联合创始人张涛回顾了免费使用的成本，并在工作七个月后决定放弃浏览器。 Supabase 的创始人表示，目前其平台上大约 70% 的新数据库部署来自人工智能。一起阅读三个案例，分别提出有关关注、付费和实际使用的问题。 📈 当任务变得更快时，收益会提升多远？ Alex Imas 和 Hannah Fry 追踪了从更快的任务到跨公司采用和可衡量的经济收益的步骤。冯骥从人工智能可以接管大量认知工作的可能性出发，提出了普遍红利。询问收益如何在个人和公司之间传递，以及哪些机构可以帮助更多人分享收益。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-04 阅读 → / Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs .dev · Newsletter 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue124",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue124",
-      "source": "Weekly Newsletter",
-      "source_name": "BestBlogs",
-      "sources": [
-        {
-          "id": "f69a787445f525396e7a6cb6268afefd7452b32b",
-          "title": "问题 124 12-04 BestBlogs.dev 问题 #124：推回 BestBlogs .dev · 时事通讯 12-04 您好，欢迎来到 BestBlogs.dev 问题 #124。 Sean Goedecke 描述了一个 AI 会给你一个大补丁，并坚持认为每次编辑都是必不可少的。我想指出一项更改并询问为什么需要它。现在比以往任何时候都更容易写出一篇看起来很有能力的文章或十个看似合理的建议。花几分钟找出那些不成立的并说出原因，这就是我所说的“推回”。本周，度剑将开始推出微信登录和微信支付。快来dujian.net 尝试一下，并利用其专栏来了解您真正关心的事情。选择一个您想要关注几个月的问题，例如团队如何决定在 AI 撰写初稿后保留哪些更改。以下是本周的十大亮点。 📝 列出十个建议可以产生一些好的建议。 Sean Goedecke 使用模型来发现草稿中的错误，并自行决定该作品的去向。为了发现家里有间歇性的蜂鸣声，西蒙·威利森让特工在几台设备上连接了麦克风。看到这可能有效并知道如何检查结果都需要工程判断。 📋 在交付之前决定要检查的内容。腾讯研究院和WorkBuddy在一次练习中植入了五个冲突，看看助手是否会标记它们。 Kent C. Dodds 记录了他的编码代理遇到困难的地方，并使用这些记录来改进他们的指令和工具。在委派一项您已经熟悉的任务之前，尝试制定一份清单。 🧮 为已完成的任务定价。 MiniMax M4 在生成过程中将大部分缓存移至 SSD，从而为长上下文释放高带宽内存。腾讯科技报告称，StepFun 的 Step 5 将每个任务的加权平均 API 成本比报告评估中的预览版降低了 36%。比较您的一项常规任务的模型，并一起跟踪质量、所用时间和成本。 🎙️ 中途改变主意。 Qwen-Audio-3.1-Live 使用酒店示例来展示语音模型如何在更改一项后台任务并取消另一项后台任务时继续收听。小米Lens-0可以标记其答案所指的图像部分。两者都为用户提供了纠正系统的具体方法，无论他们是更改请求还是指出错误的对象。 🎚️ 留出空间来修复一条轨道。即使旁白听起来正确，门声也会提前半秒播放。 Seed Audio 1.5 可以从参考视频生成声音，将声音、效果和氛围作为单独的轨道传送，并使用时间戳来放置它们。向编辑提供输出并询问他们如何仅移动门的声音。 🔍 找出时间和金钱都去哪儿了。 Qoder 将会话历史记录与执行沙箱分开，以便空闲作业占用更少的资源。百度提取对查询重要的句子，并在离线测试中返回整页长度的大约五分之一。一是减少空闲沙箱时间，二是减少模型的可读性。检查剩余材料是否仍包含您的任务所需的证据。 🎥 将结果放在审阅者可以看到的地方。 Ramp 将之前和之后的录音附加到一些界面修复中。在与 16 家公司交谈后，Kimi 团队描述了如何评估真实的支持工作，例如票据重复数据删除。在Kimi Code的支持评估中，满分1分的平均分从K2.6的0.52到K3的0.73。通过界面修复，您可以查看录音。通过支持任务，打开票证并查看发生了什么。 🚦 能够解释每个块。快手将柯南提供有用线索的情况与工程师可以直接按照其建议采取行动的情况区分开来。 Dewu 发现了一个看似 100% 覆盖率的设置，但只覆盖了一小部分用户，尽管通常的测试都通过了。将这样的案例放在您的发布证据清单中，以便下一个审阅者知道该去哪里查看。 🧾 强势推出后会发生什么？ Juicebox 将注意力与客户保留区分开来。 Manus 联合创始人张涛回顾了免费使用的成本，并在工作七个月后决定放弃浏览器。 Supabase 的创始人表示，目前其平台上大约 70% 的新数据库部署来自人工智能。一起阅读三个案例，分别提出有关关注、付费和实际使用的问题。 📈 当任务变得更快时，收益会提升多远？ Alex Imas 和 Hannah Fry 追踪了从更快的任务到跨公司采用和可衡量的经济收益的步骤。冯骥从人工智能可以接管大量认知工作的可能性出发，提出了普遍红利。询问收益如何在个人和公司之间传递，以及哪些机构可以帮助更多人分享收益。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-04 阅读 → / Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs .dev · Newsletter 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue124",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Weekly Newsletter"
-      ],
-      "items": [
-        {
-          "id": "f69a787445f525396e7a6cb6268afefd7452b32b",
-          "title": "问题 124 12-04 BestBlogs.dev 问题 #124：推回 BestBlogs .dev · 时事通讯 12-04 您好，欢迎来到 BestBlogs.dev 问题 #124。 Sean Goedecke 描述了一个 AI 会给你一个大补丁，并坚持认为每次编辑都是必不可少的。我想指出一项更改并询问为什么需要它。现在比以往任何时候都更容易写出一篇看起来很有能力的文章或十个看似合理的建议。花几分钟找出那些不成立的并说出原因，这就是我所说的“推回”。本周，度剑将开始推出微信登录和微信支付。快来dujian.net 尝试一下，并利用其专栏来了解您真正关心的事情。选择一个您想要关注几个月的问题，例如团队如何决定在 AI 撰写初稿后保留哪些更改。以下是本周的十大亮点。 📝 列出十个建议可以产生一些好的建议。 Sean Goedecke 使用模型来发现草稿中的错误，并自行决定该作品的去向。为了发现家里有间歇性的蜂鸣声，西蒙·威利森让特工在几台设备上连接了麦克风。看到这可能有效并知道如何检查结果都需要工程判断。 📋 在交付之前决定要检查的内容。腾讯研究院和WorkBuddy在一次练习中植入了五个冲突，看看助手是否会标记它们。 Kent C. Dodds 记录了他的编码代理遇到困难的地方，并使用这些记录来改进他们的指令和工具。在委派一项您已经熟悉的任务之前，尝试制定一份清单。 🧮 为已完成的任务定价。 MiniMax M4 在生成过程中将大部分缓存移至 SSD，从而为长上下文释放高带宽内存。腾讯科技报告称，StepFun 的 Step 5 将每个任务的加权平均 API 成本比报告评估中的预览版降低了 36%。比较您的一项常规任务的模型，并一起跟踪质量、所用时间和成本。 🎙️ 中途改变主意。 Qwen-Audio-3.1-Live 使用酒店示例来展示语音模型如何在更改一项后台任务并取消另一项后台任务时继续收听。小米Lens-0可以标记其答案所指的图像部分。两者都为用户提供了纠正系统的具体方法，无论他们是更改请求还是指出错误的对象。 🎚️ 留出空间来修复一条轨道。即使旁白听起来正确，门声也会提前半秒播放。 Seed Audio 1.5 可以从参考视频生成声音，将声音、效果和氛围作为单独的轨道传送，并使用时间戳来放置它们。向编辑提供输出并询问他们如何仅移动门的声音。 🔍 找出时间和金钱都去哪儿了。 Qoder 将会话历史记录与执行沙箱分开，以便空闲作业占用更少的资源。百度提取对查询重要的句子，并在离线测试中返回整页长度的大约五分之一。一是减少空闲沙箱时间，二是减少模型的可读性。检查剩余材料是否仍包含您的任务所需的证据。 🎥 将结果放在审阅者可以看到的地方。 Ramp 将之前和之后的录音附加到一些界面修复中。在与 16 家公司交谈后，Kimi 团队描述了如何评估真实的支持工作，例如票据重复数据删除。在Kimi Code的支持评估中，满分1分的平均分从K2.6的0.52到K3的0.73。通过界面修复，您可以查看录音。通过支持任务，打开票证并查看发生了什么。 🚦 能够解释每个块。快手将柯南提供有用线索的情况与工程师可以直接按照其建议采取行动的情况区分开来。 Dewu 发现了一个看似 100% 覆盖率的设置，但只覆盖了一小部分用户，尽管通常的测试都通过了。将这样的案例放在您的发布证据清单中，以便下一个审阅者知道该去哪里查看。 🧾 强势推出后会发生什么？ Juicebox 将注意力与客户保留区分开来。 Manus 联合创始人张涛回顾了免费使用的成本，并在工作七个月后决定放弃浏览器。 Supabase 的创始人表示，目前其平台上大约 70% 的新数据库部署来自人工智能。一起阅读三个案例，分别提出有关关注、付费和实际使用的问题。 📈 当任务变得更快时，收益会提升多远？ Alex Imas 和 Hannah Fry 追踪了从更快的任务到跨公司采用和可衡量的经济收益的步骤。冯骥从人工智能可以接管大量认知工作的可能性出发，提出了普遍红利。询问收益如何在个人和公司之间传递，以及哪些机构可以帮助更多人分享收益。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-04 阅读 → / Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs .dev · Newsletter 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue124",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.622,
-      "importance": 0.622,
-      "importance_score": 0.622,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.78,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 85,
-      "enterprise_importance_score": 85,
-      "enterprise_primary_topic": "sales_marketing_ai",
-      "enterprise_topics": [
-        "sales_marketing_ai"
-      ],
-      "enterprise_content_type": "technical_practice",
-      "enterprise_reason": "主题命中：市场拓展与销售AI；内容类型：技术实践；包含实施、架构、指标或结果信号",
-      "enterprise_is_relevant": true,
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-15T13:33:56.152709Z",
-      "latest_at": "2026-12-15T13:33:56.152709Z",
-      "primary_item": {
-        "id": "f69a787445f525396e7a6cb6268afefd7452b32b",
-        "title": "问题 124 12-04 BestBlogs.dev 问题 #124：推回 BestBlogs .dev · 时事通讯 12-04 您好，欢迎来到 BestBlogs.dev 问题 #124。 Sean Goedecke 描述了一个 AI 会给你一个大补丁，并坚持认为每次编辑都是必不可少的。我想指出一项更改并询问为什么需要它。现在比以往任何时候都更容易写出一篇看起来很有能力的文章或十个看似合理的建议。花几分钟找出那些不成立的并说出原因，这就是我所说的“推回”。本周，度剑将开始推出微信登录和微信支付。快来dujian.net 尝试一下，并利用其专栏来了解您真正关心的事情。选择一个您想要关注几个月的问题，例如团队如何决定在 AI 撰写初稿后保留哪些更改。以下是本周的十大亮点。 📝 列出十个建议可以产生一些好的建议。 Sean Goedecke 使用模型来发现草稿中的错误，并自行决定该作品的去向。为了发现家里有间歇性的蜂鸣声，西蒙·威利森让特工在几台设备上连接了麦克风。看到这可能有效并知道如何检查结果都需要工程判断。 📋 在交付之前决定要检查的内容。腾讯研究院和WorkBuddy在一次练习中植入了五个冲突，看看助手是否会标记它们。 Kent C. Dodds 记录了他的编码代理遇到困难的地方，并使用这些记录来改进他们的指令和工具。在委派一项您已经熟悉的任务之前，尝试制定一份清单。 🧮 为已完成的任务定价。 MiniMax M4 在生成过程中将大部分缓存移至 SSD，从而为长上下文释放高带宽内存。腾讯科技报告称，StepFun 的 Step 5 将每个任务的加权平均 API 成本比报告评估中的预览版降低了 36%。比较您的一项常规任务的模型，并一起跟踪质量、所用时间和成本。 🎙️ 中途改变主意。 Qwen-Audio-3.1-Live 使用酒店示例来展示语音模型如何在更改一项后台任务并取消另一项后台任务时继续收听。小米Lens-0可以标记其答案所指的图像部分。两者都为用户提供了纠正系统的具体方法，无论他们是更改请求还是指出错误的对象。 🎚️ 留出空间来修复一条轨道。即使旁白听起来正确，门声也会提前半秒播放。 Seed Audio 1.5 可以从参考视频生成声音，将声音、效果和氛围作为单独的轨道传送，并使用时间戳来放置它们。向编辑提供输出并询问他们如何仅移动门的声音。 🔍 找出时间和金钱都去哪儿了。 Qoder 将会话历史记录与执行沙箱分开，以便空闲作业占用更少的资源。百度提取对查询重要的句子，并在离线测试中返回整页长度的大约五分之一。一是减少空闲沙箱时间，二是减少模型的可读性。检查剩余材料是否仍包含您的任务所需的证据。 🎥 将结果放在审阅者可以看到的地方。 Ramp 将之前和之后的录音附加到一些界面修复中。在与 16 家公司交谈后，Kimi 团队描述了如何评估真实的支持工作，例如票据重复数据删除。在Kimi Code的支持评估中，满分1分的平均分从K2.6的0.52到K3的0.73。通过界面修复，您可以查看录音。通过支持任务，打开票证并查看发生了什么。 🚦 能够解释每个块。快手将柯南提供有用线索的情况与工程师可以直接按照其建议采取行动的情况区分开来。 Dewu 发现了一个看似 100% 覆盖率的设置，但只覆盖了一小部分用户，尽管通常的测试都通过了。将这样的案例放在您的发布证据清单中，以便下一个审阅者知道该去哪里查看。 🧾 强势推出后会发生什么？ Juicebox 将注意力与客户保留区分开来。 Manus 联合创始人张涛回顾了免费使用的成本，并在工作七个月后决定放弃浏览器。 Supabase 的创始人表示，目前其平台上大约 70% 的新数据库部署来自人工智能。一起阅读三个案例，分别提出有关关注、付费和实际使用的问题。 📈 当任务变得更快时，收益会提升多远？ Alex Imas 和 Hannah Fry 追踪了从更快的任务到跨公司采用和可衡量的经济收益的步骤。冯骥从人工智能可以接管大量认知工作的可能性出发，提出了普遍红利。询问收益如何在个人和公司之间传递，以及哪些机构可以帮助更多人分享收益。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-04 阅读 → / Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs .dev · Newsletter 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
-        "url": "https://www.bestblogs.dev/en/newsletter/issue124",
-        "source": "Weekly Newsletter",
-        "source_name": "BestBlogs",
-        "published_at": null,
-        "ai_score": 0.65,
-        "ai_label": "model_release",
-        "enterprise_score": 85,
         "enterprise_primary_topic": "sales_marketing_ai",
         "enterprise_topics": [
           "sales_marketing_ai"
