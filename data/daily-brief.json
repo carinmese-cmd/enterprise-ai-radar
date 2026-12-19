@@ -1,166 +1,8 @@
 {
-  "generated_at": "2026-12-19T11:14:05.775639Z",
+  "generated_at": "2026-12-19T15:57:53.164912Z",
   "window_hours": 24,
-  "total_items": 3,
+  "total_items": 1,
   "items": [
-    {
-      "story_id": "story_6322506189bb",
-      "title": "问题 125 12-11 BestBlogs.dev 问题 #125：RSI BestBlogs Weekly 12-11 嘿那里！欢迎来到 BestBlogs.dev 第 125 期。代码审查发现了人工智能代理错过的边缘情况。下次工作时还会犯同样的错误吗？本周我们将讨论 RSI，即递归自我改进。我们将从工程团队已经可以做的事情开始，然后询问模型如何从自己的试验中学习，并利用这些经验在下一轮中做得更好。本周我们正在测试 BestBlogs.dev 和 Dujian 上的公共专栏。如果您参与了测试，请随时与朋友分享您策划的专栏。我们也很想知道编辑、共享或阅读在哪些方面可以做得更好。随着反馈的到来，我们将不断改进体验，并预计下周向所有人开放公共专栏。以下是本周值得您关注的 10 个亮点。 🧪 什么会延续到下一轮？理查德·索彻 (Richard Socher) 重写了提示，并在自我提升范围的不同点提出并测试了对培训的改变。 StepFun的张翔宇提供了一个图像重建的例子。模型将渲染与原始渲染进行比较，尝试修复差异，并生成可用于训练的跟踪。当下一个模型尝试类似的任务时，这为我们提供了一些具体的东西来寻找。 📏 谁照顾测试集？在阿里巴巴工程帐号中，编辑代码的会话无法编辑测试。如果开发人员发现错误的测试用例，独立评估员会对其进行检查。 Anthropic 的代理团队实验还比较了协调工作的方法，包括书面指示和个人配额。清晰的指示有助于在一次模拟审核中进行紧急修复。这两部分都显示了在解释结果时设置的重要性。 📝 保存不断出现的评论。 Factory 演示了一个已运行约两周的功能项目，其中包含供审阅者共享的计划、交接和屏幕录制。该团队将重复出现的评论转化为技能和 lint 规则，以便下次运行可以更早地发现类似的问题。 LangChain 关于持久代理的文章提出了一个相关的问题。当一项工作跨越多个会话时，下一次运行应该选择目标、进度和清单的哪些部分？ 💬 谁从昨天的聊天中收到了请求？腾讯的超级特工分析是从界面开始的。人们在移交任务后可以在哪里看到进展？他们应该何时介入？ Datawhale的王大鹏在将DeepSeek超级代理引入他的团队后，在飞书中展示了这一点。该设置会过滤聊天内容，根据可操作的请求创建票证，并将后续工作路由回已在进行中的作业。 🛠️ 就完成的内容达成一致。 Anthropic 的部署工程师在构建原型之前设定验收标准，并在发布之前与现有团队一起运行代理。美团预先为零售搜索代理提供业务定义，然后检查日期和数字。在淘宝，直播免押金功能涉及退款、促销和付款规则。模拟环境为团队提供了测试空间，而人们则负责审查和后备。 🔍 你能多快检查一个好的建议？ Meta 的代理在其广告推理队列中寻求容量节省，并收集遥测和负载测试结果以支持建议。工程师审查提案并监控部署情况。该团队的代理现在发现机会的速度比人们验证变化的速度还要快。这使得检查提案所花费的时间成为效率计算的一部分。 🧮 任务的成本去哪儿了？ GitHub Copilot Fusion 每次都会选择一个模型和推理级别。读取文件和更改困难的逻辑可以采取不同的途径。 MiniMax Code 的团队使用相同的底层模型和分级器对代理工具进行比较，以了解保留或压缩上下文更改的成本。每个测试都有自己的设置。一起阅读，它们可以帮助您决定下次尝试编码工具时要跟踪的内容。 🎛️更改需要更改的部分。 Nano Banana 3 可以替换海报中的文本、为产品重新着色或在透明背景下隔离物体。尝试几次修改，看看它如何保持您开始时的布局。谷歌的两个 Gemini 转录模型也有不同的工作。在嘈杂的通话中，快速说出正确的名字很重要。在长录音中，单词级时间戳可帮助您找到要查找的行。 🌐人们生活的进步如何体现？ Ollama 的联合创始人描述了从 Kubernetes 基础设施到本地推理的转变，以及团队如何将客户呼叫转化为工程工单。皮尤研究中心询问人们如何更广泛地看待这项技术。在调查中，72% 的美国成年人表示人工智能发展得太快。这些回应为产品团队提供了一个了解人们正在权衡的窗口，包括教育、环境以及他们对自己生活的期望影响。 🎓 当答案消失时你会想起什么？斯坦福大学的辛西娅·贝利 (Cynthia Bailey) 使用模拟考试来展示阅读解决方案、自己尝试解决问题和写出好问题之间的区别。腾讯研究院的王鹏通过高中数学实验和学校实践来讨论独立评估和项目如何协同工作。将这个问题带入你的下一个不熟悉的任务中。您如何判断最后一点反馈是否有助于您学习？最佳博客新手？在入职期间设置您的阅读偏好，以便在符合条件的情况下申请 14 天的 Pro 试用期。每次成功的推荐都可以为您赢得最多 7 天的 Pro 会员资格，具体取决于该计划的总体限制。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-11 阅读 → / Issue 125 12-11 BestBlogs.dev Issue #125: RSI BestBlogs Weekly 12-11 Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read →",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue125",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue125",
-      "source": "Weekly Newsletter",
-      "source_name": "BestBlogs",
-      "sources": [
-        {
-          "id": "eb0a05c5c18cfa450820f4b060c22a8061510bbb",
-          "title": "问题 125 12-11 BestBlogs.dev 问题 #125：RSI BestBlogs Weekly 12-11 嘿那里！欢迎来到 BestBlogs.dev 第 125 期。代码审查发现了人工智能代理错过的边缘情况。下次工作时还会犯同样的错误吗？本周我们将讨论 RSI，即递归自我改进。我们将从工程团队已经可以做的事情开始，然后询问模型如何从自己的试验中学习，并利用这些经验在下一轮中做得更好。本周我们正在测试 BestBlogs.dev 和 Dujian 上的公共专栏。如果您参与了测试，请随时与朋友分享您策划的专栏。我们也很想知道编辑、共享或阅读在哪些方面可以做得更好。随着反馈的到来，我们将不断改进体验，并预计下周向所有人开放公共专栏。以下是本周值得您关注的 10 个亮点。 🧪 什么会延续到下一轮？理查德·索彻 (Richard Socher) 重写了提示，并在自我提升范围的不同点提出并测试了对培训的改变。 StepFun的张翔宇提供了一个图像重建的例子。模型将渲染与原始渲染进行比较，尝试修复差异，并生成可用于训练的跟踪。当下一个模型尝试类似的任务时，这为我们提供了一些具体的东西来寻找。 📏 谁照顾测试集？在阿里巴巴工程帐号中，编辑代码的会话无法编辑测试。如果开发人员发现错误的测试用例，独立评估员会对其进行检查。 Anthropic 的代理团队实验还比较了协调工作的方法，包括书面指示和个人配额。清晰的指示有助于在一次模拟审核中进行紧急修复。这两部分都显示了在解释结果时设置的重要性。 📝 保存不断出现的评论。 Factory 演示了一个已运行约两周的功能项目，其中包含供审阅者共享的计划、交接和屏幕录制。该团队将重复出现的评论转化为技能和 lint 规则，以便下次运行可以更早地发现类似的问题。 LangChain 关于持久代理的文章提出了一个相关的问题。当一项工作跨越多个会话时，下一次运行应该选择目标、进度和清单的哪些部分？ 💬 谁从昨天的聊天中收到了请求？腾讯的超级特工分析是从界面开始的。人们在移交任务后可以在哪里看到进展？他们应该何时介入？ Datawhale的王大鹏在将DeepSeek超级代理引入他的团队后，在飞书中展示了这一点。该设置会过滤聊天内容，根据可操作的请求创建票证，并将后续工作路由回已在进行中的作业。 🛠️ 就完成的内容达成一致。 Anthropic 的部署工程师在构建原型之前设定验收标准，并在发布之前与现有团队一起运行代理。美团预先为零售搜索代理提供业务定义，然后检查日期和数字。在淘宝，直播免押金功能涉及退款、促销和付款规则。模拟环境为团队提供了测试空间，而人们则负责审查和后备。 🔍 你能多快检查一个好的建议？ Meta 的代理在其广告推理队列中寻求容量节省，并收集遥测和负载测试结果以支持建议。工程师审查提案并监控部署情况。该团队的代理现在发现机会的速度比人们验证变化的速度还要快。这使得检查提案所花费的时间成为效率计算的一部分。 🧮 任务的成本去哪儿了？ GitHub Copilot Fusion 每次都会选择一个模型和推理级别。读取文件和更改困难的逻辑可以采取不同的途径。 MiniMax Code 的团队使用相同的底层模型和分级器对代理工具进行比较，以了解保留或压缩上下文更改的成本。每个测试都有自己的设置。一起阅读，它们可以帮助您决定下次尝试编码工具时要跟踪的内容。 🎛️更改需要更改的部分。 Nano Banana 3 可以替换海报中的文本、为产品重新着色或在透明背景下隔离物体。尝试几次修改，看看它如何保持您开始时的布局。谷歌的两个 Gemini 转录模型也有不同的工作。在嘈杂的通话中，快速说出正确的名字很重要。在长录音中，单词级时间戳可帮助您找到要查找的行。 🌐人们生活的进步如何体现？ Ollama 的联合创始人描述了从 Kubernetes 基础设施到本地推理的转变，以及团队如何将客户呼叫转化为工程工单。皮尤研究中心询问人们如何更广泛地看待这项技术。在调查中，72% 的美国成年人表示人工智能发展得太快。这些回应为产品团队提供了一个了解人们正在权衡的窗口，包括教育、环境以及他们对自己生活的期望影响。 🎓 当答案消失时你会想起什么？斯坦福大学的辛西娅·贝利 (Cynthia Bailey) 使用模拟考试来展示阅读解决方案、自己尝试解决问题和写出好问题之间的区别。腾讯研究院的王鹏通过高中数学实验和学校实践来讨论独立评估和项目如何协同工作。将这个问题带入你的下一个不熟悉的任务中。您如何判断最后一点反馈是否有助于您学习？最佳博客新手？在入职期间设置您的阅读偏好，以便在符合条件的情况下申请 14 天的 Pro 试用期。每次成功的推荐都可以为您赢得最多 7 天的 Pro 会员资格，具体取决于该计划的总体限制。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-11 阅读 → / Issue 125 12-11 BestBlogs.dev Issue #125: RSI BestBlogs Weekly 12-11 Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read →",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue125",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Weekly Newsletter"
-      ],
-      "items": [
-        {
-          "id": "eb0a05c5c18cfa450820f4b060c22a8061510bbb",
-          "title": "问题 125 12-11 BestBlogs.dev 问题 #125：RSI BestBlogs Weekly 12-11 嘿那里！欢迎来到 BestBlogs.dev 第 125 期。代码审查发现了人工智能代理错过的边缘情况。下次工作时还会犯同样的错误吗？本周我们将讨论 RSI，即递归自我改进。我们将从工程团队已经可以做的事情开始，然后询问模型如何从自己的试验中学习，并利用这些经验在下一轮中做得更好。本周我们正在测试 BestBlogs.dev 和 Dujian 上的公共专栏。如果您参与了测试，请随时与朋友分享您策划的专栏。我们也很想知道编辑、共享或阅读在哪些方面可以做得更好。随着反馈的到来，我们将不断改进体验，并预计下周向所有人开放公共专栏。以下是本周值得您关注的 10 个亮点。 🧪 什么会延续到下一轮？理查德·索彻 (Richard Socher) 重写了提示，并在自我提升范围的不同点提出并测试了对培训的改变。 StepFun的张翔宇提供了一个图像重建的例子。模型将渲染与原始渲染进行比较，尝试修复差异，并生成可用于训练的跟踪。当下一个模型尝试类似的任务时，这为我们提供了一些具体的东西来寻找。 📏 谁照顾测试集？在阿里巴巴工程帐号中，编辑代码的会话无法编辑测试。如果开发人员发现错误的测试用例，独立评估员会对其进行检查。 Anthropic 的代理团队实验还比较了协调工作的方法，包括书面指示和个人配额。清晰的指示有助于在一次模拟审核中进行紧急修复。这两部分都显示了在解释结果时设置的重要性。 📝 保存不断出现的评论。 Factory 演示了一个已运行约两周的功能项目，其中包含供审阅者共享的计划、交接和屏幕录制。该团队将重复出现的评论转化为技能和 lint 规则，以便下次运行可以更早地发现类似的问题。 LangChain 关于持久代理的文章提出了一个相关的问题。当一项工作跨越多个会话时，下一次运行应该选择目标、进度和清单的哪些部分？ 💬 谁从昨天的聊天中收到了请求？腾讯的超级特工分析是从界面开始的。人们在移交任务后可以在哪里看到进展？他们应该何时介入？ Datawhale的王大鹏在将DeepSeek超级代理引入他的团队后，在飞书中展示了这一点。该设置会过滤聊天内容，根据可操作的请求创建票证，并将后续工作路由回已在进行中的作业。 🛠️ 就完成的内容达成一致。 Anthropic 的部署工程师在构建原型之前设定验收标准，并在发布之前与现有团队一起运行代理。美团预先为零售搜索代理提供业务定义，然后检查日期和数字。在淘宝，直播免押金功能涉及退款、促销和付款规则。模拟环境为团队提供了测试空间，而人们则负责审查和后备。 🔍 你能多快检查一个好的建议？ Meta 的代理在其广告推理队列中寻求容量节省，并收集遥测和负载测试结果以支持建议。工程师审查提案并监控部署情况。该团队的代理现在发现机会的速度比人们验证变化的速度还要快。这使得检查提案所花费的时间成为效率计算的一部分。 🧮 任务的成本去哪儿了？ GitHub Copilot Fusion 每次都会选择一个模型和推理级别。读取文件和更改困难的逻辑可以采取不同的途径。 MiniMax Code 的团队使用相同的底层模型和分级器对代理工具进行比较，以了解保留或压缩上下文更改的成本。每个测试都有自己的设置。一起阅读，它们可以帮助您决定下次尝试编码工具时要跟踪的内容。 🎛️更改需要更改的部分。 Nano Banana 3 可以替换海报中的文本、为产品重新着色或在透明背景下隔离物体。尝试几次修改，看看它如何保持您开始时的布局。谷歌的两个 Gemini 转录模型也有不同的工作。在嘈杂的通话中，快速说出正确的名字很重要。在长录音中，单词级时间戳可帮助您找到要查找的行。 🌐人们生活的进步如何体现？ Ollama 的联合创始人描述了从 Kubernetes 基础设施到本地推理的转变，以及团队如何将客户呼叫转化为工程工单。皮尤研究中心询问人们如何更广泛地看待这项技术。在调查中，72% 的美国成年人表示人工智能发展得太快。这些回应为产品团队提供了一个了解人们正在权衡的窗口，包括教育、环境以及他们对自己生活的期望影响。 🎓 当答案消失时你会想起什么？斯坦福大学的辛西娅·贝利 (Cynthia Bailey) 使用模拟考试来展示阅读解决方案、自己尝试解决问题和写出好问题之间的区别。腾讯研究院的王鹏通过高中数学实验和学校实践来讨论独立评估和项目如何协同工作。将这个问题带入你的下一个不熟悉的任务中。您如何判断最后一点反馈是否有助于您学习？最佳博客新手？在入职期间设置您的阅读偏好，以便在符合条件的情况下申请 14 天的 Pro 试用期。每次成功的推荐都可以为您赢得最多 7 天的 Pro 会员资格，具体取决于该计划的总体限制。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-11 阅读 → / Issue 125 12-11 BestBlogs.dev Issue #125: RSI BestBlogs Weekly 12-11 Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read →",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue125",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.641,
-      "importance": 0.641,
-      "importance_score": 0.641,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5904,
-        "source_tier": 0.78,
-        "ai_relevance": 0.82,
-        "recency": 0.7126,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 88,
-      "enterprise_importance_score": 85,
-      "enterprise_primary_topic": "sales_marketing_ai",
-      "enterprise_topics": [
-        "sales_marketing_ai"
-      ],
-      "enterprise_content_type": "technical_practice",
-      "enterprise_reason": "主题命中：市场拓展与销售AI；内容类型：技术实践；包含实施、架构、指标或结果信号",
-      "enterprise_is_relevant": true,
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T11:46:13.395825Z",
-      "latest_at": "2026-12-18T11:46:13.395825Z",
-      "primary_item": {
-        "id": "eb0a05c5c18cfa450820f4b060c22a8061510bbb",
-        "title": "问题 125 12-11 BestBlogs.dev 问题 #125：RSI BestBlogs Weekly 12-11 嘿那里！欢迎来到 BestBlogs.dev 第 125 期。代码审查发现了人工智能代理错过的边缘情况。下次工作时还会犯同样的错误吗？本周我们将讨论 RSI，即递归自我改进。我们将从工程团队已经可以做的事情开始，然后询问模型如何从自己的试验中学习，并利用这些经验在下一轮中做得更好。本周我们正在测试 BestBlogs.dev 和 Dujian 上的公共专栏。如果您参与了测试，请随时与朋友分享您策划的专栏。我们也很想知道编辑、共享或阅读在哪些方面可以做得更好。随着反馈的到来，我们将不断改进体验，并预计下周向所有人开放公共专栏。以下是本周值得您关注的 10 个亮点。 🧪 什么会延续到下一轮？理查德·索彻 (Richard Socher) 重写了提示，并在自我提升范围的不同点提出并测试了对培训的改变。 StepFun的张翔宇提供了一个图像重建的例子。模型将渲染与原始渲染进行比较，尝试修复差异，并生成可用于训练的跟踪。当下一个模型尝试类似的任务时，这为我们提供了一些具体的东西来寻找。 📏 谁照顾测试集？在阿里巴巴工程帐号中，编辑代码的会话无法编辑测试。如果开发人员发现错误的测试用例，独立评估员会对其进行检查。 Anthropic 的代理团队实验还比较了协调工作的方法，包括书面指示和个人配额。清晰的指示有助于在一次模拟审核中进行紧急修复。这两部分都显示了在解释结果时设置的重要性。 📝 保存不断出现的评论。 Factory 演示了一个已运行约两周的功能项目，其中包含供审阅者共享的计划、交接和屏幕录制。该团队将重复出现的评论转化为技能和 lint 规则，以便下次运行可以更早地发现类似的问题。 LangChain 关于持久代理的文章提出了一个相关的问题。当一项工作跨越多个会话时，下一次运行应该选择目标、进度和清单的哪些部分？ 💬 谁从昨天的聊天中收到了请求？腾讯的超级特工分析是从界面开始的。人们在移交任务后可以在哪里看到进展？他们应该何时介入？ Datawhale的王大鹏在将DeepSeek超级代理引入他的团队后，在飞书中展示了这一点。该设置会过滤聊天内容，根据可操作的请求创建票证，并将后续工作路由回已在进行中的作业。 🛠️ 就完成的内容达成一致。 Anthropic 的部署工程师在构建原型之前设定验收标准，并在发布之前与现有团队一起运行代理。美团预先为零售搜索代理提供业务定义，然后检查日期和数字。在淘宝，直播免押金功能涉及退款、促销和付款规则。模拟环境为团队提供了测试空间，而人们则负责审查和后备。 🔍 你能多快检查一个好的建议？ Meta 的代理在其广告推理队列中寻求容量节省，并收集遥测和负载测试结果以支持建议。工程师审查提案并监控部署情况。该团队的代理现在发现机会的速度比人们验证变化的速度还要快。这使得检查提案所花费的时间成为效率计算的一部分。 🧮 任务的成本去哪儿了？ GitHub Copilot Fusion 每次都会选择一个模型和推理级别。读取文件和更改困难的逻辑可以采取不同的途径。 MiniMax Code 的团队使用相同的底层模型和分级器对代理工具进行比较，以了解保留或压缩上下文更改的成本。每个测试都有自己的设置。一起阅读，它们可以帮助您决定下次尝试编码工具时要跟踪的内容。 🎛️更改需要更改的部分。 Nano Banana 3 可以替换海报中的文本、为产品重新着色或在透明背景下隔离物体。尝试几次修改，看看它如何保持您开始时的布局。谷歌的两个 Gemini 转录模型也有不同的工作。在嘈杂的通话中，快速说出正确的名字很重要。在长录音中，单词级时间戳可帮助您找到要查找的行。 🌐人们生活的进步如何体现？ Ollama 的联合创始人描述了从 Kubernetes 基础设施到本地推理的转变，以及团队如何将客户呼叫转化为工程工单。皮尤研究中心询问人们如何更广泛地看待这项技术。在调查中，72% 的美国成年人表示人工智能发展得太快。这些回应为产品团队提供了一个了解人们正在权衡的窗口，包括教育、环境以及他们对自己生活的期望影响。 🎓 当答案消失时你会想起什么？斯坦福大学的辛西娅·贝利 (Cynthia Bailey) 使用模拟考试来展示阅读解决方案、自己尝试解决问题和写出好问题之间的区别。腾讯研究院的王鹏通过高中数学实验和学校实践来讨论独立评估和项目如何协同工作。将这个问题带入你的下一个不熟悉的任务中。您如何判断最后一点反馈是否有助于您学习？最佳博客新手？在入职期间设置您的阅读偏好，以便在符合条件的情况下申请 14 天的 Pro 试用期。每次成功的推荐都可以为您赢得最多 7 天的 Pro 会员资格，具体取决于该计划的总体限制。希望这个问题能够引发一些新的想法。保持好奇心，下周见！ 12-11 阅读 → / Issue 125 12-11 BestBlogs.dev Issue #125: RSI BestBlogs Weekly 12-11 Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read →",
-        "url": "https://www.bestblogs.dev/en/newsletter/issue125",
-        "source": "Weekly Newsletter",
-        "source_name": "BestBlogs",
-        "published_at": null,
-        "ai_score": 0.82,
-        "ai_label": "model_release",
-        "enterprise_score": 88,
-        "enterprise_primary_topic": "sales_marketing_ai",
-        "enterprise_topics": [
-          "sales_marketing_ai"
-        ],
-        "enterprise_content_type": "technical_practice",
-        "enterprise_reason": "主题命中：市场拓展与销售AI；内容类型：技术实践；包含实施、架构、指标或结果信号"
-      }
-    },
-    {
-      "story_id": "story_de011cdc2284",
-      "title": "Dex Orchestration - 以智能体的速度将分析功能部署到生产环境",
-      "url": "https://www.producthunt.com/r/PALLKZRNTPJNV4",
-      "primary_url": "https://www.producthunt.com/r/PALLKZRNTPJNV4",
-      "source": "www.producthunt.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3f7eadd9fce9d2d9a7733279aa261f25d1e28fe4",
-          "title": "Dex Orchestration - 以智能体的速度将分析功能部署到生产环境",
-          "url": "https://www.producthunt.com/r/PALLKZRNTPJNV4",
-          "source": "www.producthunt.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T14:55:48.135000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "www.producthunt.com"
-      ],
-      "items": [
-        {
-          "id": "3f7eadd9fce9d2d9a7733279aa261f25d1e28fe4",
-          "title": "Dex Orchestration - 以智能体的速度将分析功能部署到生产环境",
-          "url": "https://www.producthunt.com/r/PALLKZRNTPJNV4",
-          "source": "www.producthunt.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T14:55:48.135000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.4751,
-      "importance": 0.4751,
-      "importance_score": 0.4751,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7459,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 83,
-      "enterprise_importance_score": 77,
-      "enterprise_primary_topic": "implementation_path",
-      "enterprise_topics": [
-        "implementation_path"
-      ],
-      "enterprise_content_type": "technical_practice",
-      "enterprise_reason": "主题命中：企业AI落地路径；内容类型：技术实践；包含实施、架构、指标或结果信号",
-      "enterprise_is_relevant": true,
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-18T14:55:48.135000Z",
-      "latest_at": "2026-12-18T14:55:48.135000Z",
-      "primary_item": {
-        "id": "3f7eadd9fce9d2d9a7733279aa261f25d1e28fe4",
-        "title": "Dex Orchestration - 以智能体的速度将分析功能部署到生产环境",
-        "url": "https://www.producthunt.com/r/PALLKZRNTPJNV4",
-        "source": "www.producthunt.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-18T14:55:48.135000Z",
-        "ai_score": 0.65,
-        "ai_label": "agent_workflow",
-        "enterprise_score": 83,
-        "enterprise_primary_topic": "implementation_path",
-        "enterprise_topics": [
-          "implementation_path"
-        ],
-        "enterprise_content_type": "technical_practice",
-        "enterprise_reason": "主题命中：企业AI落地路径；内容类型：技术实践；包含实施、架构、指标或结果信号"
-      }
-    },
     {
       "story_id": "story_869b82dace28",
       "title": "NOL8 首席执行官表示，人工智能治理陷入风险签核，而不是计算 / NOL8 CEO says AI governance stalls at risk sign-off, not compute",
@@ -196,19 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.4811,
-      "importance": 0.4811,
-      "importance_score": 0.4811,
+      "score": 0.4718,
+      "importance": 0.4718,
+      "importance_score": 0.4718,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7794,
+        "recency": 0.728,
         "story_heat": 0.0
       },
       "enterprise_score": 78,
-      "enterprise_importance_score": 75,
+      "enterprise_importance_score": 74,
       "enterprise_primary_topic": "evaluation_governance",
       "enterprise_topics": [
         "evaluation_governance"
