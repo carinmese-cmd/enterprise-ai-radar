@@ -1,76 +1,154 @@
 {
-  "generated_at": "2026-12-21T05:58:41.855089Z",
+  "generated_at": "2026-12-21T14:22:04.127186Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_4e33e265b832",
-      "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-      "url": "https://www.aibase.com/news/32994",
-      "primary_url": "https://www.aibase.com/news/32994",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_6c6bf9729b70",
+      "title": "OpenAI Voyager 简介 / Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "primary_url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
-          "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-          "url": "https://www.aibase.com/news/32994",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
+          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
+          "title": "OpenAI Voyager 简介 / Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
-          "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-          "url": "https://www.aibase.com/news/32994",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
+          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
+          "title": "OpenAI Voyager 简介 / Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "score": 0.851,
+      "importance": 0.851,
+      "importance_score": 0.851,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9947,
         "story_heat": 0.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 43,
+      "enterprise_importance_score": 35,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "industry",
+      "category": "official",
       "reasons": [
+        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
+      "earliest_at": "2026-12-21T14:00:00Z",
+      "latest_at": "2026-12-21T14:00:00Z",
       "primary_item": {
-        "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
-        "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-        "url": "https://www.aibase.com/news/32994",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
-        "ai_score": 1.0,
+        "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
+        "title": "OpenAI Voyager 简介 / Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-21T14:00:00Z",
+        "ai_score": 0.91,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_ba2905f2326e",
+      "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T08:46:08Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T08:46:08Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.83,
+      "importance": 0.83,
+      "importance_score": 0.83,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9223,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 35,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T08:46:08Z",
+      "latest_at": "2026-12-21T08:46:08Z",
+      "primary_item": {
+        "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+        "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-21T08:46:08Z",
+        "ai_score": 0.87,
         "ai_label": "ai_general",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
@@ -80,21 +158,175 @@
       }
     },
     {
-      "story_id": "story_0392a9bab2a2",
-      "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-      "url": "https://www.aibase.com/news/33005",
-      "primary_url": "https://www.aibase.com/news/33005",
+      "story_id": "story_161319e6b534",
+      "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "primary_url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
+          "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T06:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
+          "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T06:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8395,
+      "importance": 0.8395,
+      "importance_score": 0.8395,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8862,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:00:00Z",
+      "latest_at": "2026-12-21T06:00:00Z",
+      "primary_item": {
+        "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
+        "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-21T06:00:00Z",
+        "ai_score": 0.95,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_f63c4d8b71c5",
+      "title": "下一代游戏开发 / The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "primary_url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
+          "title": "下一代游戏开发 / The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T05:44:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
+          "title": "下一代游戏开发 / The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T05:44:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8309,
+      "importance": 0.8309,
+      "importance_score": 0.8309,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8828,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "泛科技、融资、消费或内容生成噪声降权",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T05:44:00Z",
+      "latest_at": "2026-12-21T05:44:00Z",
+      "primary_item": {
+        "id": "932467ef522da2f65a557d89ce6b8cc189964993",
+        "title": "下一代游戏开发 / The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-21T05:44:00Z",
+        "ai_score": 0.91,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "泛科技、融资、消费或内容生成噪声降权"
+      }
+    },
+    {
+      "story_id": "story_3222bc731eec",
+      "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+      "url": "https://www.aibase.com/news/33020",
+      "primary_url": "https://www.aibase.com/news/33020",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
-          "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "url": "https://www.aibase.com/news/33005",
+          "id": "227394afd21da7eec9a0feb4e56eead232a32227",
+          "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+          "url": "https://www.aibase.com/news/33020",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
+          "published_at": "2026-12-21T14:22:04.127186Z"
         }
       ],
       "source_count": 1,
@@ -103,13 +335,13 @@
       ],
       "items": [
         {
-          "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
-          "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "url": "https://www.aibase.com/news/33005",
+          "id": "227394afd21da7eec9a0feb4e56eead232a32227",
+          "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+          "url": "https://www.aibase.com/news/33020",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
+          "published_at": "2026-12-21T14:22:04.127186Z"
         }
       ],
       "item_count": 1,
@@ -137,15 +369,521 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
       "primary_item": {
-        "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
-        "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-        "url": "https://www.aibase.com/news/33005",
+        "id": "227394afd21da7eec9a0feb4e56eead232a32227",
+        "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+        "url": "https://www.aibase.com/news/33020",
         "source": "AIbase",
         "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_1ff217c8c617",
+      "title": "OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”",
+      "url": "https://www.aibase.com/news/33015",
+      "primary_url": "https://www.aibase.com/news/33015",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "73e759fcdf25ce63921e10f32bfed264a514f75b",
+          "title": "OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”",
+          "url": "https://www.aibase.com/news/33015",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "73e759fcdf25ce63921e10f32bfed264a514f75b",
+          "title": "OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”",
+          "url": "https://www.aibase.com/news/33015",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
+      "primary_item": {
+        "id": "73e759fcdf25ce63921e10f32bfed264a514f75b",
+        "title": "OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”",
+        "url": "https://www.aibase.com/news/33015",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_7ed83624a8b2",
+      "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+      "url": "https://www.aibase.com/news/33021",
+      "primary_url": "https://www.aibase.com/news/33021",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d6ed3bf9beaa673ec3d17a8be94d036cda5a1012",
+          "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+          "url": "https://www.aibase.com/news/33021",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d6ed3bf9beaa673ec3d17a8be94d036cda5a1012",
+          "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+          "url": "https://www.aibase.com/news/33021",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
+      "primary_item": {
+        "id": "d6ed3bf9beaa673ec3d17a8be94d036cda5a1012",
+        "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+        "url": "https://www.aibase.com/news/33021",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_946751f062c5",
+      "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+      "url": "https://www.aibase.com/news/33017",
+      "primary_url": "https://www.aibase.com/news/33017",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "7aea2931ee2d841c6fc98497ab5a41dfaa528d56",
+          "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+          "url": "https://www.aibase.com/news/33017",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "7aea2931ee2d841c6fc98497ab5a41dfaa528d56",
+          "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+          "url": "https://www.aibase.com/news/33017",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
+      "primary_item": {
+        "id": "7aea2931ee2d841c6fc98497ab5a41dfaa528d56",
+        "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+        "url": "https://www.aibase.com/news/33017",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "Claude Code 的代码已经 100% 由 Claude 自己编写，甚至连负责人 Boris 都有半年没读过代码了。那 Anthropic 的工程师们，每天到底在忙些什么？在 Lex Fridman 最新一期播客中，Boris 和 Katelyn 分享了团队内部真实的研发方式：如何让成百上千个 AI 自主分工，完成从功能开发、代码审查到安全检查的全过程。当写代码逐渐交给 AI，工程师的核心竞争力又将转向哪里？",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-20",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "6890feb7413e49802f8de72e5c97c188485ab9bb",
+          "title": "Claude Code 的代码已经 100% 由 Claude 自己编写，甚至连负责人 Boris 都有半年没读过代码了。那 Anthropic 的工程师们，每天到底在忙些什么？在 Lex Fridman 最新一期播客中，Boris 和 Katelyn 分享了团队内部真实的研发方式：如何让成百上千个 AI 自主分工，完成从功能开发、代码审查到安全检查的全过程。当写代码逐渐交给 AI，工程师的核心竞争力又将转向哪里？",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "0414605be808096347027d9655b1dbbaecb4fe9e",
+          "title": "一个在 GitHub 上收获了 1.4 万颗星的开源项目，竟然因为官网太丑，被群友怀疑是山寨的。袋鼠帝以仓颉 Skill 官网改版为例，分享了一套零设计基础也能上手的 AI 网页设计方法。通过 OJO 筛选喜欢的设计风格，让 AI 结合实际项目生成方案，再由 AI 设计顾问打分、挑刺、反复优化。对于那些知道什么好看，却总是做不出来的朋友，这套把设计变成「做选择题」的思路，值得借鉴！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "8f9b9e79619acf89ecb34bad61350b8fca2c61ef",
+          "title": "同一句「我没事」，AI 能演出几种不同的情绪？小歪花了一万多积分实测了 Seedance 2.6，从不耐烦时的闭眼偏头，到忐忑时的语气停顿，连这些细微的表演都自然了不少。这次她精选了 10 条实测视频，从微表情、动作戏、画面美感到指令遵循，看看新模型的表现究竟如何。做 AI 视频的朋友可以参考下，怎么兼顾效果和预算。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "578d9ab7bdcf62b33eab551942891f64cb1b508f",
+          "title": "给 AI 智能体接入的工具越来越多，为什么反而更容易选错工具、消耗更多额度？原因之一是，每次任务开始前，AI 都要读一遍所有工具的使用说明，哪怕最终只用到其中一两个。作者用多张图解拆解了「工具搜索」机制，正在搭建智能体的开发者可以看看，如何在保留丰富工具能力的同时，减少不必要的消耗，以及什么情况下反而没必要引入这套机制。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "5a09cb0305472c7343f958bfd0eeafc0fa33ff37",
+          "title": "让多个 AI 智能体组成一支 7×24 小时运转的研发团队，到底该怎么分工？孔某人在几十万行代码的项目中发现，即便把 AI 的上下文扩展到 80 万，面对多条开发任务时，依然会顾此失彼。为此，他逐步搭建了一套从总控、分方向管理到具体执行的协作架构。更有意思的是，AI 团队和人类团队的管理逻辑并不完全相同。什么时候该增加新角色？哪些职责值得独立出来？这份实战复盘提供了不少值得借鉴的思路。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "efdff0d09f18de42117b822df92c9f6275e6b4a0",
+          "title": "让更多 AI 一起讨论，答案就会更准确吗？一项研究发现，当 17 个 AI 反复传递相同的误导信息时，准确率竟跌至 10.2%。即便有 AI 掌握正确线索，也容易被多数意见淹没。本周精选的 10 篇论文中，还有谷歌如何让 AI 自动优化提示词、微软如何让模型在有限预算下解决更多难题等研究。正在搭建智能体的朋友，可以重点看看这些实验，哪些设计真正提升了效果，哪些只是在增加成本。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "9932cd8500b135b968aee872d35745b4347db1bb",
+          "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T17:35:52.996776Z"
+        },
+        {
+          "id": "d1074f7d99620ee4ac180e64b49e836a4498a2fd",
+          "title": "让 AI 干活，自己却只能盯着屏幕干等；任务没做几个，额度就快用完了；同样的要求反复强调，AI 还是记不住。作者结合自己一个多月高强度使用 Antigravity 的经验，整理了一份新手实操指南，教你如何让多个 AI 同时分工干活，根据任务难度自动分配模型节省额度，以及从历史对话中提炼个人使用规则。刚上手的朋友，不妨先从这三个地方入手，让 AI 逐渐适应自己的工作习惯。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T17:35:52.996776Z"
+        }
+      ],
+      "source_count": 8,
+      "source_names": [
+        "社区更新 · 2026-12-19",
+        "社区更新 · 2026-12-20"
+      ],
+      "items": [
+        {
+          "id": "6890feb7413e49802f8de72e5c97c188485ab9bb",
+          "title": "Claude Code 的代码已经 100% 由 Claude 自己编写，甚至连负责人 Boris 都有半年没读过代码了。那 Anthropic 的工程师们，每天到底在忙些什么？在 Lex Fridman 最新一期播客中，Boris 和 Katelyn 分享了团队内部真实的研发方式：如何让成百上千个 AI 自主分工，完成从功能开发、代码审查到安全检查的全过程。当写代码逐渐交给 AI，工程师的核心竞争力又将转向哪里？",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "0414605be808096347027d9655b1dbbaecb4fe9e",
+          "title": "一个在 GitHub 上收获了 1.4 万颗星的开源项目，竟然因为官网太丑，被群友怀疑是山寨的。袋鼠帝以仓颉 Skill 官网改版为例，分享了一套零设计基础也能上手的 AI 网页设计方法。通过 OJO 筛选喜欢的设计风格，让 AI 结合实际项目生成方案，再由 AI 设计顾问打分、挑刺、反复优化。对于那些知道什么好看，却总是做不出来的朋友，这套把设计变成「做选择题」的思路，值得借鉴！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "8f9b9e79619acf89ecb34bad61350b8fca2c61ef",
+          "title": "同一句「我没事」，AI 能演出几种不同的情绪？小歪花了一万多积分实测了 Seedance 2.6，从不耐烦时的闭眼偏头，到忐忑时的语气停顿，连这些细微的表演都自然了不少。这次她精选了 10 条实测视频，从微表情、动作戏、画面美感到指令遵循，看看新模型的表现究竟如何。做 AI 视频的朋友可以参考下，怎么兼顾效果和预算。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "578d9ab7bdcf62b33eab551942891f64cb1b508f",
+          "title": "给 AI 智能体接入的工具越来越多，为什么反而更容易选错工具、消耗更多额度？原因之一是，每次任务开始前，AI 都要读一遍所有工具的使用说明，哪怕最终只用到其中一两个。作者用多张图解拆解了「工具搜索」机制，正在搭建智能体的开发者可以看看，如何在保留丰富工具能力的同时，减少不必要的消耗，以及什么情况下反而没必要引入这套机制。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "5a09cb0305472c7343f958bfd0eeafc0fa33ff37",
+          "title": "让多个 AI 智能体组成一支 7×24 小时运转的研发团队，到底该怎么分工？孔某人在几十万行代码的项目中发现，即便把 AI 的上下文扩展到 80 万，面对多条开发任务时，依然会顾此失彼。为此，他逐步搭建了一套从总控、分方向管理到具体执行的协作架构。更有意思的是，AI 团队和人类团队的管理逻辑并不完全相同。什么时候该增加新角色？哪些职责值得独立出来？这份实战复盘提供了不少值得借鉴的思路。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "efdff0d09f18de42117b822df92c9f6275e6b4a0",
+          "title": "让更多 AI 一起讨论，答案就会更准确吗？一项研究发现，当 17 个 AI 反复传递相同的误导信息时，准确率竟跌至 10.2%。即便有 AI 掌握正确线索，也容易被多数意见淹没。本周精选的 10 篇论文中，还有谷歌如何让 AI 自动优化提示词、微软如何让模型在有限预算下解决更多难题等研究。正在搭建智能体的朋友，可以重点看看这些实验，哪些设计真正提升了效果，哪些只是在增加成本。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-20",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        },
+        {
+          "id": "9932cd8500b135b968aee872d35745b4347db1bb",
+          "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T17:35:52.996776Z"
+        },
+        {
+          "id": "d1074f7d99620ee4ac180e64b49e836a4498a2fd",
+          "title": "让 AI 干活，自己却只能盯着屏幕干等；任务没做几个，额度就快用完了；同样的要求反复强调，AI 还是记不住。作者结合自己一个多月高强度使用 Antigravity 的经验，整理了一份新手实操指南，教你如何让多个 AI 同时分工干活，根据任务难度自动分配模型节省额度，以及从历史对话中提炼个人使用规则。刚上手的朋友，不妨先从这三个地方入手，让 AI 逐渐适应自己的工作习惯。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T17:35:52.996776Z"
+        }
+      ],
+      "item_count": 8,
+      "duplicate_count": 8,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 41,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T17:35:52.996776Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
+      "primary_item": {
+        "id": "6890feb7413e49802f8de72e5c97c188485ab9bb",
+        "title": "Claude Code 的代码已经 100% 由 Claude 自己编写，甚至连负责人 Boris 都有半年没读过代码了。那 Anthropic 的工程师们，每天到底在忙些什么？在 Lex Fridman 最新一期播客中，Boris 和 Katelyn 分享了团队内部真实的研发方式：如何让成百上千个 AI 自主分工，完成从功能开发、代码审查到安全检查的全过程。当写代码逐渐交给 AI，工程师的核心竞争力又将转向哪里？",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-20",
+        "source_name": "WaytoAGI",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_e5178b0351d7",
+      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+      "url": "https://www.aibase.com/news/33016",
+      "primary_url": "https://www.aibase.com/news/33016",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "502458a6dda62c29ac94198ad0e9fa6d96d35c6d",
+          "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+          "url": "https://www.aibase.com/news/33016",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "502458a6dda62c29ac94198ad0e9fa6d96d35c6d",
+          "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+          "url": "https://www.aibase.com/news/33016",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
+      "primary_item": {
+        "id": "502458a6dda62c29ac94198ad0e9fa6d96d35c6d",
+        "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+        "url": "https://www.aibase.com/news/33016",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-21T14:22:04.127186Z",
         "ai_score": 1.0,
         "ai_label": "agent_workflow",
         "enterprise_score": 0,
@@ -156,21 +894,21 @@
       }
     },
     {
-      "story_id": "story_44e6b2596d2e",
-      "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-      "url": "https://www.aibase.com/news/33012",
-      "primary_url": "https://www.aibase.com/news/33012",
+      "story_id": "story_69f1579f0beb",
+      "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
+      "url": "https://www.aibase.com/news/33013",
+      "primary_url": "https://www.aibase.com/news/33013",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8af9a0afde466931fbebf84cba568f61d011769d",
-          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "url": "https://www.aibase.com/news/33012",
+          "id": "874d3349d06023b0653283c9815910421084f8af",
+          "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
+          "url": "https://www.aibase.com/news/33013",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
+          "published_at": "2026-12-21T14:22:04.127186Z"
         }
       ],
       "source_count": 1,
@@ -179,165 +917,13 @@
       ],
       "items": [
         {
-          "id": "8af9a0afde466931fbebf84cba568f61d011769d",
-          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "url": "https://www.aibase.com/news/33012",
+          "id": "874d3349d06023b0653283c9815910421084f8af",
+          "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
+          "url": "https://www.aibase.com/news/33013",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 43,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
-      "primary_item": {
-        "id": "8af9a0afde466931fbebf84cba568f61d011769d",
-        "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-        "url": "https://www.aibase.com/news/33012",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
-        "ai_score": 1.0,
-        "ai_label": "developer_tool",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_aa37996b22c2",
-      "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-      "url": "https://www.aibase.com/news/33002",
-      "primary_url": "https://www.aibase.com/news/33002",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "4cd13659dd789106b3ddb17dccbdbd05de50c282",
-          "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "url": "https://www.aibase.com/news/33002",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "4cd13659dd789106b3ddb17dccbdbd05de50c282",
-          "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "url": "https://www.aibase.com/news/33002",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 43,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "research_report",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
-      "primary_item": {
-        "id": "4cd13659dd789106b3ddb17dccbdbd05de50c282",
-        "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-        "url": "https://www.aibase.com/news/33002",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
-        "ai_score": 1.0,
-        "ai_label": "research_paper",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "research_report",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_46df15011235",
-      "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-      "url": "https://www.aibase.com/news/33007",
-      "primary_url": "https://www.aibase.com/news/33007",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1784447833c560adc54c24d019b0b15871c8f427",
-          "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-          "url": "https://www.aibase.com/news/33007",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "1784447833c560adc54c24d019b0b15871c8f427",
-          "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-          "url": "https://www.aibase.com/news/33007",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
+          "published_at": "2026-12-21T14:22:04.127186Z"
         }
       ],
       "item_count": 1,
@@ -365,17 +951,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
       "primary_item": {
-        "id": "1784447833c560adc54c24d019b0b15871c8f427",
-        "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-        "url": "https://www.aibase.com/news/33007",
+        "id": "874d3349d06023b0653283c9815910421084f8af",
+        "title": "百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额",
+        "url": "https://www.aibase.com/news/33013",
         "source": "AIbase",
         "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
+        "published_at": "2026-12-21T14:22:04.127186Z",
         "ai_score": 1.0,
-        "ai_label": "model_release",
+        "ai_label": "agent_workflow",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -384,185 +970,172 @@
       }
     },
     {
-      "story_id": "story_2df82173bb28",
-      "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-19",
-      "source_name": "WaytoAGI",
+      "story_id": "story_590a5bff973c",
+      "title": "当我们审视人工智能时，看到的只有自己 - The Verge / When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "source_name": "Curated Media",
       "sources": [
         {
-          "id": "9932cd8500b135b968aee872d35745b4347db1bb",
-          "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T17:35:52.996776Z"
+          "id": "49756a14c1dee9e7b5341c14a42ce27f4d55e6c0",
+          "title": "当我们审视人工智能时，看到的只有自己 - The Verge / When we look at AI all we see is ourselves",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-21T12:00:00Z"
         },
         {
-          "id": "d1074f7d99620ee4ac180e64b49e836a4498a2fd",
-          "title": "让 AI 干活，自己却只能盯着屏幕干等；任务没做几个，额度就快用完了；同样的要求反复强调，AI 还是记不住。作者结合自己一个多月高强度使用 Antigravity 的经验，整理了一份新手实操指南，教你如何让多个 AI 同时分工干活，根据任务难度自动分配模型节省额度，以及从历史对话中提炼个人使用规则。刚上手的朋友，不妨先从这三个地方入手，让 AI 逐渐适应自己的工作习惯。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T17:35:52.996776Z"
-        },
-        {
-          "id": "1c56dac54b0d97e59657739f8351b46e7936881f",
-          "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "530c968898062496d9844390ae568a83b8ea78c4",
-          "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "b37bff8bf2d9f8de98b66c65c083605421ae29d6",
-          "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "c8d9fdb2817957b67b251b30a914f2dc6071bdd1",
-          "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "4454213c8aeffebd359770356a05c86df020388c",
-          "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
+          "id": "7f48a066011984dc48974031225232cdb277e619",
+          "title": "当我们审视人工智能时，看到的只有自己 - The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "www.theverge.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T13:51:57.792000Z"
         }
       ],
-      "source_count": 7,
+      "source_count": 2,
       "source_names": [
-        "社区更新 · 2026-12-19"
+        "The Verge",
+        "www.theverge.com"
       ],
       "items": [
         {
-          "id": "9932cd8500b135b968aee872d35745b4347db1bb",
-          "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T17:35:52.996776Z"
+          "id": "49756a14c1dee9e7b5341c14a42ce27f4d55e6c0",
+          "title": "当我们审视人工智能时，看到的只有自己 - The Verge / When we look at AI all we see is ourselves",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-21T12:00:00Z"
         },
         {
-          "id": "d1074f7d99620ee4ac180e64b49e836a4498a2fd",
-          "title": "让 AI 干活，自己却只能盯着屏幕干等；任务没做几个，额度就快用完了；同样的要求反复强调，AI 还是记不住。作者结合自己一个多月高强度使用 Antigravity 的经验，整理了一份新手实操指南，教你如何让多个 AI 同时分工干活，根据任务难度自动分配模型节省额度，以及从历史对话中提炼个人使用规则。刚上手的朋友，不妨先从这三个地方入手，让 AI 逐渐适应自己的工作习惯。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T17:35:52.996776Z"
-        },
-        {
-          "id": "1c56dac54b0d97e59657739f8351b46e7936881f",
-          "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "530c968898062496d9844390ae568a83b8ea78c4",
-          "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "b37bff8bf2d9f8de98b66c65c083605421ae29d6",
-          "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "c8d9fdb2817957b67b251b30a914f2dc6071bdd1",
-          "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
-        },
-        {
-          "id": "4454213c8aeffebd359770356a05c86df020388c",
-          "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-19",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-20T12:57:46.395871Z"
+          "id": "7f48a066011984dc48974031225232cdb277e619",
+          "title": "当我们审视人工智能时，看到的只有自己 - The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "www.theverge.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T13:51:57.792000Z"
         }
       ],
-      "item_count": 7,
-      "duplicate_count": 7,
-      "score": 0.6397,
-      "importance": 0.6397,
-      "importance_score": 0.6397,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6094,
+      "importance": 0.6094,
+      "importance_score": 0.6094,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.8363,
-        "story_heat": 1.0
+        "editorial": 0.4896,
+        "source_tier": 0.58,
+        "ai_relevance": 0.68,
+        "recency": 0.9664,
+        "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 40,
+      "enterprise_importance_score": 41,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-20T12:57:46.395871Z",
-      "latest_at": "2026-12-20T17:35:52.996776Z",
+      "earliest_at": "2026-12-21T12:00:00Z",
+      "latest_at": "2026-12-21T13:51:57.792000Z",
       "primary_item": {
-        "id": "9932cd8500b135b968aee872d35745b4347db1bb",
-        "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-19",
-        "source_name": "WaytoAGI",
-        "published_at": "2026-12-20T17:35:52.996776Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
+        "id": "49756a14c1dee9e7b5341c14a42ce27f4d55e6c0",
+        "title": "当我们审视人工智能时，看到的只有自己 - The Verge / When we look at AI all we see is ourselves",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "source": "The Verge",
+        "source_name": "Curated Media",
+        "published_at": "2026-12-21T12:00:00Z",
+        "ai_score": 0.68,
+        "ai_label": "ai_general",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
         "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_aaffc3217aaf",
+      "title": "美团上线小美 App，一句话搞定外卖打车与订座",
+      "url": "https://www.aibase.com/news/33014",
+      "primary_url": "https://www.aibase.com/news/33014",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "7b51041c959e59c596e0a9732d684d77f4fecccd",
+          "title": "美团上线小美 App，一句话搞定外卖打车与订座",
+          "url": "https://www.aibase.com/news/33014",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "7b51041c959e59c596e0a9732d684d77f4fecccd",
+          "title": "美团上线小美 App，一句话搞定外卖打车与订座",
+          "url": "https://www.aibase.com/news/33014",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "product_update",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
+      "primary_item": {
+        "id": "7b51041c959e59c596e0a9732d684d77f4fecccd",
+        "title": "美团上线小美 App，一句话搞定外卖打车与订座",
+        "url": "https://www.aibase.com/news/33014",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "product_update",
         "enterprise_reason": "未命中明确企业AI业务场景"
       }
     },
@@ -620,19 +1193,19 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.618,
-      "importance": 0.618,
-      "importance_score": 0.618,
+      "score": 0.5986,
+      "importance": 0.5986,
+      "importance_score": 0.5986,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.9449,
+        "recency": 0.8371,
         "story_heat": 0.25
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 41,
+      "enterprise_importance_score": 40,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "general_news",
@@ -661,258 +1234,88 @@
       }
     },
     {
-      "story_id": "story_c02f5da3daf8",
-      "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
-      "url": "https://www.aibase.com/news/32999",
-      "primary_url": "https://www.aibase.com/news/32999",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3df345f8bd699ed55a4d17f77d50b0e14362f39e",
-          "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
-          "url": "https://www.aibase.com/news/32999",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3df345f8bd699ed55a4d17f77d50b0e14362f39e",
-          "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
-          "url": "https://www.aibase.com/news/32999",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 43,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
-      "primary_item": {
-        "id": "3df345f8bd699ed55a4d17f77d50b0e14362f39e",
-        "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
-        "url": "https://www.aibase.com/news/32999",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
-        "ai_score": 1.0,
-        "ai_label": "ai_general",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_952e5f15a670",
-      "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
-      "url": "https://www.aibase.com/news/32993",
-      "primary_url": "https://www.aibase.com/news/32993",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5a9af242ffd8f77b91a06bed48e0101d4432f60d",
-          "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
-          "url": "https://www.aibase.com/news/32993",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5a9af242ffd8f77b91a06bed48e0101d4432f60d",
-          "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
-          "url": "https://www.aibase.com/news/32993",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 43,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "product_update",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
-      "primary_item": {
-        "id": "5a9af242ffd8f77b91a06bed48e0101d4432f60d",
-        "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
-        "url": "https://www.aibase.com/news/32993",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
-        "ai_score": 1.0,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "product_update",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_8bb62a1bcd12",
-      "title": "Ask HN: AI的未来？",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "primary_url": "https://news.ycombinator.com/item?id=50977135",
-      "source": "news.ycombinator.com",
+      "story_id": "story_61da5091a3f2",
+      "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "primary_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "source": "twitter.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "dcf2c86c06daaff86572e5869cfb77d375f8d496",
-          "title": "Ask HN: AI的未来？",
-          "url": "https://news.ycombinator.com/item?id=50977135",
-          "source": "news.ycombinator.com",
+          "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
+          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "source": "twitter.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-20T20:15:45.272000Z"
+          "published_at": "2026-12-21T10:55:39.967000Z"
         },
         {
-          "id": "c805b9399c6e0aec992b35b1845f30932b97667e",
-          "title": "AI的未来",
-          "url": "https://news.ycombinator.com/item?id=50977135",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T14:23:45.049000Z"
-        },
-        {
-          "id": "6863b9f55621758938009026601f71b5fc9aca41",
-          "title": "AI的未来 / Ask HN: Future of AI?",
-          "url": "https://news.ycombinator.com/item?id=50977135",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T14:12:38Z"
-        },
-        {
-          "id": "da472e62d1cd1c66165534b069d3ff43472f96d4",
-          "title": "AI的未来 / Future of AI",
-          "url": "https://news.ycombinator.com/item?id=50977135",
+          "id": "5cca2ad6a3545d551d2e1e6d0a8f10ac846103d4",
+          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-20T14:12:38Z"
+          "published_at": "2026-12-21T09:32:34Z"
+        },
+        {
+          "id": "279b01c9a4393949870a195910651dec96544822",
+          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://news.ycombinator.com/item?id=50988103",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T09:32:34Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "source_names": [
         "Hacker News",
         "hackernews",
-        "news.ycombinator.com"
+        "twitter.com"
       ],
       "items": [
         {
-          "id": "dcf2c86c06daaff86572e5869cfb77d375f8d496",
-          "title": "Ask HN: AI的未来？",
-          "url": "https://news.ycombinator.com/item?id=50977135",
-          "source": "news.ycombinator.com",
+          "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
+          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "source": "twitter.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-20T20:15:45.272000Z"
+          "published_at": "2026-12-21T10:55:39.967000Z"
         },
         {
-          "id": "c805b9399c6e0aec992b35b1845f30932b97667e",
-          "title": "AI的未来",
-          "url": "https://news.ycombinator.com/item?id=50977135",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T14:23:45.049000Z"
-        },
-        {
-          "id": "6863b9f55621758938009026601f71b5fc9aca41",
-          "title": "AI的未来 / Ask HN: Future of AI?",
-          "url": "https://news.ycombinator.com/item?id=50977135",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T14:12:38Z"
-        },
-        {
-          "id": "da472e62d1cd1c66165534b069d3ff43472f96d4",
-          "title": "AI的未来 / Future of AI",
-          "url": "https://news.ycombinator.com/item?id=50977135",
+          "id": "5cca2ad6a3545d551d2e1e6d0a8f10ac846103d4",
+          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-20T14:12:38Z"
+          "published_at": "2026-12-21T09:32:34Z"
+        },
+        {
+          "id": "279b01c9a4393949870a195910651dec96544822",
+          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://news.ycombinator.com/item?id=50988103",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T09:32:34Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5722,
-      "importance": 0.5722,
-      "importance_score": 0.5722,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5621,
+      "importance": 0.5621,
+      "importance_score": 0.5621,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8691,
-        "story_heat": 0.75
+        "recency": 0.9515,
+        "story_heat": 0.5
       },
       "enterprise_score": 0,
       "enterprise_importance_score": 36,
@@ -925,17 +1328,17 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-20T14:12:38Z",
-      "latest_at": "2026-12-20T20:15:45.272000Z",
+      "earliest_at": "2026-12-21T09:32:34Z",
+      "latest_at": "2026-12-21T10:55:39.967000Z",
       "primary_item": {
-        "id": "dcf2c86c06daaff86572e5869cfb77d375f8d496",
-        "title": "Ask HN: AI的未来？",
-        "url": "https://news.ycombinator.com/item?id=50977135",
-        "source": "news.ycombinator.com",
+        "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
+        "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "source": "twitter.com",
         "source_name": "Buzzing",
-        "published_at": "2026-12-20T20:15:45.272000Z",
+        "published_at": "2026-12-21T10:55:39.967000Z",
         "ai_score": 0.65,
-        "ai_label": "ai_general",
+        "ai_label": "ai_product_update",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
@@ -944,115 +1347,78 @@
       }
     },
     {
-      "story_id": "story_56d175c4996f",
-      "title": "Anthropic 设计了 Rattle，以防止机器学习研究",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "primary_url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
+      "story_id": "story_6eeaa7e103ee",
+      "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+      "url": "https://www.aibase.com/news/33018",
+      "primary_url": "https://www.aibase.com/news/33018",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "7c84cbb0e22e833e14c8dd79d9172ef8ff6ea27f",
-          "title": "Anthropic 设计了 Rattle，以防止机器学习研究",
-          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T05:03:35.890000Z"
-        },
-        {
-          "id": "e1d376808401016f4988ec36ca0474374438de17",
-          "title": "Anthropic 设计了 Rattle，以防止机器学习研究 / Anthropic designed Rattle to prevent ML research",
-          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T03:09:08Z"
-        },
-        {
-          "id": "7380eda94afbb1fdac3b8bf052ae1341d06b7f2b",
-          "title": "Anthropic 设计 Rattle 来阻止机器学习研究 / Anthropic designed Rattle to prevent ML research",
-          "url": "https://news.ycombinator.com/item?id=50984921",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T03:09:08Z"
+          "id": "12eec8eede2673d34660570556fac1392c680d46",
+          "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+          "url": "https://www.aibase.com/news/33018",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "hackernews",
-        "twitter.com"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "7c84cbb0e22e833e14c8dd79d9172ef8ff6ea27f",
-          "title": "Anthropic 设计了 Rattle，以防止机器学习研究",
-          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T05:03:35.890000Z"
-        },
-        {
-          "id": "e1d376808401016f4988ec36ca0474374438de17",
-          "title": "Anthropic 设计了 Rattle，以防止机器学习研究 / Anthropic designed Rattle to prevent ML research",
-          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T03:09:08Z"
-        },
-        {
-          "id": "7380eda94afbb1fdac3b8bf052ae1341d06b7f2b",
-          "title": "Anthropic 设计 Rattle 来阻止机器学习研究 / Anthropic designed Rattle to prevent ML research",
-          "url": "https://news.ycombinator.com/item?id=50984921",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T03:09:08Z"
+          "id": "12eec8eede2673d34660570556fac1392c680d46",
+          "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+          "url": "https://www.aibase.com/news/33018",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T14:22:04.127186Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5684,
-      "importance": 0.5684,
-      "importance_score": 0.5684,
-      "importance_label": "多源热议",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9868,
-        "story_heat": 0.5
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 37,
+      "enterprise_importance_score": 43,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
-      "enterprise_content_type": "research_report",
+      "enterprise_content_type": "general_news",
       "enterprise_reason": "未命中明确企业AI业务场景",
       "enterprise_is_relevant": false,
-      "category": "multi_source",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-21T03:09:08Z",
-      "latest_at": "2026-12-21T05:03:35.890000Z",
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:22:04.127186Z",
       "primary_item": {
-        "id": "7c84cbb0e22e833e14c8dd79d9172ef8ff6ea27f",
-        "title": "Anthropic 设计了 Rattle，以防止机器学习研究",
-        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-        "source": "twitter.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-21T05:03:35.890000Z",
-        "ai_score": 0.65,
-        "ai_label": "research_paper",
+        "id": "12eec8eede2673d34660570556fac1392c680d46",
+        "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+        "url": "https://www.aibase.com/news/33018",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-21T14:22:04.127186Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_tech",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
-        "enterprise_content_type": "research_report",
+        "enterprise_content_type": "general_news",
         "enterprise_reason": "未命中明确企业AI业务场景"
       }
     },
@@ -1074,6 +1440,15 @@
           "published_at": "2026-12-21T04:47:41.974000Z"
         },
         {
+          "id": "f0dcb40d133018b1b21dbb18a65a85eeb8740c0e",
+          "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力 / EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T01:58:31Z"
+        },
+        {
           "id": "00b60441956fdf4430f82b70f18aed59c15e0968",
           "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力 / EY study: 58% employees say checking the output of AI agents takes more effort",
           "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -1081,21 +1456,12 @@
           "source_name": "TechURLs",
           "site_id": "techurls",
           "published_at": "2026-12-21T01:58:31Z"
-        },
-        {
-          "id": "30e10f36dda2808a4a348445aed3079e773cd9db",
-          "title": "安永研究：58% 的员工表示检查人工智能代理的输出需要付出更多努力 / EY study: 58% employees say checking the output of AI agents takes more effort",
-          "url": "https://news.ycombinator.com/item?id=50984235",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:58:31Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News",
-        "hackernews",
+        "Hacker News · 24h最热",
         "www.ey.com"
       ],
       "items": [
@@ -1109,6 +1475,15 @@
           "published_at": "2026-12-21T04:47:41.974000Z"
         },
         {
+          "id": "f0dcb40d133018b1b21dbb18a65a85eeb8740c0e",
+          "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力 / EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T01:58:31Z"
+        },
+        {
           "id": "00b60441956fdf4430f82b70f18aed59c15e0968",
           "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力 / EY study: 58% employees say checking the output of AI agents takes more effort",
           "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -1116,32 +1491,23 @@
           "source_name": "TechURLs",
           "site_id": "techurls",
           "published_at": "2026-12-21T01:58:31Z"
-        },
-        {
-          "id": "30e10f36dda2808a4a348445aed3079e773cd9db",
-          "title": "安永研究：58% 的员工表示检查人工智能代理的输出需要付出更多努力 / EY study: 58% employees say checking the output of AI agents takes more effort",
-          "url": "https://news.ycombinator.com/item?id=50984235",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:58:31Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5678,
-      "importance": 0.5678,
-      "importance_score": 0.5678,
+      "score": 0.5476,
+      "importance": 0.5476,
+      "importance_score": 0.5476,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9831,
+        "recency": 0.8709,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
-      "enterprise_importance_score": 37,
+      "enterprise_importance_score": 36,
       "enterprise_primary_topic": null,
       "enterprise_topics": [],
       "enterprise_content_type": "research_report",
@@ -1166,6 +1532,194 @@
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
         "enterprise_content_type": "research_report",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_a3ec553640a6",
+      "title": "deepseek-ai /      3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "primary_url": "https://github.com/deepseek-ai/3FS",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "6679f3a1d28aaac0c0a8ce99edfb4780fd89aebb",
+          "title": "deepseek-ai /      3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:25:33.850000Z"
+        },
+        {
+          "id": "f572eac9cf4ee0c8837ada0e05b88e8732338d68",
+          "title": "deepseek-ai / 3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "6679f3a1d28aaac0c0a8ce99edfb4780fd89aebb",
+          "title": "deepseek-ai /      3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:25:33.850000Z"
+        },
+        {
+          "id": "f572eac9cf4ee0c8837ada0e05b88e8732338d68",
+          "title": "deepseek-ai / 3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 37,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T14:22:04.127186Z",
+      "latest_at": "2026-12-21T14:25:33.850000Z",
+      "primary_item": {
+        "id": "6679f3a1d28aaac0c0a8ce99edfb4780fd89aebb",
+        "title": "deepseek-ai /      3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "source": "github",
+        "source_name": "NewsNow",
+        "published_at": "2026-12-21T14:25:33.850000Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_0b47bb558ba7",
+      "title": "每周工作100小时，豪赌2630亿美元：揭秘 Oracle 的 AI 闪电攻势 - Business Insider",
+      "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+      "primary_url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fdd7c76aa2cd593b6851e16dd6d43ced4a3ecb14",
+          "title": "每周工作100小时，豪赌2630亿美元：揭秘 Oracle 的 AI 闪电攻势 - Business Insider",
+          "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T14:07:57.636000Z"
+        },
+        {
+          "id": "359069c7589d16416e53b23818c9fac35b48f183",
+          "title": "每周工作100小时，豪赌2630亿美元：揭秘 Oracle 的 AI 闪电攻势 - Business Insider / 100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz",
+          "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T10:36:01Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "fdd7c76aa2cd593b6851e16dd6d43ced4a3ecb14",
+          "title": "每周工作100小时，豪赌2630亿美元：揭秘 Oracle 的 AI 闪电攻势 - Business Insider",
+          "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T14:07:57.636000Z"
+        },
+        {
+          "id": "359069c7589d16416e53b23818c9fac35b48f183",
+          "title": "每周工作100小时，豪赌2630亿美元：揭秘 Oracle 的 AI 闪电攻势 - Business Insider / 100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz",
+          "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T10:36:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5452,
+      "importance": 0.5452,
+      "importance_score": 0.5452,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9966,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 37,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T10:36:01Z",
+      "latest_at": "2026-12-21T14:07:57.636000Z",
+      "primary_item": {
+        "id": "fdd7c76aa2cd593b6851e16dd6d43ced4a3ecb14",
+        "title": "每周工作100小时，豪赌2630亿美元：揭秘 Oracle 的 AI 闪电攻势 - Business Insider",
+        "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-21T14:07:57.636000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
         "enterprise_reason": "未命中明确企业AI业务场景"
       }
     },
@@ -1241,15 +1795,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5644,
-      "importance": 0.5644,
-      "importance_score": 0.5644,
+      "score": 0.5446,
+      "importance": 0.5446,
+      "importance_score": 0.5446,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9643,
+        "recency": 0.8542,
         "story_heat": 0.5
       },
       "enterprise_score": 0,
@@ -1274,722 +1828,6 @@
         "published_at": "2026-12-21T03:27:31.902000Z",
         "ai_score": 0.65,
         "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_eeec5d9c8556",
-      "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "primary_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "www.cnbc.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8f42b9b695c5b3fb0aa3ee30c2f1ffc4e789c73f",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "www.cnbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.857000Z"
-        },
-        {
-          "id": "053e6a64f6a7acb566bef5d8f8f0c8e5a3e5ce1f",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型 / Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:30:52Z"
-        },
-        {
-          "id": "c89937196b6287c5fbae4333637ac8d0dd358871",
-          "title": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型 / Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://news.ycombinator.com/item?id=50984048",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:30:52Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "www.cnbc.com"
-      ],
-      "items": [
-        {
-          "id": "8f42b9b695c5b3fb0aa3ee30c2f1ffc4e789c73f",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "www.cnbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.857000Z"
-        },
-        {
-          "id": "053e6a64f6a7acb566bef5d8f8f0c8e5a3e5ce1f",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型 / Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:30:52Z"
-        },
-        {
-          "id": "c89937196b6287c5fbae4333637ac8d0dd358871",
-          "title": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型 / Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://news.ycombinator.com/item?id=50984048",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:30:52Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5637,
-      "importance": 0.5637,
-      "importance_score": 0.5637,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9606,
-        "story_heat": 0.5
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T01:30:52Z",
-      "latest_at": "2026-12-21T03:11:39.857000Z",
-      "primary_item": {
-        "id": "8f42b9b695c5b3fb0aa3ee30c2f1ffc4e789c73f",
-        "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "source": "www.cnbc.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-21T03:11:39.857000Z",
-        "ai_score": 0.65,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_eac6358bcb59",
-      "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "primary_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "source": "danclark.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8c9d6008eb43ffcde792ea7fa9220ee1bd2a8078",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "danclark.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.407000Z"
-        },
-        {
-          "id": "1a403463ec0d22cf42ec36131acc619df5861c9b",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T00:41:17Z"
-        },
-        {
-          "id": "45c3fd2d3303f39402152d4f09461e77b81c8b99",
-          "title": "Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://news.ycombinator.com/item?id=50983657",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T00:41:17Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "danclark.org",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8c9d6008eb43ffcde792ea7fa9220ee1bd2a8078",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "danclark.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.407000Z"
-        },
-        {
-          "id": "1a403463ec0d22cf42ec36131acc619df5861c9b",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T00:41:17Z"
-        },
-        {
-          "id": "45c3fd2d3303f39402152d4f09461e77b81c8b99",
-          "title": "Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://news.ycombinator.com/item?id=50983657",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T00:41:17Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5637,
-      "importance": 0.5637,
-      "importance_score": 0.5637,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9606,
-        "story_heat": 0.5
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T00:41:17Z",
-      "latest_at": "2026-12-21T03:11:39.407000Z",
-      "primary_item": {
-        "id": "8c9d6008eb43ffcde792ea7fa9220ee1bd2a8078",
-        "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-        "source": "danclark.org",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-21T03:11:39.407000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_08cba4e6e472",
-      "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
-      "url": "https://www.aibase.com/news/33008",
-      "primary_url": "https://www.aibase.com/news/33008",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b1b3bdc5af6a746dc3c11ec681ff7bba4adcdf8e",
-          "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
-          "url": "https://www.aibase.com/news/33008",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b1b3bdc5af6a746dc3c11ec681ff7bba4adcdf8e",
-          "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
-          "url": "https://www.aibase.com/news/33008",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:58:41.855089Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 43,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:58:41.855089Z",
-      "latest_at": "2026-12-21T05:58:41.855089Z",
-      "primary_item": {
-        "id": "b1b3bdc5af6a746dc3c11ec681ff7bba4adcdf8e",
-        "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
-        "url": "https://www.aibase.com/news/33008",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "published_at": "2026-12-21T05:58:41.855089Z",
-        "ai_score": 1.0,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_a0e914825c36",
-      "title": "我实时看到了所有人的 Gemini 聊天标题",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "primary_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "paul.koeck.dev",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
-          "title": "我实时看到了所有人的 Gemini 聊天标题",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "paul.koeck.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T21:51:51.593000Z"
-        },
-        {
-          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-          "title": "我实时看到了所有人的 Gemini 聊天标题 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T19:52:05Z"
-        },
-        {
-          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
-          "title": "我收到了每个人的双子座聊天标题的实时动态 / I got a live feed of everyone's Gemini chat titles",
-          "url": "https://news.ycombinator.com/item?id=50980867",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T19:52:05Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "paul.koeck.dev"
-      ],
-      "items": [
-        {
-          "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
-          "title": "我实时看到了所有人的 Gemini 聊天标题",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "paul.koeck.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T21:51:51.593000Z"
-        },
-        {
-          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-          "title": "我实时看到了所有人的 Gemini 聊天标题 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T19:52:05Z"
-        },
-        {
-          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
-          "title": "我收到了每个人的双子座聊天标题的实时动态 / I got a live feed of everyone's Gemini chat titles",
-          "url": "https://news.ycombinator.com/item?id=50980867",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T19:52:05Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5509,
-      "importance": 0.5509,
-      "importance_score": 0.5509,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8894,
-        "story_heat": 0.5
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T19:52:05Z",
-      "latest_at": "2026-12-20T21:51:51.593000Z",
-      "primary_item": {
-        "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
-        "title": "我实时看到了所有人的 Gemini 聊天标题",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "source": "paul.koeck.dev",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-20T21:51:51.593000Z",
-        "ai_score": 0.65,
-        "ai_label": "model_release",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_35e85e644809",
-      "title": "再见，Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic",
-      "primary_url": "https://verne.sh/goodbye-anthropic",
-      "source": "verne.sh",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bc1c730d6370e5569ffdd6042388c5f365e6b8d7",
-          "title": "再见，Anthropic",
-          "url": "https://verne.sh/goodbye-anthropic",
-          "source": "verne.sh",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T02:39:34.866000Z"
-        },
-        {
-          "id": "c2b2d2f52e39e3ea1d0640541fbfc507f2de4640",
-          "title": "再见，Anthropic / Goodbye, Anthropic",
-          "url": "https://verne.sh/goodbye-anthropic",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T23:50:36Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "verne.sh"
-      ],
-      "items": [
-        {
-          "id": "bc1c730d6370e5569ffdd6042388c5f365e6b8d7",
-          "title": "再见，Anthropic",
-          "url": "https://verne.sh/goodbye-anthropic",
-          "source": "verne.sh",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T02:39:34.866000Z"
-        },
-        {
-          "id": "c2b2d2f52e39e3ea1d0640541fbfc507f2de4640",
-          "title": "再见，Anthropic / Goodbye, Anthropic",
-          "url": "https://verne.sh/goodbye-anthropic",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T23:50:36Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5374,
-      "importance": 0.5374,
-      "importance_score": 0.5374,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9532,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T23:50:36Z",
-      "latest_at": "2026-12-21T02:39:34.866000Z",
-      "primary_item": {
-        "id": "bc1c730d6370e5569ffdd6042388c5f365e6b8d7",
-        "title": "再见，Anthropic",
-        "url": "https://verne.sh/goodbye-anthropic",
-        "source": "verne.sh",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-21T02:39:34.866000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_8d7b033f16a3",
-      "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "primary_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "957d405668c1a88f12da5556d9f415d7a24f7220",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:45:19Z"
-        },
-        {
-          "id": "7ff0d8f7babd1418153bd6313ceb18a78851ad27",
-          "title": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:45:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "957d405668c1a88f12da5556d9f415d7a24f7220",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:45:19Z"
-        },
-        {
-          "id": "7ff0d8f7babd1418153bd6313ceb18a78851ad27",
-          "title": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:45:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5352,
-      "importance": 0.5352,
-      "importance_score": 0.5352,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9408,
-        "story_heat": 0.25
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 36,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T01:45:19Z",
-      "latest_at": "2026-12-21T01:45:19Z",
-      "primary_item": {
-        "id": "957d405668c1a88f12da5556d9f415d7a24f7220",
-        "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
-        "published_at": "2026-12-21T01:45:19Z",
-        "ai_score": 0.65,
-        "ai_label": "agent_workflow",
-        "enterprise_score": 0,
-        "enterprise_primary_topic": null,
-        "enterprise_topics": [],
-        "enterprise_content_type": "general_news",
-        "enterprise_reason": "未命中明确企业AI业务场景"
-      }
-    },
-    {
-      "story_id": "story_293a93e68933",
-      "title": "阻止 Anthropic 访问你的网站",
-      "url": "https://github.com/LEXUGE/robotic",
-      "primary_url": "https://github.com/LEXUGE/robotic",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
-          "title": "阻止 Anthropic 访问你的网站",
-          "url": "https://github.com/LEXUGE/robotic",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T13:19:37.424000Z"
-        },
-        {
-          "id": "678e57678dc1f2f73548c7e6db1ff6ef82cda019",
-          "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
-          "url": "https://github.com/LEXUGE/robotic",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-20T12:37:23Z"
-        },
-        {
-          "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
-          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
-          "url": "https://news.ycombinator.com/item?id=50976255",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T12:37:23Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
-          "title": "阻止 Anthropic 访问你的网站",
-          "url": "https://github.com/LEXUGE/robotic",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T13:19:37.424000Z"
-        },
-        {
-          "id": "678e57678dc1f2f73548c7e6db1ff6ef82cda019",
-          "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
-          "url": "https://github.com/LEXUGE/robotic",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-20T12:37:23Z"
-        },
-        {
-          "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
-          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
-          "url": "https://news.ycombinator.com/item?id=50976255",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T12:37:23Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5323,
-      "importance": 0.5323,
-      "importance_score": 0.5323,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7863,
-        "story_heat": 0.5
-      },
-      "enterprise_score": 0,
-      "enterprise_importance_score": 35,
-      "enterprise_primary_topic": null,
-      "enterprise_topics": [],
-      "enterprise_content_type": "general_news",
-      "enterprise_reason": "未命中明确企业AI业务场景",
-      "enterprise_is_relevant": false,
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T12:37:23Z",
-      "latest_at": "2026-12-20T13:19:37.424000Z",
-      "primary_item": {
-        "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
-        "title": "阻止 Anthropic 访问你的网站",
-        "url": "https://github.com/LEXUGE/robotic",
-        "source": "github.com",
-        "source_name": "Buzzing",
-        "published_at": "2026-12-20T13:19:37.424000Z",
-        "ai_score": 0.65,
-        "ai_label": "ai_product_update",
         "enterprise_score": 0,
         "enterprise_primary_topic": null,
         "enterprise_topics": [],
