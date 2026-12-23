@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T09:40:00.341805Z",
+  "generated_at": "2026-12-23T16:56:44.998952Z",
   "window_hours": 24,
-  "total_items": 2,
+  "total_items": 1,
   "items": [
     {
       "story_id": "story_d5720367db1a",
@@ -38,19 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.4998,
-      "importance": 0.4998,
-      "importance_score": 0.4998,
+      "score": 0.4839,
+      "importance": 0.4839,
+      "importance_score": 0.4839,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8832,
+        "recency": 0.795,
         "story_heat": 0.0
       },
       "enterprise_score": 86,
-      "enterprise_importance_score": 79,
+      "enterprise_importance_score": 78,
       "enterprise_primary_topic": "implementation_path",
       "enterprise_topics": [
         "implementation_path"
@@ -80,85 +80,6 @@
         ],
         "enterprise_content_type": "technical_practice",
         "enterprise_reason": "主题命中：企业AI落地路径；内容类型：技术实践；包含实施、架构、指标或结果信号"
-      }
-    },
-    {
-      "story_id": "story_4a3e76a90e4f",
-      "title": "qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
-      "url": "https://www.oschina.net/news/504451",
-      "primary_url": "https://www.oschina.net/news/504451",
-      "source": "开源中国 · 热门资讯",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "9915f6811a521980b34c109ced2e4437eb63d692",
-          "title": "qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
-          "url": "https://www.oschina.net/news/504451",
-          "source": "开源中国 · 热门资讯",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "开源中国 · 热门资讯"
-      ],
-      "items": [
-        {
-          "id": "9915f6811a521980b34c109ced2e4437eb63d692",
-          "title": "qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
-          "url": "https://www.oschina.net/news/504451",
-          "source": "开源中国 · 热门资讯",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.4698,
-      "importance": 0.4698,
-      "importance_score": 0.4698,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7165,
-        "story_heat": 0.0
-      },
-      "enterprise_score": 70,
-      "enterprise_importance_score": 71,
-      "enterprise_primary_topic": "model_platform_selection",
-      "enterprise_topics": [
-        "model_platform_selection"
-      ],
-      "enterprise_content_type": "technical_practice",
-      "enterprise_reason": "主题命中：模型与平台选型；内容类型：技术实践",
-      "enterprise_is_relevant": true,
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-22T10:34:40.850460Z",
-      "latest_at": "2026-12-22T10:34:40.850460Z",
-      "primary_item": {
-        "id": "9915f6811a521980b34c109ced2e4437eb63d692",
-        "title": "qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
-        "url": "https://www.oschina.net/news/504451",
-        "source": "开源中国 · 热门资讯",
-        "source_name": "TopHub",
-        "published_at": null,
-        "ai_score": 0.65,
-        "ai_label": "model_release",
-        "enterprise_score": 70,
-        "enterprise_primary_topic": "model_platform_selection",
-        "enterprise_topics": [
-          "model_platform_selection"
-        ],
-        "enterprise_content_type": "technical_practice",
-        "enterprise_reason": "主题命中：模型与平台选型；内容类型：技术实践"
       }
     }
   ]
