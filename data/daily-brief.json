@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T16:56:44.998952Z",
+  "generated_at": "2026-12-23T21:47:05.047403Z",
   "window_hours": 24,
-  "total_items": 1,
+  "total_items": 2,
   "items": [
     {
       "story_id": "story_d5720367db1a",
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.4839,
-      "importance": 0.4839,
-      "importance_score": 0.4839,
+      "score": 0.4742,
+      "importance": 0.4742,
+      "importance_score": 0.4742,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.795,
+        "recency": 0.7414,
         "story_heat": 0.0
       },
       "enterprise_score": 86,
@@ -80,6 +80,85 @@
         ],
         "enterprise_content_type": "technical_practice",
         "enterprise_reason": "主题命中：企业AI落地路径；内容类型：技术实践；包含实施、架构、指标或结果信号"
+      }
+    },
+    {
+      "story_id": "story_369847210abc",
+      "title": "Show HN: AI 模型成本、任务时间与智能水平的三维图表",
+      "url": "https://ai-model-frontier.pages.dev",
+      "primary_url": "https://ai-model-frontier.pages.dev",
+      "source": "ai-model-frontier.pages.dev",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9e75b31acc74c463b3e533660d948fed8dd66694",
+          "title": "Show HN: AI 模型成本、任务时间与智能水平的三维图表",
+          "url": "https://ai-model-frontier.pages.dev",
+          "source": "ai-model-frontier.pages.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:46.762000Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "ai-model-frontier.pages.dev"
+      ],
+      "items": [
+        {
+          "id": "9e75b31acc74c463b3e533660d948fed8dd66694",
+          "title": "Show HN: AI 模型成本、任务时间与智能水平的三维图表",
+          "url": "https://ai-model-frontier.pages.dev",
+          "source": "ai-model-frontier.pages.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:46.762000Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.5169,
+      "importance": 0.5169,
+      "importance_score": 0.5169,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9783,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 67,
+      "enterprise_importance_score": 68,
+      "enterprise_primary_topic": "model_platform_selection",
+      "enterprise_topics": [
+        "model_platform_selection"
+      ],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "主题命中：模型与平台选型；包含实施、架构、指标或结果信号",
+      "enterprise_is_relevant": true,
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-23T20:15:46.762000Z",
+      "latest_at": "2026-12-23T20:15:46.762000Z",
+      "primary_item": {
+        "id": "9e75b31acc74c463b3e533660d948fed8dd66694",
+        "title": "Show HN: AI 模型成本、任务时间与智能水平的三维图表",
+        "url": "https://ai-model-frontier.pages.dev",
+        "source": "ai-model-frontier.pages.dev",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-23T20:15:46.762000Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 67,
+        "enterprise_primary_topic": "model_platform_selection",
+        "enterprise_topics": [
+          "model_platform_selection"
+        ],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "主题命中：模型与平台选型；包含实施、架构、指标或结果信号"
       }
     }
   ]
