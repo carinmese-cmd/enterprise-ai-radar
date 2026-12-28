@@ -1,85 +1,2055 @@
 {
-  "generated_at": "2026-12-28T00:25:44.568104Z",
+  "generated_at": "2026-12-28T07:07:32.077377Z",
   "window_hours": 24,
-  "total_items": 1,
+  "total_items": 20,
   "items": [
     {
-      "story_id": "story_bd2fac516735",
-      "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难",
-      "url": "https://juejin.cn/post/7722669645437698082",
-      "primary_url": "https://juejin.cn/post/7722669645437698082",
-      "source": "juejin",
-      "source_name": "NewsNow",
+      "story_id": "story_0f1ee0be9447",
+      "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "0db5031e23d94c96952a0410f1b6118a4e5d9f41",
-          "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难",
-          "url": "https://juejin.cn/post/7722669645437698082",
-          "source": "juejin",
+          "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-27T14:50:31Z"
+        },
+        {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z"
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-27T02:10:55.812000Z"
+          "published_at": "2026-12-27T15:01:07Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Google DeepMind",
+        "deepmind.google",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-27T14:50:31Z"
+        },
+        {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z"
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.8643,
+      "importance": 0.8643,
+      "importance_score": 0.8643,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7905,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 34,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-27T14:50:31Z",
+      "latest_at": "2026-12-27T17:36:01.156000Z",
+      "primary_item": {
+        "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+        "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates",
+        "published_at": "2026-12-27T14:50:31Z",
+        "ai_score": 0.91,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_6d31d53f11c7",
+      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+      "url": "https://www.aibase.com/news/43134",
+      "primary_url": "https://www.aibase.com/news/43134",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "juejin"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "0db5031e23d94c96952a0410f1b6118a4e5d9f41",
-          "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难",
-          "url": "https://juejin.cn/post/7722669645437698082",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T02:10:55.812000Z"
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.4713,
-      "importance": 0.4713,
-      "importance_score": 0.4713,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+        "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "url": "https://www.aibase.com/news/43134",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_f704d7eebf21",
+      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+      "url": "https://www.aibase.com/news/43128",
+      "primary_url": "https://www.aibase.com/news/43128",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "url": "https://www.aibase.com/news/43128",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "url": "https://www.aibase.com/news/43128",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+        "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "url": "https://www.aibase.com/news/43128",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_1cce7a318fd6",
+      "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+      "url": "https://www.aibase.com/news/43127",
+      "primary_url": "https://www.aibase.com/news/43127",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "url": "https://www.aibase.com/news/43127",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "url": "https://www.aibase.com/news/43127",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+        "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "url": "https://www.aibase.com/news/43127",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_a06650ad235f",
+      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+      "url": "https://www.aibase.com/news/43123",
+      "primary_url": "https://www.aibase.com/news/43123",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "url": "https://www.aibase.com/news/43123",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-27",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "ede4dda6c326ab85fbde3afc1f926b00ab4b9ff9",
+          "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "09fa15fb61dc4bc7ddf0c67af0b3c178b42f7e1c",
+          "title": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "8bc33fbdab0eacf4c0db9d6d89fee0a77e91d85a",
+          "title": "AI 说代码改好了，你还得亲自测一遍，怎么放心把更大的任务交给它？Addy Osmani 分享了 12 个 Claude Code 实战技巧，在演示项目中，AI 从 12 份崩溃报告中找出了 11 份背后的两个根因，还逐一复现、修复并补上了测试。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "05965ca81b8dde4dad17e4138ed31f16687ebb19",
+          "title": "一个英文逗号只占 1 个字节，到了大模型的缓存里，怎么就占了 128 KB？作者以 Llama 3.1 8B 为例，一步步拆解背后的数学原理。当对话长度达到 128K 时，光是缓存就要占用 16 GB 显存，和整个模型差不多大。准备部署大模型的朋友，可以跟着文中的公式算算，一张显卡到底能同时服务多少人。文章还介绍了 4 种降低缓存开销的方法，比如让 60 个用户共享同一段系统提示词的缓存，按文中示例就能省下约 14 GB 显存。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "b95c17925e75bb329b71b4037727060805e85af6",
+          "title": "想用 AI 做个春节小游戏，怎么知道一个点子值不值得花两周打磨？作者拆解了 12 款热门小游戏，对比了小红书、抖音等五个平台的上架流程和变现方式，还附上了让 AI 看录屏、拆玩法、做试玩版的提示词。一起来上手试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "92ed5ab7fb80c2ff5b162a92112a1e817650ce63",
+          "title": "明明显卡能装下大模型，为什么多几个人同时用、聊得久一点，显存就不够了？这篇用 6 张图讲清了 KV Cache 的原理。模型把前文的部分计算结果存下来，生成后续内容时就能直接复用，回答更快了，缓存却也越攒越多。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "b3429d598ee2c468c16b77bf60157bb310ff013f",
+          "title": "同一个 AI 应用里，日常闲聊、写代码、分析复杂数据，都用最贵的模型来处理，多少有点浪费。那能不能让 AI 自己判断，每个任务该交给哪个模型？这篇文章系统拆解了 5 种模型路由策略，正在开发 AI 应用，或被高昂调用成本困扰的朋友，可以看看如何在回答质量、响应速度和使用成本之间找到平衡。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "b5b6b63a48dc68bcef5510a4966eff2d870d8743",
+          "title": "提示词写得越详细，AI 干活反而越慢？老金实测 Claude Opus 5.6 和 GPT-6.3 Astra 后发现，删掉八成的提示词规则，准确率反而有所提升，Token 消耗也省了一半。一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "cddd8c13ac1f44a2f5fb69573b27d771e4881e8c",
+          "title": "给 AI 助手接入代码库、项目管理和文档系统，团队里的每个人都得重复配置一遍。后续每增加一个工具，还得挨个更新，有没有更省事的办法？这篇用图解拆解了 MCP 服务器虚拟化的设计思路，对于正在搭建企业 AI 助手的开发者，文中还分析了哪些工具适合集中管理，以及如何处理权限、工具重名和服务故障等问题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "9a1723d54074417bc17282e58730044e55a2060d",
+          "title": "让 AI 连续干了几个小时的活，结果一次上下文压缩，它又把你早就否决的方案提了出来。为什么 AI 会忘记关键信息，甚至意识不到自己忘了什么？比起让 AI 记住一切，如何让它找回遗忘的信息，或许更值得关注。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "f452a92394b231d225eb048987712ad417ef45a0",
+          "title": "越来越多的品牌愿意花钱，让自己的产品出现在 AI 的推荐答案里。围绕这门生意，做 GEO到底有哪些赚钱的机会？姚金刚结合国内外案例，拆解了 18 种商业模式，从个人顾问、内容服务到监测工具、全案代运营，逐一分析投入成本、盈利周期和潜在风险。尤其是想入局 GEO 的个人和小团队，可以对照自己的资源和能力，看看哪些模式回本快，哪些更有机会做大。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        }
+      ],
+      "source_count": 11,
+      "source_names": [
+        "社区更新 · 2026-12-26",
+        "社区更新 · 2026-12-27"
+      ],
+      "items": [
+        {
+          "id": "ede4dda6c326ab85fbde3afc1f926b00ab4b9ff9",
+          "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "09fa15fb61dc4bc7ddf0c67af0b3c178b42f7e1c",
+          "title": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "8bc33fbdab0eacf4c0db9d6d89fee0a77e91d85a",
+          "title": "AI 说代码改好了，你还得亲自测一遍，怎么放心把更大的任务交给它？Addy Osmani 分享了 12 个 Claude Code 实战技巧，在演示项目中，AI 从 12 份崩溃报告中找出了 11 份背后的两个根因，还逐一复现、修复并补上了测试。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "05965ca81b8dde4dad17e4138ed31f16687ebb19",
+          "title": "一个英文逗号只占 1 个字节，到了大模型的缓存里，怎么就占了 128 KB？作者以 Llama 3.1 8B 为例，一步步拆解背后的数学原理。当对话长度达到 128K 时，光是缓存就要占用 16 GB 显存，和整个模型差不多大。准备部署大模型的朋友，可以跟着文中的公式算算，一张显卡到底能同时服务多少人。文章还介绍了 4 种降低缓存开销的方法，比如让 60 个用户共享同一段系统提示词的缓存，按文中示例就能省下约 14 GB 显存。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "b95c17925e75bb329b71b4037727060805e85af6",
+          "title": "想用 AI 做个春节小游戏，怎么知道一个点子值不值得花两周打磨？作者拆解了 12 款热门小游戏，对比了小红书、抖音等五个平台的上架流程和变现方式，还附上了让 AI 看录屏、拆玩法、做试玩版的提示词。一起来上手试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "92ed5ab7fb80c2ff5b162a92112a1e817650ce63",
+          "title": "明明显卡能装下大模型，为什么多几个人同时用、聊得久一点，显存就不够了？这篇用 6 张图讲清了 KV Cache 的原理。模型把前文的部分计算结果存下来，生成后续内容时就能直接复用，回答更快了，缓存却也越攒越多。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-27",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        },
+        {
+          "id": "b3429d598ee2c468c16b77bf60157bb310ff013f",
+          "title": "同一个 AI 应用里，日常闲聊、写代码、分析复杂数据，都用最贵的模型来处理，多少有点浪费。那能不能让 AI 自己判断，每个任务该交给哪个模型？这篇文章系统拆解了 5 种模型路由策略，正在开发 AI 应用，或被高昂调用成本困扰的朋友，可以看看如何在回答质量、响应速度和使用成本之间找到平衡。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "b5b6b63a48dc68bcef5510a4966eff2d870d8743",
+          "title": "提示词写得越详细，AI 干活反而越慢？老金实测 Claude Opus 5.6 和 GPT-6.3 Astra 后发现，删掉八成的提示词规则，准确率反而有所提升，Token 消耗也省了一半。一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "cddd8c13ac1f44a2f5fb69573b27d771e4881e8c",
+          "title": "给 AI 助手接入代码库、项目管理和文档系统，团队里的每个人都得重复配置一遍。后续每增加一个工具，还得挨个更新，有没有更省事的办法？这篇用图解拆解了 MCP 服务器虚拟化的设计思路，对于正在搭建企业 AI 助手的开发者，文中还分析了哪些工具适合集中管理，以及如何处理权限、工具重名和服务故障等问题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "9a1723d54074417bc17282e58730044e55a2060d",
+          "title": "让 AI 连续干了几个小时的活，结果一次上下文压缩，它又把你早就否决的方案提了出来。为什么 AI 会忘记关键信息，甚至意识不到自己忘了什么？比起让 AI 记住一切，如何让它找回遗忘的信息，或许更值得关注。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        },
+        {
+          "id": "f452a92394b231d225eb048987712ad417ef45a0",
+          "title": "越来越多的品牌愿意花钱，让自己的产品出现在 AI 的推荐答案里。围绕这门生意，做 GEO到底有哪些赚钱的机会？姚金刚结合国内外案例，拆解了 18 种商业模式，从个人顾问、内容服务到监测工具、全案代运营，逐一分析投入成本、盈利周期和潜在风险。尤其是想入局 GEO 的个人和小团队，可以对照自己的资源和能力，看看哪些模式回本快，哪些更有机会做大。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-26",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-27T16:25:26.709784Z"
+        }
+      ],
+      "item_count": 11,
+      "duplicate_count": 11,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 41,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "research_report",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:25:26.709784Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "ede4dda6c326ab85fbde3afc1f926b00ab4b9ff9",
+        "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-27",
+        "source_name": "WaytoAGI",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 0.65,
+        "ai_label": "agent_workflow",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "research_report",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_ee7dbe586347",
+      "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "primary_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z"
+        },
+        {
+          "id": "f7c8bbed7d8a3203d13fde3c10b3fd8323bfa53d",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:04:21.918000Z"
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Slashdot",
+        "TechCrunch AI",
+        "techcrunch.com"
+      ],
+      "items": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z"
+        },
+        {
+          "id": "f7c8bbed7d8a3203d13fde3c10b3fd8323bfa53d",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:04:21.918000Z"
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6585,
+      "importance": 0.6585,
+      "importance_score": 0.6585,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.8459,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 40,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:32:22Z",
+      "latest_at": "2026-12-28T01:04:21.918000Z",
+      "primary_item": {
+        "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+        "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media",
+        "published_at": "2026-12-27T19:32:22Z",
+        "ai_score": 0.79,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_ac81552fde1f",
+      "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+      "url": "https://www.aibase.com/news/43124",
+      "primary_url": "https://www.aibase.com/news/43124",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "9202f741144636d53fe27b8604468159975b46e7",
+        "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "url": "https://www.aibase.com/news/43124",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_8f06d30957c9",
+      "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+      "url": "https://www.aibase.com/news/43126",
+      "primary_url": "https://www.aibase.com/news/43126",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "url": "https://www.aibase.com/news/43126",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "url": "https://www.aibase.com/news/43126",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "research_report",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+        "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "url": "https://www.aibase.com/news/43126",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "research_report",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_886b344cb312",
+      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+      "url": "https://www.aibase.com/news/43131",
+      "primary_url": "https://www.aibase.com/news/43131",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "url": "https://www.aibase.com/news/43131",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "url": "https://www.aibase.com/news/43131",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 46,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "methodology_evaluation",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+        "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "url": "https://www.aibase.com/news/43131",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "methodology_evaluation",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_3ad82c17e831",
+      "title": "2050年的AI：三大执念与一个乌托邦",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "source": "royalsociety.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+          "title": "2050年的AI：三大执念与一个乌托邦",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "royalsociety.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T06:55:25.521000Z"
+        },
+        {
+          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
+          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:19:36Z"
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "royalsociety.org"
+      ],
+      "items": [
+        {
+          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+          "title": "2050年的AI：三大执念与一个乌托邦",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "royalsociety.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T06:55:25.521000Z"
+        },
+        {
+          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
+          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:19:36Z"
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5703,
+      "importance": 0.5703,
+      "importance_score": 0.5703,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9971,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 37,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T00:19:36Z",
+      "latest_at": "2026-12-28T06:55:25.521000Z",
+      "primary_item": {
+        "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+        "title": "2050年的AI：三大执念与一个乌托邦",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+        "source": "royalsociety.org",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T06:55:25.521000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_5837efec41d7",
+      "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "primary_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "32822cc42040697873571e69856b824661c694d9",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:27:32.863000Z"
+        },
+        {
+          "id": "d3706740509cb30c6957c4d30faed10ea7f5e2e6",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T02:32:15Z"
+        },
+        {
+          "id": "9cbd471152fcbf8b9de9a4b7706d4694934fc13b",
+          "title": "人类工程师确认在 Claude Desktop 中放置了木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://news.ycombinator.com/item?id=51080837",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T02:32:15Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "32822cc42040697873571e69856b824661c694d9",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:27:32.863000Z"
+        },
+        {
+          "id": "d3706740509cb30c6957c4d30faed10ea7f5e2e6",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T02:32:15Z"
+        },
+        {
+          "id": "9cbd471152fcbf8b9de9a4b7706d4694934fc13b",
+          "title": "人类工程师确认在 Claude Desktop 中放置了木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://news.ycombinator.com/item?id=51080837",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T02:32:15Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5615,
+      "importance": 0.5615,
+      "importance_score": 0.5615,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9484,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T02:32:15Z",
+      "latest_at": "2026-12-28T03:27:32.863000Z",
+      "primary_item": {
+        "id": "32822cc42040697873571e69856b824661c694d9",
+        "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "source": "twitter.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T03:27:32.863000Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_9dbae1c7cd35",
+      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+      "url": "https://www.aibase.com/news/43135",
+      "primary_url": "https://www.aibase.com/news/43135",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "url": "https://www.aibase.com/news/43135",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "url": "https://www.aibase.com/news/43135",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T07:07:32.077377Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 43,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "product_update",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T07:07:32.077377Z",
+      "latest_at": "2026-12-28T07:07:32.077377Z",
+      "primary_item": {
+        "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+        "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "url": "https://www.aibase.com/news/43135",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "published_at": "2026-12-28T07:07:32.077377Z",
+        "ai_score": 1.0,
+        "ai_label": "robotics",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "product_update",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_b04ce91f667f",
+      "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
+      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "primary_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a1195c5a3cee3a7e91934261e36f38639cc80298",
+          "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.686000Z"
+        },
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z"
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "a1195c5a3cee3a7e91934261e36f38639cc80298",
+          "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.686000Z"
+        },
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z"
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.557,
+      "importance": 0.557,
+      "importance_score": 0.557,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9232,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:54:40Z",
+      "latest_at": "2026-12-28T01:35:35.686000Z",
+      "primary_item": {
+        "id": "a1195c5a3cee3a7e91934261e36f38639cc80298",
+        "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
+        "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T01:35:35.686000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_e2a0e8235432",
+      "title": "AI 在 2027 年不会做的事",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "primary_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "arnoldkling.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z"
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z"
+        },
+        {
+          "id": "15b4edb4fa7bbe300b3b023d52d06876f6687289",
+          "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+          "url": "https://news.ycombinator.com/item?id=51077159",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:18:59Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "arnoldkling.substack.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z"
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z"
+        },
+        {
+          "id": "15b4edb4fa7bbe300b3b023d52d06876f6687289",
+          "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+          "url": "https://news.ycombinator.com/item?id=51077159",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:18:59Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5563,
+      "importance": 0.5563,
+      "importance_score": 0.5563,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9197,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:18:59Z",
+      "latest_at": "2026-12-28T01:19:44.442000Z",
+      "primary_item": {
+        "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+        "title": "AI 在 2027 年不会做的事",
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "arnoldkling.substack.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T01:19:44.442000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_1aaf3cbed4e5",
+      "title": "AI债务保险成本飙升至创纪录水平",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "953f85a80988ede319a13131d063880d34e33d47",
+          "title": "AI债务保险飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.539000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "953f85a80988ede319a13131d063880d34e33d47",
+          "title": "AI债务保险飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.539000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5495,
+      "importance": 0.5495,
+      "importance_score": 0.5495,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8815,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T17:36:01.539000Z",
+      "latest_at": "2026-12-27T22:23:42.031000Z",
+      "primary_item": {
+        "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+        "title": "AI债务保险成本飙升至创纪录水平",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "www.ft.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-27T22:23:42.031000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_cea147c69bb7",
+      "title": "“AI教父”表示，如果重来一次，他仍会做自己在20世纪80年代开创人工神经网络时做的事——但也道出了自己唯一的遗憾 - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+      "source": "news.google.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d72cac504612146e4aec3c303280a940bd3d1078",
+          "title": "“AI教父”表示，如果重来一次，他仍会做自己在20世纪80年代开创人工神经网络时做的事——但也道出了自己唯一的遗憾 - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+          "source": "news.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T04:31:51.997000Z"
+        },
+        {
+          "id": "c753c17688c0e2ce5f8e85ddc90e6e81777040b1",
+          "title": "“AI教父”表示，如果重来一次，他仍会像20世纪80年代开创人工神经网络时那样行事——但也透露了自己唯一的遗憾 - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+          "source": "news.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T04:31:51.592000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "news.google.com"
+      ],
+      "items": [
+        {
+          "id": "d72cac504612146e4aec3c303280a940bd3d1078",
+          "title": "“AI教父”表示，如果重来一次，他仍会做自己在20世纪80年代开创人工神经网络时做的事——但也道出了自己唯一的遗憾 - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+          "source": "news.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T04:31:51.997000Z"
+        },
+        {
+          "id": "c753c17688c0e2ce5f8e85ddc90e6e81777040b1",
+          "title": "“AI教父”表示，如果重来一次，他仍会像20世纪80年代开创人工神经网络时那样行事——但也透露了自己唯一的遗憾 - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+          "source": "news.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T04:31:51.592000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5392,
+      "importance": 0.5392,
+      "importance_score": 0.5392,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7252,
-        "story_heat": 0.0
+        "recency": 0.9632,
+        "story_heat": 0.25
       },
-      "enterprise_score": 78,
-      "enterprise_importance_score": 74,
-      "enterprise_primary_topic": "enterprise_knowledge_rag",
-      "enterprise_topics": [
-        "enterprise_knowledge_rag"
-      ],
-      "enterprise_content_type": "technical_practice",
-      "enterprise_reason": "主题命中：企业知识库与RAG；内容类型：技术实践",
-      "enterprise_is_relevant": true,
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
       "category": "watch",
       "reasons": [
-        "recent_ai_signal"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-27T02:10:55.812000Z",
-      "latest_at": "2026-12-27T02:10:55.812000Z",
+      "earliest_at": "2026-12-28T04:31:51.592000Z",
+      "latest_at": "2026-12-28T04:31:51.997000Z",
       "primary_item": {
-        "id": "0db5031e23d94c96952a0410f1b6118a4e5d9f41",
-        "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难",
-        "url": "https://juejin.cn/post/7722669645437698082",
-        "source": "juejin",
-        "source_name": "NewsNow",
-        "published_at": "2026-12-27T02:10:55.812000Z",
+        "id": "d72cac504612146e4aec3c303280a940bd3d1078",
+        "title": "“AI教父”表示，如果重来一次，他仍会做自己在20世纪80年代开创人工神经网络时做的事——但也道出了自己唯一的遗憾 - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRLRW1qa3g3cGd2aGZWUVJsZjJGc3BHX0RybXhGcndHSEpkamVXSVFUcU5aanIzc0xjQUY2S25KR0FyUXFUa1UweVExVGxrQVNEbGszcmJ0dzc3OFpBWTdyZnZIUmc2dk9DNVl2cS1SRjZfeVVHNEtJVGNVUEZqc25DMEo4UFV2bS1FV0NzYVE5dzNVT2RvWUF5bHM5R21Vbm9z?oc=5",
+        "source": "news.google.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T04:31:51.997000Z",
         "ai_score": 0.65,
-        "ai_label": "developer_tool",
-        "enterprise_score": 78,
-        "enterprise_primary_topic": "enterprise_knowledge_rag",
-        "enterprise_topics": [
-          "enterprise_knowledge_rag"
-        ],
-        "enterprise_content_type": "technical_practice",
-        "enterprise_reason": "主题命中：企业知识库与RAG；内容类型：技术实践"
+        "ai_label": "ai_product_update",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_2439b5d51133",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "epoch.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z"
+        },
+        {
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T13:29:24Z"
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "epoch.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z"
+        },
+        {
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T13:29:24Z"
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5366,
+      "importance": 0.5366,
+      "importance_score": 0.5366,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.81,
+        "story_heat": 0.5
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 35,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:29:24Z",
+      "latest_at": "2026-12-27T16:32:12.588000Z",
+      "primary_item": {
+        "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+        "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source": "epoch.ai",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-27T16:32:12.588000Z",
+        "ai_score": 0.65,
+        "ai_label": "infra_compute",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_10daa26e8dff",
+      "title": "Show HN: 面向团队协作的多人版 ADE",
+      "url": "https://chord.xerus.ai",
+      "primary_url": "https://chord.xerus.ai",
+      "source": "chord.xerus.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e47179bec2a423ebbaa17d8525544a241c1c68e6",
+          "title": "Show HN: 面向团队协作的多人版 ADE",
+          "url": "https://chord.xerus.ai",
+          "source": "chord.xerus.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:27:33.131000Z"
+        },
+        {
+          "id": "8690d438f5ba84142e395b377d79fd9a5b634e03",
+          "title": "Show HN: 面向团队协作的多人版 ADE / Show HN: Multiplayer ADE for Teams Alignment",
+          "url": "https://chord.xerus.ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T03:23:34Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "chord.xerus.ai"
+      ],
+      "items": [
+        {
+          "id": "e47179bec2a423ebbaa17d8525544a241c1c68e6",
+          "title": "Show HN: 面向团队协作的多人版 ADE",
+          "url": "https://chord.xerus.ai",
+          "source": "chord.xerus.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:27:33.131000Z"
+        },
+        {
+          "id": "8690d438f5ba84142e395b377d79fd9a5b634e03",
+          "title": "Show HN: 面向团队协作的多人版 ADE / Show HN: Multiplayer ADE for Teams Alignment",
+          "url": "https://chord.xerus.ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T03:23:34Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5365,
+      "importance": 0.5365,
+      "importance_score": 0.5365,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9484,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T03:23:34Z",
+      "latest_at": "2026-12-28T03:27:33.131000Z",
+      "primary_item": {
+        "id": "e47179bec2a423ebbaa17d8525544a241c1c68e6",
+        "title": "Show HN: 面向团队协作的多人版 ADE",
+        "url": "https://chord.xerus.ai",
+        "source": "chord.xerus.ai",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T03:27:33.131000Z",
+        "ai_score": 0.65,
+        "ai_label": "ai_general",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
+      }
+    },
+    {
+      "story_id": "story_73b3b05399e7",
+      "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "primary_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "source": "kotaku.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8126d3d6ef0f2e34679b5cdb30a2aa3099b80472",
+          "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
+          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "source": "kotaku.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:11:52.263000Z"
+        },
+        {
+          "id": "f247b7ea01cb49d1fd23edcec5fcbae03c42d950",
+          "title": "Anthropic 员工称，Claude“在某些情况下应该被允许杀人” - Kotaku",
+          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "source": "kotaku.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:51:31.879000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "kotaku.com"
+      ],
+      "items": [
+        {
+          "id": "8126d3d6ef0f2e34679b5cdb30a2aa3099b80472",
+          "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
+          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "source": "kotaku.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:11:52.263000Z"
+        },
+        {
+          "id": "f247b7ea01cb49d1fd23edcec5fcbae03c42d950",
+          "title": "Anthropic 员工称，Claude“在某些情况下应该被允许杀人” - Kotaku",
+          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "source": "kotaku.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:51:31.879000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5359,
+      "importance": 0.5359,
+      "importance_score": 0.5359,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9449,
+        "story_heat": 0.25
+      },
+      "enterprise_score": 0,
+      "enterprise_importance_score": 36,
+      "enterprise_primary_topic": null,
+      "enterprise_topics": [],
+      "enterprise_content_type": "general_news",
+      "enterprise_reason": "未命中明确企业AI业务场景",
+      "enterprise_is_relevant": false,
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T01:51:31.879000Z",
+      "latest_at": "2026-12-28T03:11:52.263000Z",
+      "primary_item": {
+        "id": "8126d3d6ef0f2e34679b5cdb30a2aa3099b80472",
+        "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
+        "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+        "source": "kotaku.com",
+        "source_name": "Buzzing",
+        "published_at": "2026-12-28T03:11:52.263000Z",
+        "ai_score": 0.65,
+        "ai_label": "model_release",
+        "enterprise_score": 0,
+        "enterprise_primary_topic": null,
+        "enterprise_topics": [],
+        "enterprise_content_type": "general_news",
+        "enterprise_reason": "未命中明确企业AI业务场景"
       }
     }
   ]
