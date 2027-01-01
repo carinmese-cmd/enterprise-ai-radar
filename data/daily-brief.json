@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:19:20.716275Z",
+  "generated_at": "2027-01-01T01:29:28.992660Z",
   "window_hours": 24,
   "total_items": 9,
   "items": [
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6844,
-      "importance": 0.6844,
-      "importance_score": 0.6844,
+      "score": 0.6715,
+      "importance": 0.6715,
+      "importance_score": 0.6715,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.576,
         "source_tier": 0.78,
         "ai_relevance": 0.8,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
@@ -123,15 +123,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.6798,
+      "importance": 0.6798,
+      "importance_score": 0.6798,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
@@ -170,82 +170,120 @@
       }
     },
     {
-      "story_id": "story_58bffa562a24",
-      "title": "Show HN: 静态 OWASP MCP03/04 扫描器及 MCP 和 SKILL.md 的 SHA-256 固定校验",
-      "url": "https://www.oikonomia-platform.com/mcp-certify",
-      "primary_url": "https://www.oikonomia-platform.com/mcp-certify",
-      "source": "www.oikonomia-platform.com",
+      "story_id": "story_d80a30cbf72e",
+      "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "primary_url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "www.science.org",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "89afee56edc6f5cfe4de7125fe85dda7f6c9b61d",
-          "title": "Show HN: 静态 OWASP MCP03/04 扫描器及 MCP 和 SKILL.md 的 SHA-256 固定校验",
-          "url": "https://www.oikonomia-platform.com/mcp-certify",
-          "source": "www.oikonomia-platform.com",
+          "id": "05c18a8d101046dd0c6b696b3f56bd1d92eb7a92",
+          "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "www.science.org",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-30T21:03:13.588000Z"
+          "published_at": "2027-01-01T00:44:45.875000Z"
+        },
+        {
+          "id": "e02b28445f67d64952727202b7c7528966528390",
+          "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T22:05:10Z"
+        },
+        {
+          "id": "5c8f6415e91098b0693c2ca8163fe1a8049be1f9",
+          "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "url": "https://news.ycombinator.com/item?id=51139415",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T22:05:10Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "www.oikonomia-platform.com"
+        "Hacker News",
+        "hackernews",
+        "www.science.org"
       ],
       "items": [
         {
-          "id": "89afee56edc6f5cfe4de7125fe85dda7f6c9b61d",
-          "title": "Show HN: 静态 OWASP MCP03/04 扫描器及 MCP 和 SKILL.md 的 SHA-256 固定校验",
-          "url": "https://www.oikonomia-platform.com/mcp-certify",
-          "source": "www.oikonomia-platform.com",
+          "id": "05c18a8d101046dd0c6b696b3f56bd1d92eb7a92",
+          "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "www.science.org",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-30T21:03:13.588000Z"
+          "published_at": "2027-01-01T00:44:45.875000Z"
+        },
+        {
+          "id": "e02b28445f67d64952727202b7c7528966528390",
+          "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T22:05:10Z"
+        },
+        {
+          "id": "5c8f6415e91098b0693c2ca8163fe1a8049be1f9",
+          "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "url": "https://news.ycombinator.com/item?id=51139415",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T22:05:10Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.4694,
-      "importance": 0.4694,
-      "importance_score": 0.4694,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5689,
+      "importance": 0.5689,
+      "importance_score": 0.5689,
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7146,
-        "story_heat": 0.0
+        "recency": 0.9893,
+        "story_heat": 0.5
       },
-      "enterprise_score": 66,
+      "enterprise_score": 62,
       "enterprise_importance_score": 65,
       "enterprise_primary_topic": "evaluation_governance",
       "enterprise_topics": [
         "evaluation_governance"
       ],
       "enterprise_content_type": "general_news",
-      "enterprise_reason": "主题命中：AI应用评估与治理；权威研究或治理来源",
+      "enterprise_reason": "主题命中：AI应用评估与治理",
       "enterprise_is_relevant": true,
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
-        "recent_ai_signal"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-30T21:03:13.588000Z",
-      "latest_at": "2026-12-30T21:03:13.588000Z",
+      "earliest_at": "2026-12-31T22:05:10Z",
+      "latest_at": "2027-01-01T00:44:45.875000Z",
       "primary_item": {
-        "id": "89afee56edc6f5cfe4de7125fe85dda7f6c9b61d",
-        "title": "Show HN: 静态 OWASP MCP03/04 扫描器及 MCP 和 SKILL.md 的 SHA-256 固定校验",
-        "url": "https://www.oikonomia-platform.com/mcp-certify",
-        "source": "www.oikonomia-platform.com",
+        "id": "05c18a8d101046dd0c6b696b3f56bd1d92eb7a92",
+        "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "source": "www.science.org",
         "source_name": "Buzzing",
-        "published_at": "2026-12-30T21:03:13.588000Z",
+        "published_at": "2027-01-01T00:44:45.875000Z",
         "ai_score": 0.65,
-        "ai_label": "developer_tool",
-        "enterprise_score": 66,
+        "ai_label": "research_paper",
+        "enterprise_score": 62,
         "enterprise_primary_topic": "evaluation_governance",
         "enterprise_topics": [
           "evaluation_governance"
         ],
         "enterprise_content_type": "general_news",
-        "enterprise_reason": "主题命中：AI应用评估与治理；权威研究或治理来源"
+        "enterprise_reason": "主题命中：AI应用评估与治理"
       }
     },
     {
@@ -283,15 +321,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.6798,
+      "importance": 0.6798,
+      "importance_score": 0.6798,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 100,
@@ -362,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6678,
-      "importance": 0.6678,
-      "importance_score": 0.6678,
+      "score": 0.6548,
+      "importance": 0.6548,
+      "importance_score": 0.6548,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.78,
         "ai_relevance": 0.76,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 98,
@@ -443,19 +481,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6553,
-      "importance": 0.6553,
-      "importance_score": 0.6553,
+      "score": 0.6423,
+      "importance": 0.6423,
+      "importance_score": 0.6423,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.78,
         "ai_relevance": 0.73,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 93,
-      "enterprise_importance_score": 89,
+      "enterprise_importance_score": 88,
       "enterprise_primary_topic": "implementation_path",
       "enterprise_topics": [
         "implementation_path",
@@ -524,19 +562,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.6798,
+      "importance": 0.6798,
+      "importance_score": 0.6798,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 88,
-      "enterprise_importance_score": 87,
+      "enterprise_importance_score": 86,
       "enterprise_primary_topic": "sales_marketing_ai",
       "enterprise_topics": [
         "sales_marketing_ai"
@@ -603,19 +641,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6927,
-      "importance": 0.6927,
-      "importance_score": 0.6927,
+      "score": 0.6798,
+      "importance": 0.6798,
+      "importance_score": 0.6798,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 88,
-      "enterprise_importance_score": 87,
+      "enterprise_importance_score": 86,
       "enterprise_primary_topic": "sales_marketing_ai",
       "enterprise_topics": [
         "sales_marketing_ai"
@@ -682,15 +720,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.622,
-      "importance": 0.622,
-      "importance_score": 0.622,
+      "score": 0.6091,
+      "importance": 0.6091,
+      "importance_score": 0.6091,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.78,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "enterprise_score": 85,
